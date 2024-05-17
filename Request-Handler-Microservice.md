@@ -16,6 +16,7 @@ This contains fields a help request object can represent.
 
 ## RequestStatus Enum
 Represents various states a help request can transition through.
+-       Created
 -	Pending
 -	In_progress
 -	Completed
