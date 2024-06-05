@@ -81,9 +81,7 @@
     ```
   - **Note**: Replace `yourUsername` and `yourPassword` with your actual PostgreSQL username and password.
 
-### 3. Build the Project and Generate JAR
-
-#### 1. Clean and Package the Project
+#### 3. Build the Project and Generate JAR
   - Open the terminal in IntelliJ IDEA (you can find it at the bottom or use `View -> Tool Windows -> Terminal`).
   - Run the following command to clean and package the project, which generates the JAR file:
     ```sh
