@@ -24,7 +24,7 @@
   - Make sure to check the option `Create Git repository`.
   - Click `Next`.
 
-    <img src="https://github.com/saayam-for-all/request/assets/143863067/2c6c6cb0-0e65-4f7e-952d-21d6617b2d95" width="500">
+    <img src="https://github.com/saayam-for-all/request/assets/143863067/2c6c6cb0-0e65-4f7e-952d-21d6617b2d95" width="500" alt="Project Settings in IntelliJ IDEA">
 
 #### 5. Select Dependencies
   - On the dependencies selection page, add the following dependencies:
@@ -35,7 +35,7 @@
     - `Spring Boot Actuator`: For monitoring and managing application production-ready features (optional).
     - `Lombok`: A library to simplify Java code with annotations, reducing boilerplate code (optional).
 
-      <img src="https://github.com/saayam-for-all/request/assets/143863067/30505c91-69a4-4d7d-b37b-8ba051ea9e98" width="500">
+      <img src="https://github.com/saayam-for-all/request/assets/143863067/30505c91-69a4-4d7d-b37b-8ba051ea9e98" width="500" alt="Select Dependencies in IntelliJ IDEA">
 
   - To add dependencies, enter the dependency name in the `Search for dependencies` box and click on the displayed result to add.
 
@@ -68,7 +68,7 @@
     ├── README.md
     └── Dockerfile
     ```
-    <img src="https://github.com/saayam-for-all/request/assets/143863067/ec4eae70-8c39-4bc9-8519-73331fa59aed" width="700">
+    <img src="https://github.com/saayam-for-all/request/assets/143863067/ec4eae70-8c39-4bc9-8519-73331fa59aed" width="700" alt="Project Structure">
 
 #### 2. Configure Database Connection
   - Open `src/main/resources/application.properties` and add the following configuration:
@@ -79,6 +79,21 @@
     spring.jpa.hibernate.ddl-auto=update
     spring.jpa.open-in-view=false
     ```
+  - **Note**: Replace `yourUsername` and `yourPassword` with your actual PostgreSQL username and password.
+
+### 3. Build the Project and Generate JAR
+
+#### 1. Clean and Package the Project
+  - Open the terminal in IntelliJ IDEA (you can find it at the bottom or use `View -> Tool Windows -> Terminal`).
+  - Run the following command to clean and package the project, which generates the JAR file:
+    ```sh
+    mvn clean package
+    ```
+  - Ensure the `target` directory in the project root contains the `saayam-request-service-0.0.1-SNAPSHOT.jar` file. You can verify this by navigating to the `target` directory and listing its contents:
+    ```sh
+    ls target
+    ```
+    You should see `saayam-request-service-0.0.1-SNAPSHOT.jar` listed among the files.
 
 ### Manually Add Docker Support
 
@@ -141,7 +156,7 @@
   - **User**: Enter `yourUsername`.
   - **Password**: Enter `yourPassword`.
 
-    <img src="https://github.com/saayam-for-all/request/assets/143863067/bc947ba7-511b-4817-9c75-196a1e441d73" width="500">
+    <img src="https://github.com/saayam-for-all/request/assets/143863067/bc947ba7-511b-4817-9c75-196a1e441d73" width="500" alt="Configure PostgreSQL Connection in DataGrip">
 
 #### 4. Test Connection
   - Click the `Test Connection` button to ensure the connection is successful.
