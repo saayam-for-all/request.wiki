@@ -148,6 +148,12 @@ saayam-request-service
 
   **Explanation**: Normally, you should use `mvn clean package` to build the project. However, in this case, we use the option to skip tests `(mvn package -DskipTests)` because our application will attempt to connect to a database that is not yet set up and running.
 
+- Ensure the `target` directory in the project root contains the `saayam-request-service-0.0.1-SNAPSHOT.jar` file. You can verify this by navigating to the `target` directory and listing its contents:
+
+  ```sh
+  ls target
+  ```
+
 #### 10.2 Start Docker Compose
 
 - Run the following command to build the Docker image and start the services:
@@ -160,12 +166,8 @@ saayam-request-service
 
 - Check the status of the Docker containers:
 
-  ```sh
-  docker p
-  ```
-
   Ensure both PostgreSQL and the Spring Boot application are running.
-  <img src="https://github.com/saayam-for-all/request/assets/143863067/60de98d1-cac7-4dee-a8c0-1f64b91c227f" width="700">
+<img src="https://github.com/saayam-for-all/request/assets/143863067/60de98d1-cac7-4dee-a8c0-1f64b91c227f" width="700">
 
 ### 11. Connect to PostgreSQL Database Using DataGrip or Other Tools
 
@@ -180,7 +182,7 @@ saayam-request-service
 #### 11.3 Configure Connection
 
 - **Host**: Enter `localhost`.
-- **Port**: Enter `5438`(or other port).
+- **Port**: Enter `5438`(normally 5432).
 - **Database**: Enter `saayam`.
 - **User**: Enter `yourUsername`.
 - **Password**: Enter `yourPassword`.
