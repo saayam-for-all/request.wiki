@@ -34,6 +34,7 @@ Represents values for type of help request can have.
 -	Technical Support
 -	Financial Support
 -	Legal Support
+-       Other
 
 ## RequestType Enum
 Represents values type of help request. This is helpful for service providers in understanding the nature of the request and how best to assist the user.
