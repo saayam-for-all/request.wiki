@@ -21,6 +21,7 @@ Represents various states a help request can transition through.
 -	In_progress
 -	Completed
 -	Cancelled
+-	Deleted
 
 ## RequestPriority Enum
 Represents values a help request's urgency/importance level can have.
