@@ -92,7 +92,7 @@
     postgres-data:
   ```
 
-### 8. Project Structure
+## 8. Project Structure
 
 Ensure the project structure is as follows after adding Docker support:
 
@@ -121,7 +121,7 @@ saayam-request-service
 
 <img src="https://github.com/saayam-for-all/request/assets/143863067/ec4eae70-8c39-4bc9-8519-73331fa59aed" width="700">
 
-### 9. Configure Database Connection
+## 9. Configure Database Connection
 
 - Open `src/main/resources/application.properties` and add the following configuration:
 
@@ -135,9 +135,9 @@ saayam-request-service
 
   **Note**: Replace `yourUsername` and `yourPassword` with your actual PostgreSQL username and password. In this example, the port `5438` is used because port `5432` was already in use on my machine. You can choose any other port that is not being used.
 
-### 10. Build and Run the Application
+## 10. Build and Run the Application
 
-#### 10.1 Build the Project and Generate JAR
+### 10.1 Build the Project and Generate JAR
 
 - Open the terminal in IntelliJ IDEA (you can find it at the bottom or use `View -> Tool Windows -> Terminal`).
 - Run the following command to package the project without running tests, as the database might not be ready yet:
@@ -154,7 +154,7 @@ saayam-request-service
   ls target
   ```
 
-#### 10.2 Start Docker Compose
+### 10.2 Start Docker Compose
 
 - Run the following command to build the Docker image and start the services:
 
@@ -162,24 +162,24 @@ saayam-request-service
   docker-compose up --build -d
   ```
 
-#### 10.3 Verify Docker Container Status
+### 10.3 Verify Docker Container Status
 
 - Check the status of the Docker containers:
 
   Ensure both PostgreSQL and the Spring Boot application are running.
 <img src="https://github.com/saayam-for-all/request/assets/143863067/60de98d1-cac7-4dee-a8c0-1f64b91c227f" width="700">
 
-### 11. Connect to PostgreSQL Database Using DataGrip or Other Tools
+## 11. Connect to PostgreSQL Database Using DataGrip or Other Tools
 
-#### 11.1 Open DataGrip
+### 11.1 Open DataGrip
 
 - Launch the DataGrip application.
 
-#### 11.2 Add New Data Source
+### 11.2 Add New Data Source
 
 - Click the `+` icon in the top left corner, select `Data Source`, then choose `PostgreSQL`.
 
-#### 11.3 Configure Connection
+### 11.3 Configure Connection
 
 - **Host**: Enter `localhost`.
 - **Port**: Enter `5438`(normally 5432).
@@ -191,7 +191,7 @@ saayam-request-service
 
   **Note**: You can also use IntelliJ IDEA’s built-in database tools or other free tools like **pgAdmin** to verify the connection.
 
-#### 11.4 Test Connection
+### 11.4 Test Connection
 
 - Click the `Test Connection` button to ensure the connection is successful.
 - If the connection is successful, click `OK` and `Apply` to save the connection configuration.
