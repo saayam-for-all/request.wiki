@@ -21,16 +21,16 @@ Represents various states a help request can transition through.
 -	In_Progress
 -	Completed 
 -	Cancelled
--       Deleted
+-	Deleted
 -	Rated_By_Requestor
--       Rated_By_Volunteer
+-	Rated_By_Volunteer
 
 ## RequestPriority Enum
 Represents values a help request's urgency/importance level can have.
 -	Low
 -	Medium
 -	High
--       Critical (Note: we will NOT handle any life threatening use cases)
+-	Critical (Note: we will NOT handle any life threatening use cases)
 
 ## RequestCategory Enum (We have a separate doc for these categories)
 Represents values for type of help request can have.
@@ -40,8 +40,8 @@ Represents values for type of help request can have.
 -	Other
 
 ## Request For enum
--     Self
--     Other <-- User is filing request for others. This other person does NOT have account with our system. We need a little more description of this person such as age, sex, language preference etc. These fields will be conditionally shown on the screen.
+-	Self
+-	Other<-- User is filing request for others. This other person does NOT have account with our system. We need a little more description of this person such as age, sex, language preference etc. These fields will be conditionally shown on the screen.
 
 ## RequestType Enum
 Represents values type of help request. This is helpful for service providers in understanding the nature of the request and how best to assist the user.
