@@ -17,29 +17,36 @@ This contains fields a help request object can represent.
 ## RequestStatus Enum
 Represents various states a help request can transition through.
 -	Created  
--	Pending
--	In_progress
--	Completed
+-	Pending_Volunteer_Assignment <-- volunteer assignment
+-	In_Progress
+-	Completed 
 -	Cancelled
--	Deleted
+-       Deleted
+-	Rated_By_Requestor
+-       Rated_By_Volunteer
 
 ## RequestPriority Enum
 Represents values a help request's urgency/importance level can have.
 -	Low
 -	Medium
 -	High
+-       Critical (Note: we will NOT handle any life threatening use cases)
 
-## RequestCategory Enum
+## RequestCategory Enum (We have a separate doc for these categories)
 Represents values for type of help request can have.
 -	Technical Support
 -	Financial Support
 -	Legal Support
 -	Other
 
+## Request For enum
+-     Self
+-     Other <-- User is filing request for others. This other person does NOT have account with our system. We need a little more description of this person such as age, sex, language preference etc. These fields will be conditionally shown on the screen.
+
 ## RequestType Enum
 Represents values type of help request. This is helpful for service providers in understanding the nature of the request and how best to assist the user.
--	In-Person
--	Digitial
+-	In_Person/In_Place <-- Location based help. Geo spatial location is needed for this
+-	Remote <-- Remote help. Location is NOT important here.
 
 ## Request Microservice Design
 This contains required endpoints for creating, updating, and retrieving help requests. 
