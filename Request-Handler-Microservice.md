@@ -18,7 +18,7 @@ This contains fields a help request object can represent.
 Represents various states a help request can transition through.
 -	Created  
 -	Pending_Volunteer_Assignment <-- volunteer assignment
--	In_Progress
+-	Being_Managed
 -	Completed 
 -	Cancelled
 -	Deleted
