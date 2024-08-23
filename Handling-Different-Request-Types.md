@@ -1,10 +1,15 @@
 In this doc we discuss about handling different request types. We may need to handle some requests in a special way.
 
-### Simple Question/Answer Type - General Queries
-Requestors may ask a simple question about something. It's almost like a Google search. These are general questions. Until we read the request text/description, we may not be able to figure out the question.
+### General Queries
+Requestors may ask a simple question about something. It's almost like a Google search. These are general questions and come under General request category. Until we read the request text/description, we may not be able to figure out the question.
 
-* Where to find a good rental unit in a city? This requestor moved or planning on moving to a new city and this requestor wants to find a nice rental home in a safe neighborhood there. Requestor may type all the details in the request text. We do NOT have request specific fields YET. So, we may to find the city and/or the location where this requestor is interested in and then find volunteers in that city to help this requestor. We could categorize this type of request as a Rental type and try to find a volunteer who is a realtor by profession. If the requestor does NOT select the request category as Rental, then it would become a General query. Some ideas to handle general type of queries:
-** Shall we collect more information like city, location etc.? This information might be useful in finding the volunteers.
+* Where to find a good rental unit in a city? This requestor moved or planning on moving to a new city and this requestor wants to find a nice rental home in a safe neighborhood there. Requestor may type all the details in the request text. We do NOT have request specific fields YET. So, we may to find the city and/or the location where this requestor is interested in and then find volunteers in that city to help this requestor. We could categorize this type of request as a Rental type and try to find a volunteer who is a realtor by profession. If the requestor does NOT select the request category as Rental, then it would become a General query. 
+
+* Which elementary/high school is the best school for my kids? 
+* Where can I find an item that is specific to my country/culture in a specific city?
+
+Some ideas to handle general type of queries:
+** Shall we collect more information using some more additional fields? This information might be useful in finding the volunteers.
 ** Shall we use Generative AI micro service to generate some Named Entities from the request text that can be used in our search for volunteers?
 
 ### Job seekers
