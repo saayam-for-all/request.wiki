@@ -1,4 +1,4 @@
-This page lists all different types of help requests that our end users might request from our application. Please try to insert the types in alphabetically sorted order so that it is easy to read.
+This page lists all different categories of help requests that our end users might request from our application. Please try to insert the types in alphabetically sorted order so that it is easy to read.
 
 * Clothes
 * College Admissions
