@@ -16,8 +16,9 @@ This page lists all different categories of help requests that our end users mig
 * Gardening
 * Homelessness
 * Housing
-* Jobs
 * Investing
+* Jobs
+* Legal
 * Matrimonial
 * Medical
   * Brain
