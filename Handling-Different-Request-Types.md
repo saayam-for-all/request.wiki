@@ -27,14 +27,14 @@ Below information required from job seeker -
   - Willingness to Relocate (Yes/No)
 
 * Skills & Experience:
- * Technical Skills
- * Proficiency Level for Each Skill (Beginner, Intermediate, Advanced)
- * Years of Experience in Each Skill
- * Education Level (Grad, Undergrad)
+  - Technical Skills
+  - Proficiency Level for Each Skill (Beginner, Intermediate, Advanced)
+  - Years of Experience in Each Skill
+  - Education Level (Grad, Undergrad)
 
 * Availability:
- * Available Start Date
- * Available Work Hours (Full-time/Part-time)
+  - Available Start Date
+  - Available Work Hours (Full-time/Part-time)
 
 ### Handyman searches
 ### Natural Calamities
