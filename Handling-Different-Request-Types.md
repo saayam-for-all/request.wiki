@@ -12,7 +12,27 @@ Some ideas to handle general type of queries:
 ** Shall we collect more information using some more additional fields? This information might be useful in finding the volunteers.
 ** Shall we use Generative AI micro service to generate some Named Entities from the request text that can be used in our search for volunteers?
 
-### Job seekers
+### Request Category - Jobs
+Required Information 
+Are you a job seeker or hiring manager?
+Below information required from job seeker -
+Upload Resume
+Job Preferences:
+Desired Job Title/Position
+Preferred Job Location (Remote, Specific City)
+Preferred Job Type (Full-time, Part-time, Internship, Freelance)
+Expected Salary Range
+Willingness to Relocate
+Skills & Experience:
+Technical Skills
+Proficiency Level for Each Skill (Beginner, Intermediate, Advanced)
+Years of Experience in Each Skill
+Certifications
+Education Level
+Availability:
+Available Start Date
+Available Work Hours (Full-time/Part-time)
+
 ### Handyman searches
 ### Natural Calamities
 ### Social Service Activities
