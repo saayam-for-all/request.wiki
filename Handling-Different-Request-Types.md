@@ -13,27 +13,28 @@ Some ideas to handle general type of queries:
 ** Shall we use Generative AI micro service to generate some Named Entities from the request text that can be used in our search for volunteers?
 
 ### Request Category - Jobs
-Required Information 
-Are you a job seeker or hiring manager?
+
+Question - Are you a job seeker or hiring manager?
+
 Below information required from job seeker -
 * Upload Resume
 
 * Job Preferences:
-* * Desired Job Title/Position
-* * Preferred Job Location (Remote, Specific City)
-* * Preferred Job Type (Full-time, Part-time, Internship, Freelance)
-* * Expected Salary Range
-* * Willingness to Relocate (Yes/No)
+ * Desired Job Title/Position
+ * Preferred Job Location (Remote, Specific City)
+ * Preferred Job Type (Full-time, Part-time, Internship, Freelance)
+ * Expected Salary Range
+ * Willingness to Relocate (Yes/No)
 
 * Skills & Experience:
-* * Technical Skills
-* * Proficiency Level for Each Skill (Beginner, Intermediate, Advanced)
-* * Years of Experience in Each Skill
-* * Education Level (Grad, Undergrad)
+ * Technical Skills
+ * Proficiency Level for Each Skill (Beginner, Intermediate, Advanced)
+ * Years of Experience in Each Skill
+ * Education Level (Grad, Undergrad)
 
 * Availability:
-* * Available Start Date
-* * Available Work Hours (Full-time/Part-time)
+ * Available Start Date
+ * Available Work Hours (Full-time/Part-time)
 
 ### Handyman searches
 ### Natural Calamities
