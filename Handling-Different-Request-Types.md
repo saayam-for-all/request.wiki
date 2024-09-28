@@ -30,6 +30,7 @@ Below information required from job seeker -
   - Technical Skills
   - Proficiency Level for Each Skill (Beginner, Intermediate, Advanced)
   - Years of Experience in Each Skill
+  - Relevant Industry Experience (total experience)
   - Education Level (Grad, Undergrad)
 
 * Availability:
