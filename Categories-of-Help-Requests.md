@@ -14,6 +14,7 @@ This page lists all different categories of help requests that our end users mig
 * Finance
 * Food
 * Gardening
+* General
 * Homelessness
 * Housing
 * Investing
