@@ -58,6 +58,22 @@ Below information required from hiring manager -
 * Hiring Timelines:
   - Urgency of Hiring (Immediate/Specific date)
 
+Matching Algorithm:
+
+For each job seeker and hiring manager request, the algorithm will calculate a priority score based on:
+
+**Skills Matching** - Compare job seeker's skills and proficiency levels with the required skills for the job. High priority is given to how closely the job seeker’s skills match the job requirements.
+
+**Experience Matching** - Match job seeker's years of experience and relevant industry experience with the hiring manager’s expectations.
+
+**Job Type** - Ensure job type (e.g., full-time, part-time) match.
+
+**Salary Expectations** - Ensure job seeker’s expected salary range aligns with the salary offered by the hiring manager.
+
+**Additional Preferences** - Consider start date, willingness to relocate in the matching process.
+
+The algorithm will return the top N matches ranked by the highest matching score.
+
 ### Handyman searches
 ### Natural Calamities
 ### Social Service Activities
