@@ -36,6 +36,27 @@ Below information required from job seeker -
   - Available Start Date
   - Available Work Hours (Full-time/Part-time)
 
+Below information required from hiring manager -
+
+* Job Information:
+  - Job Title/Position
+  - Job Description (Responsibilities, Required Skills)
+  - Job Location (Remote, Specific City, etc.)
+  - Job Type (Full-time, Part-time, Internship, Freelance)
+  - Salary Range Offered
+
+* Candidate Requirements:
+  - Required Skills (with proficiency levels)
+  - Required Years of Experience
+  - Preferred Education Level
+  - Certifications (if applicable)
+
+* Workplace Preferences:
+  - Remote/In-person/Hybrid
+
+* Hiring Timelines:
+  - Urgency of Hiring (Immediate/Specific date)
+
 ### Handyman searches
 ### Natural Calamities
 ### Social Service Activities
