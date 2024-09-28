@@ -20,11 +20,11 @@ Below information required from job seeker -
 * Upload Resume
 
 * Job Preferences:
- ** Desired Job Title/Position
- ** Preferred Job Location (Remote, Specific City)
- ** Preferred Job Type (Full-time, Part-time, Internship, Freelance)
- ** Expected Salary Range
- ** Willingness to Relocate (Yes/No)
+  - Desired Job Title/Position
+  - Preferred Job Location (Remote, Specific City)
+  - Preferred Job Type (Full-time, Part-time, Internship, Freelance)
+  - Expected Salary Range
+  - Willingness to Relocate (Yes/No)
 
 * Skills & Experience:
  * Technical Skills
