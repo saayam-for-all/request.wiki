@@ -81,7 +81,7 @@ Question - Are you looking to rent/lease a place, or are you offering a place fo
 
 Below information required from user who is looking to rent/lease -
 
-** What location are you looking for? Specific city, neighborhood, or proximity to a workplace/school.
+**What location are you looking for? Specific city, neighborhood, or proximity to a workplace/school.
 
 ** What is your budget for rent? Maximum price, willingness to negotiate.
 
