@@ -47,7 +47,7 @@ Below information required from hiring manager -
   - Salary Range Offered
 
 * Candidate Requirements:
-  - Required Skills (with proficiency levels)
+  - Required Skills
   - Required Years of Experience
   - Preferred Education Level
   - Certifications (if applicable)
