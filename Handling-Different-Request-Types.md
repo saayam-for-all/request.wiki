@@ -74,6 +74,67 @@ For each job seeker and hiring manager request, the algorithm will calculate a p
 
 The algorithm will return the top N matches ranked by the highest matching score.
 
+
+### Request Category - Housing
+
+Question - Are you looking to rent/lease a place, or are you offering a place for rent/lease?
+
+Below information required from user who is looking to rent/lease -
+
+** What location are you looking for? Specific city, neighborhood, or proximity to a workplace/school.
+
+** What is your budget for rent? Maximum price, willingness to negotiate.
+
+** What type of housing are you looking for? Apartment, house, shared housing, etc.
+
+** How many bedrooms and bathrooms do you need? Preferences for size or type of housing.
+
+** Do you have any special requirements? Pet-friendly, parking space, accessibility, furnished/unfurnished.
+
+** What is your preferred move-in date and rental duration? Short-term/long-term, immediate move-in, or future date.
+
+** How many people will be living with you? Family size, roommates, children, etc.
+
+** Are you looking for any amenities? Gym, pool, laundry, security, etc.
+
+Below information required from a person who is offering a place for rent/lease-
+
+** What is the location of the property? City, neighborhood, or proximity to notable landmarks.
+
+** What is the rent or price you're offering? Monthly rent or total selling price, and whether it's negotiable.
+
+** What type of housing are you offering? Apartment, house, shared housing, etc.
+
+** How many bedrooms and bathrooms does the property have? Include additional details like size or layout if needed.
+
+** Is the property furnished or unfurnished? 
+
+** What amenities does the property offer? Gym, pool, parking, security, etc.
+
+** Are there any special requirements for tenants? Pet restrictions, smoking policy, minimum income requirements.
+
+** When is the property available for move-in? Immediate or a future date.
+
+** What is the duration of the lease? Short-term or long-term lease options.
+
+Matching Algorithm:
+
+For each housing seeker and property offerer request, the algorithm will calculate a priority score based on:
+
+**Location Matching** - Compare the seeker's preferred location with the property’s location. High priority is given to proximity and neighborhood match.
+
+**Budget Matching** - Ensure the seeker’s budget aligns with the rent/price offered. Closer budget matches receive higher priority.
+
+**Housing Type** - Match the type of housing (apartment, house, shared) between the seeker and offerer.
+
+**Size** - Match the number of bedrooms, bathrooms
+
+**Move-in Date and Lease Duration** - Ensure the property's availability aligns with the seeker’s preferred move-in date and lease term.
+
+**Requirements** - Check for special requirements like pet-friendly or furnished housing.
+
+The algorithm will return the top N matches ranked by the highest overall matching score.
+
 ### Handyman searches
 ### Natural Calamities
 ### Social Service Activities
