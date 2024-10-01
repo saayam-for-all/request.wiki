@@ -81,11 +81,11 @@ Question - Are you looking to rent/lease a place, or are you offering a place fo
 
 Below information required from user who is looking to rent/lease -
 
-**What location are you looking for? Specific city, neighborhood, or proximity to a workplace/school.
+* What location are you looking for? Specific city, neighborhood, or proximity to a workplace/school.
 
-** What is your budget for rent? Maximum price, willingness to negotiate.
+* What is your budget for rent? Maximum price, willingness to negotiate.
 
-** What type of housing are you looking for? Apartment, house, shared housing, etc.
+* What type of housing are you looking for? Apartment, house, shared housing, etc.
 
 ** How many bedrooms and bathrooms do you need? Preferences for size or type of housing.
 
