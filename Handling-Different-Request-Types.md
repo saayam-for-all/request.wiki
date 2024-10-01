@@ -131,7 +131,7 @@ For each housing seeker and property offerer request, the algorithm will calcula
 
 **Move-in Date and Lease Duration** - Ensure the property's availability aligns with the seeker’s preferred move-in date and lease term.
 
-**Requirements** - Check for special requirements like pet-friendly or furnished housing.
+**Additional Requirements** - Check for special requirements like pet-friendly or furnished housing.
 
 The algorithm will return the top N matches ranked by the highest overall matching score.
 
