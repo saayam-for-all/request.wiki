@@ -81,41 +81,41 @@ Question - Are you looking to rent/lease a place, or are you offering a place fo
 
 Below information required from user who is looking to rent/lease -
 
-* What location are you looking for? Specific city, neighborhood, or proximity to a workplace/school.
+* What location are you looking for? Specific city, neighborhood
 
 * What is your budget for rent? Maximum price, willingness to negotiate.
 
 * What type of housing are you looking for? Apartment, house, shared housing, etc.
 
-** How many bedrooms and bathrooms do you need? Preferences for size or type of housing.
+* How many bedrooms and bathrooms do you need? Preferences for size or type of housing.
 
-** Do you have any special requirements? Pet-friendly, parking space, accessibility, furnished/unfurnished.
+* Do you have any special requirements? Pet-friendly, parking space, accessibility, furnished/unfurnished.
 
-** What is your preferred move-in date and rental duration? Short-term/long-term, immediate move-in, or future date.
+* What is your preferred move-in date and rental duration? Short-term/long-term, immediate move-in, or future date.
 
-** How many people will be living with you? Family size, roommates, children, etc.
+* How many people will be living with you? Family size, roommates, children, etc.
 
-** Are you looking for any amenities? Gym, pool, laundry, security, etc.
+* Are you looking for any amenities? Gym, pool, laundry, security, etc.
 
 Below information required from a person who is offering a place for rent/lease-
 
-** What is the location of the property? City, neighborhood, or proximity to notable landmarks.
+* What is the location of the property? City, neighborhood, or proximity to notable landmarks.
 
-** What is the rent or price you're offering? Monthly rent or total selling price, and whether it's negotiable.
+* What is the rent or price you're offering? Monthly rent or total selling price, and whether it's negotiable.
 
-** What type of housing are you offering? Apartment, house, shared housing, etc.
+* What type of housing are you offering? Apartment, house, shared housing, etc.
 
-** How many bedrooms and bathrooms does the property have? Include additional details like size or layout if needed.
+* How many bedrooms and bathrooms does the property have? Include additional details like size or layout if needed.
 
-** Is the property furnished or unfurnished? 
+* Is the property furnished or unfurnished? 
 
-** What amenities does the property offer? Gym, pool, parking, security, etc.
+* What amenities does the property offer? Gym, pool, parking, security, etc.
 
-** Are there any special requirements for tenants? Pet restrictions, smoking policy, minimum income requirements.
+* Are there any special requirements for tenants? Pet restrictions, smoking policy, minimum income requirements.
 
-** When is the property available for move-in? Immediate or a future date.
+* When is the property available for move-in? Immediate or a future date.
 
-** What is the duration of the lease? Short-term or long-term lease options.
+* What is the duration of the lease? Short-term or long-term lease options.
 
 Matching Algorithm:
 
