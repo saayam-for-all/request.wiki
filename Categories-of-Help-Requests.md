@@ -5,6 +5,7 @@ This page lists all different categories of help requests that our end users mig
 * Clothes
 * College Admissions
 * Cooking
+* Dance
 * Education
   * Elementary
   * Middle School
@@ -28,6 +29,7 @@ This page lists all different categories of help requests that our end users mig
   * Hand
   * Head
   * Leg
+* Music
 * Rental
 * School
 * Shopping
