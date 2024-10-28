@@ -14,7 +14,7 @@ Some ideas to handle general type of queries:
 
 ### Request Category - Jobs
 
-Question - Are you a job seeker or hiring manager?
+##Question - Are you a job seeker or hiring manager?
 
 Below information required from job seeker -
 * Upload Resume
@@ -56,7 +56,7 @@ Below information required from hiring manager -
 * Hiring Timelines:
   - Urgency of Hiring (Immediate/Specific date)
 
-Matching Algorithm:
+##Matching Algorithm:
 
 For each job seeker and hiring manager request, the algorithm will calculate a priority score based on:
 
@@ -75,7 +75,7 @@ The algorithm will return the top N matches ranked by the highest matching score
 
 ### Request Category - Housing
 
-Question - Are you looking to rent/lease a place, or are you offering a place for rent/lease?
+##Question - Are you looking to rent/lease a place, or are you offering a place for rent/lease?
 
 Below information required from user who is looking to rent/lease -
 
@@ -115,7 +115,7 @@ Below information required from a person who is offering a place for rent/lease-
 
 * What is the duration of the lease? Short-term or long-term lease options.
 
-Matching Algorithm:
+##Matching Algorithm:
 
 For each housing seeker and property offerer request, the algorithm will calculate a priority score based on:
 
