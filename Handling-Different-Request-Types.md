@@ -28,8 +28,6 @@ Below information required from job seeker -
 
 * Skills & Experience:
   - Technical Skills
-  - Proficiency Level for Each Skill (Beginner, Intermediate, Advanced)
-  - Years of Experience in Each Skill
   - Relevant Industry Experience (total experience)
   - Education Level (Grad, Undergrad)
 
@@ -62,7 +60,7 @@ Matching Algorithm:
 
 For each job seeker and hiring manager request, the algorithm will calculate a priority score based on:
 
-**Skills Matching** - Compare job seeker's skills and proficiency levels with the required skills for the job. High priority is given to how closely the job seeker’s skills match the job requirements.
+**Skills Matching** - Compare job seeker's skills with the required skills for the job. High priority is given to how closely the job seeker’s skills match the job requirements.
 
 **Experience Matching** - Match job seeker's years of experience and relevant industry experience with the hiring manager’s expectations.
 
