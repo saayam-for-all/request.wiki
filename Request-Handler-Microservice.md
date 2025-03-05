@@ -63,6 +63,7 @@ This contains required endpoints for creating, updating, and retrieving help req
 This contains flow diagram of processing of the help request.
 Please refer to Embed-diagrams (https://github.com/jgraph/drawio/wiki/Embed-Diagrams) documentation from GitHub to read/write this image.
 
+<!--
 ![image](https://github.com/saayam-for-all/request/assets/43979219/0a79b4c2-8065-4249-a360-81dae1ae9fdf)
 
 
@@ -93,4 +94,13 @@ Please refer to Embed-diagrams (https://github.com/jgraph/drawio/wiki/Embed-Diag
 
 ![image](https://github.com/saayam-for-all/request/assets/43979219/bb755d2c-7bcf-4615-bec3-0ea8ad296f15)
 ![image](https://github.com/saayam-for-all/request/assets/43979219/78959cf2-6795-4ea8-95e1-212993dbd5f5)
+-->
+
+<img src="https://github.com/user-attachments/assets/787fe396-c4f1-4f93-8e27-52a7ced65874" width="800"/>
+<img src="https://github.com/user-attachments/assets/d92a92b9-e945-48b5-a9f7-00894e1187f9" width="800"/>
+<img src="https://github.com/user-attachments/assets/1418e242-8e11-438a-a265-52a2ac4e126c" width="800"/>
+<img src="https://github.com/user-attachments/assets/647c3cb4-2f4e-4443-8f1d-bce82aa8c9e5" width="800"/>
+<img src="https://github.com/user-attachments/assets/822451d8-fa33-468c-b742-b5a49862e4aa" width="800"/>
+<img src="https://github.com/user-attachments/assets/9ef6d381-61fd-42b4-89f5-05a0924a0c2e" width="800"/>
+<img src="https://github.com/user-attachments/assets/cab84872-aef3-41fe-abbf-809e58c3a9d9" width="800"/>
 
