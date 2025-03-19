@@ -1,0 +1,39 @@
+# Welcome to the Request Microservices Wiki!  
+
+**Purpose:**  
+This page is designed to document weekly check-in updates where team members share what they worked on, what they are working on, and any blocks they’re facing, keeping everyone aligned, improving collaboration, and removing roadblocks to ensure smooth progress and project transparency.
+
+---
+
+## Table of Contents  
+- Every Tuesday at 11 AM PST our request microservices meeting is scheduled.   
+
+---
+
+<details>
+<summary>Meeting - 3/18/2025</summary>
+
+### Time:  
+- 11 AM - 11:20 AM (20 minutes) 
+
+### Meeting Lead:  
+- Bhavana Kuppadapu
+
+### Attendees:  
+- Rubal Kehra
+- Devang Thakkar
+- Abhishek
+- Shritika
+- Sankeerth Bakki
+- Rahul Balla
+- Sreeja
+- Amulya
+
+### Topics Discussed:     
+   - **Progress:** presently Team is working on the create help request and deploying request microservice as lambda services and some of them recently joined and setting up their environment.
+   - **Challenges/Blockers:** None
+
+</details>
+
+---
+
