@@ -100,7 +100,7 @@ public class CreateRequestHandler implements
    - Set runtime to `Java 17` (or your preferred version).  
 2. **Upload JAR/ZIP**:  
    - Upload the packaged JAR/ZIP file.  
-   - Set the handler class: `com.example.CreateRequestHandler::handleRequest`.  
+   - Set the handler class: `com.example.CreateRequestHandler::handleRequest` (or your custom handler class).  
 3. **Set Environment Variables**:  
    - Add database details or other configurations. 
 3. **Configure API Gateway**:  
