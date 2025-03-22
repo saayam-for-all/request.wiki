@@ -34,7 +34,7 @@ graph LR
 #### Step-by-Step Flow:  
 1. **Client sends HTTP request**: The client sends a request to the API Gateway.  
 2. **API Gateway triggers Lambda**: API Gateway validates the request and invokes the Lambda function.  
-3. **Lambda Handler processes event**: The `CreateRequestHandler` class (entry point) parses the `APIGatewayProxyRequestEvent` (contains headers, body, path parameters).  
+3. **Lambda Handler processes event**: The `CreateRequestHandler` class (Entry point: Implements RequestHandler<Input, Output>) parses the `APIGatewayProxyRequestEvent` (contains headers, body, path parameters).  
 4. **Handler calls business logic**: The handler invokes the appropriate `@Service` method.  
 5. **Service executes business logic**: The `@Service` layer performs the required operations (e.g., database queries).  
 6. **Handler formats response**: The handler creates an `APIGatewayProxyResponseEvent` and returns it to API Gateway.  
