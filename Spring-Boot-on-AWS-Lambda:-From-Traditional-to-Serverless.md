@@ -1,5 +1,3 @@
-# Spring Boot on AWS Lambda: From Traditional to Serverless
-
 ## Architecture Comparison  
 
 ### Traditional Spring Boot Deployment  
