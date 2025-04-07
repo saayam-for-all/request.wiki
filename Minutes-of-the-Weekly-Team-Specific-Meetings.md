@@ -33,6 +33,8 @@ This page is designed to document weekly check-in updates where team members sha
    - **Progress:** presently Team is working on the create help request and deploying request microservice as lambda services and some of them recently joined and setting up their environment.
    - **Challenges/Blockers:** None
 
+---
+
 </details>
 <summary>Meeting - 3/25/2025</summary>
 
@@ -46,10 +48,29 @@ This page is designed to document weekly check-in updates where team members sha
 - Pranathi Bomidika
 - Devang Thakkar
 - Abhishek Sunkara
-- Kavyasree Bommakanti
 - Sankeerth Bakki
 - Rao Bhethanabotla
 
 ### Topics Discussed:     
    - **Progress:** Request 14 is newly assigned to the project management team to work on it.
+   - **Challenges/Blockers:** None
+
+---
+
+<details>
+<summary>Meeting - 4/01/2025</summary>
+
+### Time:  
+- 11 AM - 11:20 AM (20 minutes) 
+
+### Meeting Lead:  
+- Bhavana Kuppadapu
+
+### Attendees:  
+- Pranathi Bomidika
+- Rubal Kehra
+- Sreeja Tudhigeni
+
+### Topics Discussed:     
+   - **Progress:** Issue number #16 was self assigned by the volunteers and started working on it. 
    - **Challenges/Blockers:** None
