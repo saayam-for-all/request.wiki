@@ -11,22 +11,22 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 
 <details>
-<summary>Meeting - 4/01/2025</summary>
+<summary>Meeting - 4/03/2025</summary>
 
 ### Time:  
 - 11 AM - 11:20 AM (20 minutes) 
 
 ### Meeting Lead:  
-- Bhavana Kuppadapu
+- Manoj Mullapudi
 
 ### Attendees:  
-- Pranathi Bomidika
-- Rubal Kehra
-- Sreeja Tudhigeni
+- Sankeerth Bakki
+- Devang Thakkar
+- Rubal Khehra and Abhishek Srinivas Sunkara (shared updated offline)
 
 ### Topics Discussed:     
-   - **Progress:** Issue number #16 was self assigned by the volunteers and started working on it. 
-   - **Challenges/Blockers:** None
+   - **Progress:** Devang and Rubal working on issue 16, and issue 14 assigned to Rubal, 
+   - **Challenges/Blockers:** Sankeerth have some blocking with his issue 34, checking with respective team
 
 ---
 
