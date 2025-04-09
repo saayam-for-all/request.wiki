@@ -55,7 +55,7 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 
-</details>
+<details>
 <summary>Meeting - 3/25/2025</summary>
 
 ### Time:  
