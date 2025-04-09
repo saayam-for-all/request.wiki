@@ -57,20 +57,3 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 
-<details>
-<summary>Meeting - 4/01/2025</summary>
-
-### Time:  
-- 11 AM - 11:20 AM (20 minutes) 
-
-### Meeting Lead:  
-- Bhavana Kuppadapu
-
-### Attendees:  
-- Pranathi Bomidika
-- Rubal Kehra
-- Sreeja Tudhigeni
-
-### Topics Discussed:     
-   - **Progress:** Issue number #16 was self assigned by the volunteers and started working on it. 
-   - **Challenges/Blockers:** None
