@@ -31,6 +31,28 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 
 <details>
+<summary>Meeting - 3/25/2025</summary>
+
+### Time:  
+- 11 AM - 11:20 AM (20 minutes)
+
+### Meeting Lead:  
+- Kavyasree Bommakanti
+
+### Attendees:  
+- Pranathi Bomidika
+- Devang Thakkar
+- Abhishek Sunkara
+- Sankeerth Bakki
+- Rao Bhethanabotla
+
+### Topics Discussed:     
+   - **Progress:** Request 14 is newly assigned to the project management team to work on it.
+   - **Challenges/Blockers:** None
+
+---
+
+<details>
 <summary>Meeting - 3/18/2025</summary>
 
 ### Time:  
@@ -54,26 +76,3 @@ This page is designed to document weekly check-in updates where team members sha
    - **Challenges/Blockers:** None
 
 ---
-
-<details>
-<summary>Meeting - 3/25/2025</summary>
-
-### Time:  
-- 11 AM - 11:20 AM (20 minutes)
-
-### Meeting Lead:  
-- Kavyasree Bommakanti
-
-### Attendees:  
-- Pranathi Bomidika
-- Devang Thakkar
-- Abhishek Sunkara
-- Sankeerth Bakki
-- Rao Bhethanabotla
-
-### Topics Discussed:     
-   - **Progress:** Request 14 is newly assigned to the project management team to work on it.
-   - **Challenges/Blockers:** None
-
----
-
