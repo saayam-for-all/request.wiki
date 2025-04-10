@@ -11,6 +11,28 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 
 <details>
+<summary>Meeting - 4/10/2025</summary>
+
+### Time:  
+- 11 AM - 11:30 AM (30 minutes) 
+
+### Meeting Lead:  
+- Manoj Mullapudi
+
+### Attendees:  
+- Sankeerth Bakki
+- Jhamini Shrithika Lakkaraju
+- Abhishek Srinivas Sunkara
+- Rubal Khehra
+- Sarthak Chowdhary
+- Devang Thakkar(shared updated offline)
+
+### Topics Discussed:     
+   - **Progress:** Everyone assigned to each issue, and they are working and most of them will get closed by this week 
+   - **Challenges/Blockers:** Nothing  
+---
+
+<details>
 <summary>Meeting - 4/03/2025</summary>
 
 ### Time:  
