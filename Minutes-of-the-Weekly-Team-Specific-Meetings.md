@@ -9,6 +9,29 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Tuesday at 11 AM PST our request microservices meeting is scheduled.   
 
 ---
+<details>
+<summary>Meeting - 4/10/2025</summary>
+### Time:  
+- 11 AM - 11:30 AM (30 minutes) 
+
+### Meeting Lead:  
+- Bhavana Kuppadapu
+
+### Attendees:  
+- Pranathi Bomidika
+- Rubal Khehra
+- Phanindra Naidu
+- Suraj Sureshkumar
+- Rao Bhethanabotla
+- Sankeerth Bakki
+- Devang Thakkar
+- Sunkara Abhishek
+
+### Topics Discussed:     
+   - **Progress:** Everyone is working on their assigned issues and there was a detailed discussion about request micro services and request card
+operations.
+   - **Challenges/Blockers:** Nothing  
+---
 
 <details>
 <summary>Meeting - 4/10/2025</summary>
@@ -18,6 +41,7 @@ This page is designed to document weekly check-in updates where team members sha
 
 ### Meeting Lead:  
 - Manoj Mullapudi
+
 
 ### Attendees:  
 - Sankeerth Bakki
