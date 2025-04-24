@@ -9,6 +9,34 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Tuesday at 11 AM PST our request microservices meeting is scheduled.   
 
 ---
+
+<details>
+<summary>Meeting - 4/24/2025</summary>
+### Time:  
+- 11 AM - 11:35 AM (35 minutes) 
+
+
+### Meeting Lead:  
+- Manoj Mullappudi
+
+### Attendees:  
+
+- Phanindra Naidu G 
+- Sarthak Chowdhary 
+- Suraj Sureshkumar 
+- Sankeerth Bakki
+- Devang Thakkar
+- Abhishek Sunkara
+- Rubal Khehra
+- Manoj Mullapudi
+
+### Topics Discussed:     
+
+- On issue 16 Rubal, Devang are waiting for list of Volunteer matching from Meena Bharani- Volunteer Microservices team
+- Most of them will be assigned to new issues this week by Sankeerth
+
+---
+
 <details>
 <summary>Meeting - 4/10/2025</summary>
 ### Time:  
