@@ -40,7 +40,7 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 
 <details>
-<summary>Meeting - 4/10/2025</summary>
+<summary>Meeting - 4/15/2025</summary>
 ### Time:  
 - 11 AM - 11:30 AM (30 minutes) 
 
