@@ -14,7 +14,7 @@ This page is designed to document weekly check-in updates where team members sha
 <summary>Meeting - 5/15/2025</summary>
 
 ### Time:  
-- 11 AM - 11:35 AM (35 minutes) 
+- 11 AM - 11:30 AM (30 minutes) 
 
 
 ### Meeting Lead:  
