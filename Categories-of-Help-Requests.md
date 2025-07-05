@@ -19,7 +19,7 @@ Request_Additional_Info table contains the actual values when a new help request
 
 To process any help category instance, Request micro service needs to get all the standard data from the main Request table and then look into Request_Additional_Info table for any possible additional attributes. All these additional attributes will be stored in another name-value structure and passed on to the front end.
 
-During schema population, all required additional fields for a help category will be populated with NULL values in this Request_Additional_Info table.
+
 
 ### Request Categories and their sub categories
 Please try to insert the types in alphabetically sorted order so that it is easy to read.
