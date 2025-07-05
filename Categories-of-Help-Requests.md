@@ -8,6 +8,7 @@ In the above example, 1:Banking --> 1.1:Retail Banking --> 1.1.1:Accounts --> 1.
 
 Every main or sub help category will have a unique identifier defined in our database. Their parent --> child relationship is stored in a mapping table with two columns Parent and Child. Database stores only the string constants. These string constants will be translated to all supported languages. In the front end, right before display, the translated strings will be sorted and displayed to the end user. 
 
+### Request Categories and their sub categories
 
 * Banking
 * Books
