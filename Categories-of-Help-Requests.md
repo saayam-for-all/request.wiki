@@ -1,4 +1,4 @@
-This page lists all different categories of help requests that our end users might request from our application. Please try to insert the types in alphabetically sorted order so that it is easy to read.
+This page lists all different categories of help requests that our end users might request from our application. 
 
 Many top level help categories can be further classified into sub help categories forming a small tree of help category hierarchy. To store these help category hierarchy, following proposal is made. Top level help categories get numerical numbers like 1, 2, 3 etc. Next level sub help categories get the decimal numbers e.g. 1.1, 1.2, 1.3 etc. Their sub categories get 100th numbers e.g. 1.1.1, 1.1.2, 1.1.3 etc.
  
@@ -22,6 +22,7 @@ To process any help category instance, Request micro service needs to get all th
 During schema population, all required additional fields for a help category will be populated with NULL values in this Request_Additional_Info table.
 
 ### Request Categories and their sub categories
+Please try to insert the types in alphabetically sorted order so that it is easy to read.
 
 * Banking
 * Books
