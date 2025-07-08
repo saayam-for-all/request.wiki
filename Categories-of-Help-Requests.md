@@ -1,7 +1,7 @@
 This page lists all different categories of help requests that our end users might request from our application. 
 
 ## 1.0 MVP Supported Help Request Categories
-* 1: Food & Essentials
+* 1: FOOD_ESSENTIALS
  **1.1: Food Assistance
 
 
