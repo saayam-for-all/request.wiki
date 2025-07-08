@@ -2,7 +2,7 @@ This page lists all different categories of help requests that our end users mig
 
 ## 1.0 MVP Supported Help Request Categories
 * 1: Food & Essentials
- * 1.1: Food Assistance
+ **1.1: Food Assistance
 
 
 Many top level help categories can be further classified into sub help categories forming a small tree of help category hierarchy. To store these help category hierarchy, following proposal is made. Top level help categories get numerical numbers like 1, 2, 3 etc. Next level sub help categories get the decimal numbers e.g. 1.1, 1.2, 1.3 etc. Their sub categories get 100th numbers e.g. 1.1.1, 1.1.2, 1.1.3 etc.
