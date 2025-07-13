@@ -1,8 +1,70 @@
 This page lists all different categories of help requests that our end users might request from our application. 
 
 ## 1.0 MVP Supported Help Request Categories
-* 1: FOOD_ESSENTIALS
- **1.1: Food Assistance
+
+## 1. Clothing and Support
+
+### 1.1. Donate Clothes
+- *1.1.1* User navigates to Homepage and clicks on "Create Help Request"
+- *1.1.2* User selects "Clothing Assistance" from the request category dropdown
+- *1.1.3* User selects "Donate Clothes" → System opens the Donate Clothes page
+- *1.1.4* User fills in donation details:
+  - Category  
+  - Size  
+  - Condition  
+  - Upload Image (optional)  
+  - Location  
+  - Preferred drop-off or pickup method  
+- *1.1.5* User clicks "Submit Donation"
+
+### 1.2. Borrow Clothes
+- *1.2.1* User navigates to Homepage and clicks on "Create Help Request"
+- *1.2.2* User selects "Clothing Support" from the request category
+- *1.2.3* User selects "Borrow Clothes"
+- *1.2.4* User fills in form:
+  - Item Name  
+  - Category (Men/Women/Kids)  
+  - Size  
+  - Condition  
+  - Quantity  
+  - Upload Item Image (optional)  
+- *1.2.5* User selects request type:
+  - Borrow temporarily  
+  - Request as donation (keep the item)  
+- *1.2.6* User selects preferred date/time for drop-off or pickup  
+- *1.2.7* User clicks "Submit Borrow Clothes Request"  
+- *1.2.8* User views borrow status: Pending, Accepted, Completed  
+
+### 1.3. Emergency Clothing Assistance
+- *1.3.1* User navigates to Homepage → Clicks "Create Help Request"  
+- *1.3.2* User selects "Clothing and Support" → Clicks "Emergency Assistance"  
+- *1.3.3* User selects "Emergency Clothing Assistance" and indicates household members (e.g., 3 adults, 2 children)  
+- *1.3.4* Upon receipt of clothing, user marks the request as "Fulfilled"  
+
+### 1.4. Seasonal Clothing Drive Notification
+- *1.4.1* Navigate to Homepage → Click "Create Help Request"  
+- *1.4.2* Select category → Choose "Clothing and Support"  
+- *1.4.3* User signs up for "Seasonal Alerts" in their profile:
+  - Winter Clothing Drive  
+  - Summer Essentials  
+  - Children’s Clothing  
+- *1.4.4* Admins create a new drive (e.g., Summer Essentials Drive)  
+- *1.4.5* User clicks the notification → redirected to Seasonal Drive page showing:
+  - Duration  
+  - Drop-off points  
+  - Request or Donate options  
+- *1.4.6* User opts to "Request Summer Clothes", selects Size L, sets need window (e.g., June 18–20)  
+- *1.4.7* After the drive ends, user receives follow-up messages or surveys  
+
+### 1.5. Tailoring
+- *1.5.1* Navigate to Homepage → Click "Create Help Request"  
+- *1.5.2* Select category → Choose "Clothing and Support"  
+- *1.5.3* Click "Request Repair"  
+- *1.5.4* User fills out:
+  - Garment details (e.g., "Jacket, zipper broken")  
+  - Uploads photos  
+  - Selects Home Pickup or Drop Off at Partner Location  
+- *1.5.5* User confirms
 
 
 Many top level help categories can be further classified into sub help categories forming a small tree of help category hierarchy. To store these help category hierarchy, following proposal is made. Top level help categories get numerical numbers like 1, 2, 3 etc. Next level sub help categories get the decimal numbers e.g. 1.1, 1.2, 1.3 etc. Their sub categories get 100th numbers e.g. 1.1.1, 1.1.2, 1.1.3 etc.
