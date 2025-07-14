@@ -59,12 +59,14 @@ Sample Data:
 **Request_Additional_Info_Metadata table:**
 
 | category_id | field_name_key | field_type |
+|-------------|----------------|------------|
 |    1.1.1.1  | ACCOUNT        | string     |
 |    1.1.1.1  | BALANCE        | float      |
 
 **Request_additional_info table:**
 
 | request_id | category_id | field_name_key | field_value |
+|------------|-------------|----------------|-------------|
 | 1001       | 1.1.1.1     | ACCOUNT        | SAVINGS     |
 | 1001       | 1.1.1.1     | BALANCE        | 2500.75     |
 
