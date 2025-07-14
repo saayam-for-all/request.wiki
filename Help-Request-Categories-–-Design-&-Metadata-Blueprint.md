@@ -93,27 +93,6 @@ The **Clothing and Support** category offers a community-driven platform where u
 
 ---
 
-## 📌 Subcategories & Their Purpose
-
-### 1.1 Donate Clothes
-Allows users to contribute gently used or new clothing by providing information such as category, size, condition, and delivery preference (drop-off or pickup). Once submitted, the system validates the input and notifies local shelters, volunteers, or recipients.
-
-### 1.2 Borrow Clothes
-Enables users to request clothing items temporarily or as a permanent donation. They can specify the type of item (e.g., men's/women's/kids'), size, condition, quantity, and delivery preference. The system manages the request through statuses like **Pending**, **Accepted**, and **Completed**.
-
-### 1.3 Emergency Clothing Assistance
-Helps users facing urgent needs—due to disasters, displacement, or other emergencies—request immediate clothing support for household members. The system routes these requests to nearby shelters or volunteers with available stock and fast delivery options.
-
-### 1.4 Seasonal Clothing Drive Notification
-Lets users sign up for alerts about seasonal campaigns such as **Winter Drives** or **Summer Essentials**. Once a drive goes live, users can either donate or request items based on drive-specific availability and dates.
-
-### 1.5 Tailoring
-Supports clothing repair requests for damaged garments. Users submit details (e.g., garment type, issue), optionally upload photos, and choose pickup/drop-off options. The request is routed to local tailoring partners or volunteers.
-
-## 🎯 Goal
-To provide a **flexible, accessible, and compassionate system** for clothing-related needs—ranging from donation and borrowing to emergency response and repair—while encouraging **community engagement**, **resource reuse**, and **social dignity**.
-
-
 ## Help_Category
 
 | category_id | string_key                    | description                                                                                               | path                     |
