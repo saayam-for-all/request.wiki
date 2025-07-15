@@ -86,10 +86,30 @@ CREATE TABLE Request_Additional_Info (
 );
 ```
 
+# 🧭 Help Categories – Overview
 
-# 👕 Clothing and Support – Overview
+## 🥝 Food & Essentials
+
+The **Food & Essentials** category helps users access food support, nutrition assistance, and basic grocery services through community volunteers or public resources. It includes subcategories for locating food banks, requesting grocery deliveries, or receiving cooking guidance.
+
+## 👕 Clothing and Support
 
 The **Clothing and Support** category offers a community-driven platform where users can **donate, borrow, repair, or request clothing assistance**. It addresses both regular and emergency needs through well-defined subcategories and workflows.
+
+## 🏠 Housing Assistance
+
+The **Housing Assistance** category supports users with a variety of housing-related needs, including **finding a roommate, renting guidance, home setup support, repairs, moving assistance**, and more. It offers both **remote** and **in-person** support through a structured request and volunteer matching system.
+
+## 🎓 Education & Career Support – Overview
+
+The **Education & Career Support** category empowers users by connecting them with volunteers who provide remote guidance for college applications, SOP and essay reviews, academic tutoring, and career preparation, including study group formation. All support is offered by vetted, non-commercial volunteers.
+
+## 🩺 Healthcare & Wellness – Overview
+
+The **Healthcare & Wellness** category helps users navigate basic health and wellness needs through safe, accessible, and non-clinical volunteer assistance. It includes medical navigation support, over-the-counter medicine pickup and delivery, mental wellness resources, appointment reminders, and general health education.
+## 👵 Elderly & Community Support – Overview 
+
+The **Elderly & Community Support** category provides non-medical assistance for seniors, including help with daily tasks, transportation, tech setup, meal support, and social connection—offered by trusted, trained volunteers through remote or in-person channels.
 
 ---
 
@@ -98,6 +118,10 @@ The **Clothing and Support** category offers a community-driven platform where u
 | category_id   | string_key                    | additional_info                                                                                               | path                     |
 |---------------|-------------------------------|---------------------------------------------------------------------------------------------------------------|--------------------------|
 | 0.0.0.0.0     | GENERAL_CATEGORY              | A general or fallback category used when no specific match is available.| 0.0.0.0.0                |
+| 1 | FOOD_AND_ESSENTIALS_SUPPORT | Parent category for all food and basic essentials-related assistance. | 1 |
+| 1.1 | FOOD_ASSISTANCE | Help users find food banks, pantries, and government meal programs. | 1/1.1 |
+| 1.2 | GROCERY_SHOPPING_AND_DELIVERY | Request help with grocery shopping and doorstep delivery by volunteers. | 1/1.2 |
+| 1.3 | COOKING_HELP | Users can request help from volunteers to assist with basic cooking and kitchen tasks. | 1/1.3 |
 | 2             | CLOTHING_SUPPORT              | Parent category for all clothing-related assistance and services.                                             | 2                        |
 | 2.1           | DONATE_CLOTHES                | Allow users (donors) to donate clothes based on their location.                                               | 2/2.1                    |
 | 2.2           | BORROW_CLOTHES                | Allow users to borrow clothes easily via the platform.                                                        | 2/2.2                    |
@@ -105,12 +129,47 @@ The **Clothing and Support** category offers a community-driven platform where u
 | 2.3.1         | EMERGENCY_CLOTHING_ASSISTANCE | Enable users in crisis situations (e.g., natural disasters, sudden displacement) to request clothing help.    | 2/2.3/2.3.1              |
 | 2.4           | SEASONAL_DRIVE_NOTIFICATION   | Notify users when seasonal clothing drives are active, allowing them to donate or request items.              | 2/2.4                    |
 | 2.5           | TAILORING                     | Users can request clothing repair (e.g., seams, zippers) via volunteers or local tailoring partners.          | 2/2.5                    |
+| 3 | HOUSING_SUPPORT | Parent category for all housing-related assistance and services. | 3 |
+| 3.1 | FIND_A_ROOMMATE | Help users find compatible roommates by posting listings or providing compatibility guidance. | 3/3.1 |
+| 3.2 | RENTING_SUPPORT | Assist with understanding rental agreements, finding rental listings, and navigating tenant rights. | 3/3.2 |
+| 3.3 | HOUSEHOLD_ITEM_EXCHANGE | Help users buy or sell secondhand furniture and home essentials (remote). | 3/3.3 |
+| 3.4 | MOVING_ASSISTANCE | In-person support for packing, sorting, or organizing small items during a move. | 3/3.4 |
+| 3.5 | CLEANING_HELP | In-person support for light cleaning tasks such as dusting, sweeping, and tidying common areas. | 3/3.5 |
+| 3.6 | HOME_REPAIR_SUPPORT | Support for non-urgent minor repairs like furniture fixes, plumbing, or appliance help. | 3/3.6 |
+| 3.7 | UTILITIES_SETUP | Assistance setting up internet, electricity, water, and other services during a move-in. | 3/3.7 |
+| 4 | EDUCATION_CAREER_SUPPORT | Parent category for education and career-related help. | 4 |
+| 4.1 | COLLEGE_APPLICATION_HELP | Guidance for navigating college application tasks. | 4/4.1 |
+| 4.2 | SOP_ESSAY_REVIEW | Review and feedback on SOPs, essays, and academic statements. | 4/4.2 |
+| 4.3 | TUTORING | Academic tutoring for specific subjects or standardized tests. | 4/4.3 |
+| 5 | HEALTHCARE_WELLNESS_SUPPORT | Parent category for health-related assistance and non-clinical wellness support. | 5 |
+| 5.1 | MEDICAL_NAVIGATION | Help users find appropriate professionals or clinics. | 5/5.1 |
+| 5.2 | MEDICINE_DELIVERY | Assist with OTC medication pickup or pharmacy navigation. | 5/5.2 |
+| 5.3 | MENTAL_WELLBEING_SUPPORT | Access general mental health resources or referrals. | 5/5.3 |
+| 5.4 | MEDICATION_REMINDERS | Set up non-clinical reminders for OTC medication or supplements. | 5/5.4 |
+| 5.5 | HEALTH_EDUCATION_GUIDANCE | Wellness awareness on hygiene, sleep, nutrition, etc. | 5/5.5 |
+| 6 | ELDERLY_SUPPORT | Parent category for elderly and community-related support. | 6 |
+| 6.1 | SENIOR_LIVING_RELOCATION | Help seniors find housing and assist with the moving process. | 6/6.1 |
+| 6.2 | DIGITAL_SUPPORT_FOR_SENIORS | Support with using phones, tablets, and apps. | 6/6.2 |
+| 6.3 | MEDICAL_HELP | Medication reminders or health device setup (non-clinical). | 6/6.3 |
+| 6.4 | ERRANDS_TRANSPORTATION | Assistance with errands or transport to appointments. | 6/6.4 |
+| 6.5 | SOCIAL_CONNECTION | Companionship and social activities (calls, walks, games). | 6/6.5 |
+| 6.6 | MEAL_SUPPORT | Help cooking meals or prepping food based on dietary needs. | 6/6.6 |
 
 
 ## Request_Additional_Info_Metadata
 
 | category_id | field_name_key     | field_type | status  |
 |-------------|--------------------|------------|---------|
+| 1.1 | preferred_meal_type | string | active |
+| 1.1 | dietary_restrictions | string | active |
+| 1.1 | household_size | int | active |
+| 1.2 | grocery_list | string | active |
+| 1.2 | delivery_address | string | active |
+| 1.2 | preferred_time | string | active |
+| 1.2 | payment_method | string | active |
+| 1.3 | cooking_task | string | active |
+| 1.3 | recipe_preference | string | active |
+| 1.3 | kitchen_equipment | string | active |
 | 2.1         | category            | string     | active  |
 | 2.1         | size                | string     | active  |
 | 2.1         | condition           | string     | active  |
@@ -133,12 +192,108 @@ The **Clothing and Support** category offers a community-driven platform where u
 | 2.5         | garment_details     | string     | active  |
 | 2.5         | images              | string     | active  |
 | 2.5         | delivery_method     | string     | active  |
+| 3.1 | city_zip_code | string | active |
+| 3.1 | rent_range | string | active |
+| 3.1 | property_type | string | active |
+| 3.1 | house_type | string | active |
+| 3.1 | agreement_type | string | active |
+| 3.1 | roommate_preferences | string | active |
+| 3.1 | additional_room_criteria | string | active |
+| 3.1 | availability_timeline | string | active |
+| 3.2 | document_uploaded | string | active |
+| 3.2 | help_type | string | active |
+| 3.2 | concerns | string | active |
+| 3.2 | urgency | string | active |
+| 3.3 | item_type | string | active |
+| 3.3 | listing_link | string | active |
+| 3.4 | move_in_address | string | active |
+| 3.4 | support_type | string | active |
+| 3.4 | special_needs | string | active |
+| 3.4 | num_helpers | int | active |
+| 3.4 | time_slot | string | active |
+| 3.5 | cleaning_area | string | active |
+| 3.5 | cleaning_type | string | active |
+| 3.6 | repair_type | string | active |
+| 3.6 | issue_description | string | active |
+| 3.7 | utility_type | string | active |
+| 3.7 | move_in_date | string | active |
+| 3.7 | location | string | active |
+| 4.1 | application_area | string | active |
+| 4.1 | uploaded_documents | string | active |
+| 4.1 | preferred_timeline | string | active |
+| 4.2 | document_type | string | active |
+| 4.2 | feedback_type | string | active |
+| 4.2 | deadline | string | active |
+| 4.3 | subject | string | active |
+| 4.3 | grade_level | string | active |
+| 4.3 | tutoring_mode | string | active |
+| 4.3 | availability | string | active |
+| 5.1 | location | string | active |
+| 5.1 | urgency_level | string | active |
+| 5.1 | accessibility_needs | string | active |
+| 5.1 | consultation_method | string | active |
+| 5.2 | delivery_type | string | active |
+| 5.2 | item_list | string | active |
+| 5.2 | address | string | active |
+| 5.2 | delivery_time | string | active |
+| 5.3 | help_type | string | active |
+| 5.3 | appointment_method | string | active |
+| 5.3 | zip_code | string | active |
+| 5.3 | provider_type | string | active |
+| 5.4 | reminder_method | string | active |
+| 5.4 | reminder_time | string | active |
+| 5.4 | repetition_schedule | string | active |
+| 5.4 | duration | string | active |
+| 5.5 | education_topic | string | active |
+| 5.5 | preferred_format | string | active |
+| 6.1 | preferred_location | string | active |
+| 6.1 | budget_range | string | active |
+| 6.1 | facility_type | string | active |
+| 6.1 | move_timeline | string | active |
+| 6.1 | amenities | string | active |
+| 6.1 | move_date | string | active |
+| 6.1 | move_address | string | active |
+| 6.1 | destination_address | string | active |
+| 6.1 | items_to_move | string | active |
+| 6.1 | assistance_type | string | active |
+| 6.2 | device_type | string | active |
+| 6.2 | device_brand | string | active |
+| 6.2 | tech_help_type | string | active |
+| 6.3 | medication_count | int | active |
+| 6.3 | reminder_type | string | active |
+| 6.3 | setup_mode | string | active |
+| 6.3 | health_device_type | string | active |
+| 6.4 | errand_type | string | active |
+| 6.4 | pickup_location | string | active |
+| 6.4 | delivery_location | string | active |
+| 6.4 | trip_type | string | active |
+| 6.4 | transport_mode | string | active |
+| 6.4 | accessibility_needs | string | active |
+| 6.4 | appointment_type | string | active |
+| 6.4 | scheduling_mode | string | active |
+| 6.5 | social_activity | string | active |
+| 6.5 | social_frequency | string | active |
+| 6.6 | meal_help_type | string | active |
+| 6.6 | meal_location | string | active |
+| 6.6 | dietary_preferences | string | active |
+| 6.6 | meal_schedule | string | active |
+
 ## 
 
 ## Request_Additional_Info
 
 | request_id | category_id | field_name_key     | field_value                      |
 |------------|-------------|--------------------|----------------------------------|
+| 3001 | 1.1 | preferred_meal_type | Vegetarian |
+| 3001 | 1.1 | dietary_restrictions | Gluten-Free |
+| 3001 | 1.1 | household_size | 4 |
+| 3002 | 1.2 | grocery_list | Rice, Milk, Eggs |
+| 3002 | 1.2 | delivery_address | 15 Willow Street, Apt 102 |
+| 3002 | 1.2 | preferred_time | 2025-07-18 11:00 AM |
+| 3002 | 1.2 | payment_method | Prepaid Voucher |
+| 3003 | 1.3 | cooking_task | Chopping and boiling vegetables |
+| 3003 | 1.3 | recipe_preference | Indian Curry |
+| 3003 | 1.3 | kitchen_equipment | Stove, Pot, Knife |
 | 2001       | 2.1         | category           | Winter Jackets                   |
 | 2001       | 2.1         | size               | L                                |
 | 2001       | 2.1         | condition          | Gently Used                      |
@@ -161,3 +316,55 @@ The **Clothing and Support** category offers a community-driven platform where u
 | 2005       | 2.5         | garment_details    | Jacket, zipper broken            |
 | 2005       | 2.5         | images             | zipper_issue.jpg                 |
 | 2005       | 2.5         | delivery_method    | Home Pickup                      |
+| 3001 | 3.1 | city_zip_code | 90210 |
+| 3001 | 3.1 | rent_range | $700 - $1000 |
+| 3001 | 3.1 | roommate_preferences | Pet Friendly, Quiet Hours |
+| 3002 | 3.2 | help_type | Understand tenant rights |
+| 3002 | 3.2 | document_uploaded | lease_agreement.pdf |
+| 3003 | 3.3 | item_type | Dining Table |
+| 3003 | 3.3 | listing_link | furniture-sale-listing.com/123 |
+| 3004 | 3.4 | move_in_address | 456 Oak Avenue |
+| 3004 | 3.4 | support_type | Lifting Boxes |
+| 3004 | 3.4 | time_slot | Morning |
+| 3005 | 3.6 | repair_type | Plumbing |
+| 3005 | 3.6 | issue_description | Leaky faucet in kitchen |
+| 3006 | 3.7 | utility_type | Electricity |
+| 3006 | 3.7 | move_in_date | 2025-08-01 |
+| 4001 | 4.1 | application_area | Resume Building |
+| 4001 | 4.1 | uploaded_documents | resume_draft.pdf |
+| 4001 | 4.1 | preferred_timeline | Within a week |
+| 4002 | 4.2 | document_type | SOP |
+| 4002 | 4.2 | feedback_type | Full Review |
+| 4002 | 4.2 | deadline | 2025-08-01 |
+| 4003 | 4.3 | subject | Math |
+| 4003 | 4.3 | grade_level | High School |
+| 4003 | 4.3 | tutoring_mode | Video Call |
+| 4003 | 4.3 | availability | Evenings, IST |
+| 5001 | 5.1 | location | New York, 10001 |
+| 5001 | 5.1 | consultation_method | Video Call |
+| 5001 | 5.1 | urgency_level | Soon |
+| 5002 | 5.2 | delivery_type | OTC Pickup |
+| 5002 | 5.2 | item_list | Vitamin C, Cough Syrup |
+| 5002 | 5.2 | address | 10 Elm Street |
+| 5002 | 5.2 | delivery_time | 2 PM - 5 PM |
+| 5003 | 5.3 | help_type | Self-Help Resources |
+| 5004 | 5.4 | reminder_method | SMS |
+| 5004 | 5.4 | reminder_time | 9 AM, 9 PM |
+| 5004 | 5.4 | repetition_schedule | Twice Daily |
+| 5004 | 5.4 | duration | 7 Days |
+| 5005 | 5.5 | education_topic | Nutrition Basics |
+| 5005 | 5.5 | preferred_format | PDF Booklet |
+| 5001 | 6.1 | preferred_location | San Jose, CA |
+| 5001 | 6.1 | facility_type | Assisted Living |
+| 5001 | 6.1 | amenities | Private Rooms, Meal Plans |
+| 5002 | 6.2 | tech_help_type | WhatsApp video call setup |
+| 5002 | 6.2 | device_type | Android Tablet |
+| 5003 | 6.3 | medication_count | 3 |
+| 5003 | 6.3 | reminder_type | Phone call |
+| 5004 | 6.4 | errand_type | Grocery shopping |
+| 5004 | 6.4 | pickup_location | 123 Main Street |
+| 5004 | 6.4 | delivery_location | 456 Oak Ave |
+| 5005 | 6.5 | social_activity | Phone chat |
+| 5005 | 6.5 | social_frequency | Weekly |
+| 5006 | 6.6 | meal_help_type | Cooking together |
+| 5006 | 6.6 | dietary_preferences | Vegetarian |
