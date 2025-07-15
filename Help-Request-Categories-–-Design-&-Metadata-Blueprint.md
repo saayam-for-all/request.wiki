@@ -95,15 +95,17 @@ The **Clothing and Support** category offers a community-driven platform where u
 
 ## Help_Category
 
-| category_id | string_key                    | additional_info                                                                                               | path                     |
-|-------------|-------------------------------|-----------------------------------------------------------------------------------------------------------|--------------------------|
-| 2           | CLOTHING_SUPPORT              | Parent category for all clothing-related assistance and services.                                         | 2                        |
-| 2.1         | DONATE_CLOTHES                | Allow users (donors) to donate clothes based on their location.                                           | 2/2.1                    |
-| 2.2         | BORROW_CLOTHES                | Allow users to borrow clothes easily via the platform.                                                    | 2/2.2                    |
-| 2.3         | EMERGENCY_ASSISTANCE          | Subcategory for emergency needs including clothing, food, and shelter during crises.                      | 2/2.3                    |
-| 2.3.1       | EMERGENCY_CLOTHING_ASSISTANCE | Enable users in crisis situations (e.g., natural disasters, sudden displacement) to request clothing help.| 2/2.3/2.3.1              |
-| 2.4         | SEASONAL_DRIVE_NOTIFICATION   | Notify users when seasonal clothing drives are active, allowing them to donate or request items.          | 2/2.4                    |
-| 2.5         | TAILORING                     | Users can request clothing repair (e.g., seams, zippers) via volunteers or local tailoring partners.      | 2/2.5                    |
+| category_id   | string_key                    | additional_info                                                                                               | path                     |
+|---------------|-------------------------------|---------------------------------------------------------------------------------------------------------------|--------------------------|
+| 0.0.0.0.0     | GENERAL_CATEGORY              | A general or fallback category used when no specific match is available.| 0.0.0.0.0                |
+| 2             | CLOTHING_SUPPORT              | Parent category for all clothing-related assistance and services.                                             | 2                        |
+| 2.1           | DONATE_CLOTHES                | Allow users (donors) to donate clothes based on their location.                                               | 2/2.1                    |
+| 2.2           | BORROW_CLOTHES                | Allow users to borrow clothes easily via the platform.                                                        | 2/2.2                    |
+| 2.3           | EMERGENCY_ASSISTANCE          | Subcategory for emergency needs including clothing, food, and shelter during crises.                          | 2/2.3                    |
+| 2.3.1         | EMERGENCY_CLOTHING_ASSISTANCE | Enable users in crisis situations (e.g., natural disasters, sudden displacement) to request clothing help.    | 2/2.3/2.3.1              |
+| 2.4           | SEASONAL_DRIVE_NOTIFICATION   | Notify users when seasonal clothing drives are active, allowing them to donate or request items.              | 2/2.4                    |
+| 2.5           | TAILORING                     | Users can request clothing repair (e.g., seams, zippers) via volunteers or local tailoring partners.          | 2/2.5                    |
+
 
 ## Request_Additional_Info_Metadata
 
