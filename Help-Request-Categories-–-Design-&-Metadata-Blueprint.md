@@ -41,11 +41,10 @@ Stores metadata definitions for dynamic fields required per help category.
 
 **Key Fields:**
 
-- `category_id`: Links to Help_Category
-
-- `field_name_key`: Field name (e.g., size, condition)
-
-- `field_type`: Data type (e.g., string, int, float)
+- `category_id`: Links to `Help_Category`
+- `field_name_key`: Field name (e.g., `size`, `condition`)
+- `field_type`: Data type (e.g., `string`, `int`, `float`)
+- `status`: Indicates whether the field is currently in use (`active` or `inactive`)
 
 **SQL Definition:**
 ```sql
@@ -53,7 +52,8 @@ Stores metadata definitions for dynamic fields required per help category.
 CREATE TABLE Request_Additional_Info_Metadata (
     category_id VARCHAR(50),
     field_name_key VARCHAR(100),
-    field_type VARCHAR(20), -- 'string', 'int', 'float'
+    field_type VARCHAR(20),         -- 'string', 'int', 'float'
+    status VARCHAR(10) DEFAULT 'active', -- 'active' or 'inactive'
     PRIMARY KEY (category_id, field_name_key)
 );
 ```
@@ -95,7 +95,7 @@ The **Clothing and Support** category offers a community-driven platform where u
 
 ## Help_Category
 
-| category_id | string_key                    | description                                                                                               | path                     |
+| category_id | string_key                    | additional_info                                                                                               | path                     |
 |-------------|-------------------------------|-----------------------------------------------------------------------------------------------------------|--------------------------|
 | 2           | CLOTHING_SUPPORT              | Parent category for all clothing-related assistance and services.                                         | 2                        |
 | 2.1         | DONATE_CLOTHES                | Allow users (donors) to donate clothes based on their location.                                           | 2/2.1                    |
@@ -107,30 +107,31 @@ The **Clothing and Support** category offers a community-driven platform where u
 
 ## Request_Additional_Info_Metadata
 
-| category_id | field_name_key     | field_type |
-|-------------|--------------------|------------|
-| 2.1         | category            | string     |
-| 2.1         | size                | string     |
-| 2.1         | condition           | string     |
-| 2.1         | image               | string     |
-| 2.1         | location            | string     |
-| 2.1         | drop_or_pickup      | string     |
-| 2.2         | item_name           | string     |
-| 2.2         | category            | string     |
-| 2.2         | size                | string     |
-| 2.2         | condition           | string     |
-| 2.2         | quantity            | int        |
-| 2.2         | image               | string     |
-| 2.2         | request_type        | string     |
-| 2.2         | pickup_datetime     | string     |
-| 2.3.1       | num_adults          | int        |
-| 2.3.1       | num_children        | int        |
-| 2.4         | alert_type          | string     |
-| 2.4         | size                | string     |
-| 2.4         | date_range          | string     |
-| 2.5         | garment_details     | string     |
-| 2.5         | images              | string     |
-| 2.5         | delivery_method     | string     |
+| category_id | field_name_key     | field_type | status  |
+|-------------|--------------------|------------|---------|
+| 2.1         | category            | string     | active  |
+| 2.1         | size                | string     | active  |
+| 2.1         | condition           | string     | active  |
+| 2.1         | image               | string     | active  |
+| 2.1         | location            | string     | active  |
+| 2.1         | drop_or_pickup      | string     | active  |
+| 2.2         | item_name           | string     | active  |
+| 2.2         | category            | string     | active  |
+| 2.2         | size                | string     | active  |
+| 2.2         | condition           | string     | active  |
+| 2.2         | quantity            | int        | active  |
+| 2.2         | image               | string     | active  |
+| 2.2         | request_type        | string     | active  |
+| 2.2         | pickup_datetime     | string     | active  |
+| 2.3.1       | num_adults          | int        | active  |
+| 2.3.1       | num_children        | int        | active  |
+| 2.4         | alert_type          | string     | active  |
+| 2.4         | size                | string     | active  |
+| 2.4         | date_range          | string     | active  |
+| 2.5         | garment_details     | string     | active  |
+| 2.5         | images              | string     | active  |
+| 2.5         | delivery_method     | string     | active  |
+## 
 
 ## Request_Additional_Info
 
