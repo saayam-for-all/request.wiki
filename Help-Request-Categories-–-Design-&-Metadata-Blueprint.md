@@ -100,14 +100,15 @@ The **Clothing and Support** category offers a community-driven platform where u
 
 The **Housing Assistance** category supports users with a variety of housing-related needs, including **finding a roommate, renting guidance, home setup support, repairs, moving assistance**, and more. It offers both **remote** and **in-person** support through a structured request and volunteer matching system.
 
-## 🎓 Education & Career Support – Overview
+## 🎓 Education & Career Support
 
 The **Education & Career Support** category empowers users by connecting them with volunteers who provide remote guidance for college applications, SOP and essay reviews, academic tutoring, and career preparation, including study group formation. All support is offered by vetted, non-commercial volunteers.
 
-## 🩺 Healthcare & Wellness – Overview
+## 🩺 Healthcare & Wellness
 
 The **Healthcare & Wellness** category helps users navigate basic health and wellness needs through safe, accessible, and non-clinical volunteer assistance. It includes medical navigation support, over-the-counter medicine pickup and delivery, mental wellness resources, appointment reminders, and general health education.
-## 👵 Elderly & Community Support – Overview 
+
+## 👵 Elderly & Community Support
 
 The **Elderly & Community Support** category provides non-medical assistance for seniors, including help with daily tasks, transportation, tech setup, meal support, and social connection—offered by trusted, trained volunteers through remote or in-person channels.
 
