@@ -118,45 +118,45 @@ The **Elderly & Community Support** category provides non-medical assistance for
 
 ## Help_Category
 
-| category_id   | string_key                    | additional_info                                                                                               | path                     | release  |
-|---------------|-------------------------------|---------------------------------------------------------------------------------------------------------------|--------------------------|-----------|
-| 0.0.0.0.0     | GENERAL_CATEGORY              | A general or fallback category used when no specific match is available.                                      | 0.0.0.0.0                | 1.0 MVP   |
-| 1             | FOOD_AND_ESSENTIALS_SUPPORT   | Parent category for all food and basic essentials-related assistance.                                         | 1                        | 1.0 MVP   |
-| 1.1           | FOOD_ASSISTANCE               | Help users find food banks, pantries, and government meal programs.                                           | 1/1.1                    | 1.0 MVP   |
-| 1.2           | GROCERY_SHOPPING_AND_DELIVERY| Request help with grocery shopping and doorstep delivery by volunteers.                                       | 1/1.2                    | 1.0 MVP   |
-| 1.3           | COOKING_HELP                  | Users can request help from volunteers to assist with basic cooking and kitchen tasks.                        | 1/1.3                    | 1.0 MVP   |
-| 2             | CLOTHING_SUPPORT              | Parent category for all clothing-related assistance and services.                                             | 2                        | 1.0 MVP   |
-| 2.1           | DONATE_CLOTHES                | Allow users (donors) to donate clothes based on their location.                                               | 2/2.1                    | 1.0 MVP   |
-| 2.2           | BORROW_CLOTHES                | Allow users to borrow clothes easily via the platform.                                                        | 2/2.2                    | 1.0 MVP   |
-| 2.3           | EMERGENCY_ASSISTANCE          | Subcategory for emergency needs including clothing, food, and shelter during crises.                          | 2/2.3                    | 1.0 MVP   |
-| 2.3.1         | EMERGENCY_CLOTHING_ASSISTANCE | Enable users in crisis situations (e.g., natural disasters, sudden displacement) to request clothing help.    | 2/2.3/2.3.1              | 1.0 MVP   |
-| 2.4           | SEASONAL_DRIVE_NOTIFICATION   | Notify users when seasonal clothing drives are active, allowing them to donate or request items.              | 2/2.4                    | 1.0 MVP   |
-| 2.5           | TAILORING                     | Users can request clothing repair (e.g., seams, zippers) via volunteers or local tailoring partners.          | 2/2.5                    | 1.0 MVP   |
-| 3             | HOUSING_SUPPORT               | Parent category for all housing-related assistance and services.                                              | 3                        | 1.0 MVP   |
-| 3.1           | FIND_A_ROOMMATE               | Help users find compatible roommates by posting listings or providing compatibility guidance.                 | 3/3.1                    | 1.0 MVP   |
-| 3.2           | RENTING_SUPPORT               | Assist with understanding rental agreements, finding rental listings, and navigating tenant rights.           | 3/3.2                    | 1.0 MVP   |
-| 3.3           | HOUSEHOLD_ITEM_EXCHANGE       | Help users buy or sell secondhand furniture and home essentials (remote).                                     | 3/3.3                    | 1.0 MVP   |
-| 3.4           | MOVING_ASSISTANCE             | In-person support for packing, sorting, or organizing small items during a move.                              | 3/3.4                    | 1.0 MVP   |
-| 3.5           | CLEANING_HELP                 | In-person support for light cleaning tasks such as dusting, sweeping, and tidying common areas.               | 3/3.5                    | 1.0 MVP   |
-| 3.6           | HOME_REPAIR_SUPPORT           | Support for non-urgent minor repairs like furniture fixes, plumbing, or appliance help.                       | 3/3.6                    | 1.0 MVP   |
-| 3.7           | UTILITIES_SETUP               | Assistance setting up internet, electricity, water, and other services during a move-in.                      | 3/3.7                    | 1.0 MVP   |
-| 4             | EDUCATION_CAREER_SUPPORT      | Parent category for education and career-related help.                                                        | 4                        | 1.0 MVP   |
-| 4.1           | COLLEGE_APPLICATION_HELP      | Guidance for navigating college application tasks.                                                            | 4/4.1                    | 1.0 MVP   |
-| 4.2           | SOP_ESSAY_REVIEW              | Review and feedback on SOPs, essays, and academic statements.                                                 | 4/4.2                    | 1.0 MVP   |
-| 4.3           | TUTORING                      | Academic tutoring for specific subjects or standardized tests.                                                | 4/4.3                    | 1.0 MVP   |
-| 5             | HEALTHCARE_WELLNESS_SUPPORT   | Parent category for health-related assistance and non-clinical wellness support.                              | 5                        | 1.0 MVP   |
-| 5.1           | MEDICAL_NAVIGATION            | Help users find appropriate professionals or clinics.                                                         | 5/5.1                    | 1.0 MVP   |
-| 5.2           | MEDICINE_DELIVERY             | Assist with OTC medication pickup or pharmacy navigation.                                                     | 5/5.2                    | 1.0 MVP   |
-| 5.3           | MENTAL_WELLBEING_SUPPORT      | Access general mental health resources or referrals.                                                          | 5/5.3                    | 1.0 MVP   |
-| 5.4           | MEDICATION_REMINDERS          | Set up non-clinical reminders for OTC medication or supplements.                                              | 5/5.4                    | 1.0 MVP   |
-| 5.5           | HEALTH_EDUCATION_GUIDANCE     | Wellness awareness on hygiene, sleep, nutrition, etc.                                                         | 5/5.5                    | 1.0 MVP   |
-| 6             | ELDERLY_SUPPORT               | Parent category for elderly and community-related support.                                                    | 6                        | 1.0 MVP   |
-| 6.1           | SENIOR_LIVING_RELOCATION      | Help seniors find housing and assist with the moving process.                                                 | 6/6.1                    | 1.0 MVP   |
-| 6.2           | DIGITAL_SUPPORT_FOR_SENIORS   | Support with using phones, tablets, and apps.                                                                 | 6/6.2                    | 1.0 MVP   |
-| 6.3           | MEDICAL_HELP                  | Medication reminders or health device setup (non-clinical).                                                   | 6/6.3                    | 1.0 MVP   |
-| 6.4           | ERRANDS_TRANSPORTATION        | Assistance with errands or transport to appointments.                                                         | 6/6.4                    | 1.0 MVP   |
-| 6.5           | SOCIAL_CONNECTION             | Companionship and social activities (calls, walks, games).                                                    | 6/6.5                    | 1.0 MVP   |
-| 6.6           | MEAL_SUPPORT                  | Help cooking meals or prepping food based on dietary needs.                                                   | 6/6.6                    | 1.0 MVP   |
+| cat_id | cat_name | cat_desc | description | path | release |
+| --- | --- | --- | --- | --- | --- |
+| 0.0.0.0.0 | GENERAL_CATEGORY | GENERAL_CATEGORY_DESC | A general or fallback category used when no specific match is available. | 0.0.0.0.0 | 1.0 MVP |
+| 1 | FOOD_AND_ESSENTIALS_SUPPORT | FOOD_AND_ESSENTIALS_SUPPORT_DESC | Parent category for all food and basic essentials-related assistance. | 1 | 1.0 MVP |
+| 1.1 | FOOD_ASSISTANCE | FOOD_ASSISTANCE_DESC | Help users find food banks, pantries, and government meal programs. | 1/1.1 | 1.0 MVP |
+| 1.2 | GROCERY_SHOPPING_AND_DELIVERY | GROCERY_SHOPPING_AND_DELIVERY_DESC | Request help with grocery shopping and doorstep delivery by volunteers. | 1/1.2 | 1.0 MVP |
+| 1.3 | COOKING_HELP | COOKING_HELP_DESC | Users can request help from volunteers to assist with basic cooking and kitchen tasks. | 1/1.3 | 1.0 MVP |
+| 2 | CLOTHING_SUPPORT | CLOTHING_SUPPORT_DESC | Parent category for all clothing-related assistance and services. | 2 | 1.0 MVP |
+| 2.1 | DONATE_CLOTHES | DONATE_CLOTHES_DESC | Allow users (donors) to donate clothes based on their location. | 2/2.1 | 1.0 MVP |
+| 2.2 | BORROW_CLOTHES | BORROW_CLOTHES_DESC | Allow users to borrow clothes easily via the platform. | 2/2.2 | 1.0 MVP |
+| 2.3 | EMERGENCY_ASSISTANCE | EMERGENCY_ASSISTANCE_DESC | Subcategory for emergency needs including clothing, food, and shelter during crises. | 2/2.3 | 1.0 MVP |
+| 2.3.1 | EMERGENCY_CLOTHING_ASSISTANCE | EMERGENCY_CLOTHING_ASSISTANCE_DESC | Enable users in crisis situations (e.g., natural disasters, sudden displacement) to request clothing help. | 2/2.3/2.3.1 | 1.0 MVP |
+| 2.4 | SEASONAL_DRIVE_NOTIFICATION | SEASONAL_DRIVE_NOTIFICATION_DESC | Notify users when seasonal clothing drives are active, allowing them to donate or request items. | 2/2.4 | 1.0 MVP |
+| 2.5 | TAILORING | TAILORING_DESC | Users can request clothing repair (e.g., seams, zippers) via volunteers or local tailoring partners. | 2/2.5 | 1.0 MVP |
+| 3 | HOUSING_SUPPORT | HOUSING_SUPPORT_DESC | Parent category for all housing-related assistance and services. | 3 | 1.0 MVP |
+| 3.1 | FIND_A_ROOMMATE | FIND_A_ROOMMATE_DESC | Help users find compatible roommates by posting listings or providing compatibility guidance. | 3/3.1 | 1.0 MVP |
+| 3.2 | RENTING_SUPPORT | RENTING_SUPPORT_DESC | Assist with understanding rental agreements, finding rental listings, and navigating tenant rights. | 3/3.2 | 1.0 MVP |
+| 3.3 | HOUSEHOLD_ITEM_EXCHANGE | HOUSEHOLD_ITEM_EXCHANGE_DESC | Help users buy or sell secondhand furniture and home essentials (remote). | 3/3.3 | 1.0 MVP |
+| 3.4 | MOVING_ASSISTANCE | MOVING_ASSISTANCE_DESC | In-person support for packing, sorting, or organizing small items during a move. | 3/3.4 | 1.0 MVP |
+| 3.5 | CLEANING_HELP | CLEANING_HELP_DESC | In-person support for light cleaning tasks such as dusting, sweeping, and tidying common areas. | 3/3.5 | 1.0 MVP |
+| 3.6 | HOME_REPAIR_SUPPORT | HOME_REPAIR_SUPPORT_DESC | Support for non-urgent minor repairs like furniture fixes, plumbing, or appliance help. | 3/3.6 | 1.0 MVP |
+| 3.7 | UTILITIES_SETUP | UTILITIES_SETUP_DESC | Assistance setting up internet, electricity, water, and other services during a move-in. | 3/3.7 | 1.0 MVP |
+| 4 | EDUCATION_CAREER_SUPPORT | EDUCATION_CAREER_SUPPORT_DESC | Parent category for education and career-related help. | 4 | 1.0 MVP |
+| 4.1 | COLLEGE_APPLICATION_HELP | COLLEGE_APPLICATION_HELP_DESC | Guidance for navigating college application tasks. | 4/4.1 | 1.0 MVP |
+| 4.2 | SOP_ESSAY_REVIEW | SOP_ESSAY_REVIEW_DESC | Review and feedback on SOPs, essays, and academic statements. | 4/4.2 | 1.0 MVP |
+| 4.3 | TUTORING | TUTORING_DESC | Academic tutoring for specific subjects or standardized tests. | 4/4.3 | 1.0 MVP |
+| 5 | HEALTHCARE_WELLNESS_SUPPORT | HEALTHCARE_WELLNESS_SUPPORT_DESC | Parent category for health-related assistance and non-clinical wellness support. | 5 | 1.0 MVP |
+| 5.1 | MEDICAL_NAVIGATION | MEDICAL_NAVIGATION_DESC | Help users find appropriate professionals or clinics. | 5/5.1 | 1.0 MVP |
+| 5.2 | MEDICINE_DELIVERY | MEDICINE_DELIVERY_DESC | Assist with OTC medication pickup or pharmacy navigation. | 5/5.2 | 1.0 MVP |
+| 5.3 | MENTAL_WELLBEING_SUPPORT | MENTAL_WELLBEING_SUPPORT_DESC | Access general mental health resources or referrals. | 5/5.3 | 1.0 MVP |
+| 5.4 | MEDICATION_REMINDERS | MEDICATION_REMINDERS_DESC | Set up non-clinical reminders for OTC medication or supplements. | 5/5.4 | 1.0 MVP |
+| 5.5 | HEALTH_EDUCATION_GUIDANCE | HEALTH_EDUCATION_GUIDANCE_DESC | Wellness awareness on hygiene, sleep, nutrition, etc. | 5/5.5 | 1.0 MVP |
+| 6 | ELDERLY_SUPPORT | ELDERLY_SUPPORT_DESC | Parent category for elderly and community-related support. | 6 | 1.0 MVP |
+| 6.1 | SENIOR_LIVING_RELOCATION | SENIOR_LIVING_RELOCATION_DESC | Help seniors find housing and assist with the moving process. | 6/6.1 | 1.0 MVP |
+| 6.2 | DIGITAL_SUPPORT_FOR_SENIORS | DIGITAL_SUPPORT_FOR_SENIORS_DESC | Support with using phones, tablets, and apps. | 6/6.2 | 1.0 MVP |
+| 6.3 | MEDICAL_HELP | MEDICAL_HELP_DESC | Medication reminders or health device setup (non-clinical). | 6/6.3 | 1.0 MVP |
+| 6.4 | ERRANDS_TRANSPORTATION | ERRANDS_TRANSPORTATION_DESC | Assistance with errands or transport to appointments. | 6/6.4 | 1.0 MVP |
+| 6.5 | SOCIAL_CONNECTION | SOCIAL_CONNECTION_DESC | Companionship and social activities (calls, walks, games). | 6/6.5 | 1.0 MVP |
+| 6.6 | MEAL_SUPPORT | MEAL_SUPPORT_DESC | Help cooking meals or prepping food based on dietary needs. | 6/6.6 | 1.0 MVP |
 
 ## Request_Additional_Info_Metadata
 
@@ -285,90 +285,14 @@ The **Elderly & Community Support** category provides non-medical assistance for
 | request_id | category_id | field_name_key | field_value |
 | --- | --- | --- | --- |
 | 3001 | 1.1 | PREFERRED_MEAL_TYPE | Vegetarian |
-| 3001 | 1.1 | DIETARY_RESTRICTIONS | Gluten-Free |
-| 3001 | 1.1 | HOUSEHOLD_SIZE | 4 |
-| 3002 | 1.2 | GROCERY_LIST | Rice, Milk, Eggs |
-| 3002 | 1.2 | DELIVERY_ADDRESS | 15 Willow Street, Apt 102 |
-| 3002 | 1.2 | PREFERRED_TIME | 7/18/2025 11:00 |
-| 3002 | 1.2 | PAYMENT_METHOD | Prepaid Voucher |
-| 3003 | 1.3 | COOKING_TASK | Chopping and boiling vegetables |
-| 3003 | 1.3 | RECIPE_PREFERENCE | Indian Curry |
 | 3003 | 1.3 | KITCHEN_EQUIPMENT | Stove, Pot, Knife |
 | 2001 | 2.1 | CATEGORY | Winter Jackets |
-| 2001 | 2.1 | SIZE | L |
-| 2001 | 2.1 | CONDITION | Gently Used |
-| 2001 | 2.1 | IMAGE | winter_jacket.jpg |
-| 2001 | 2.1 | LOCATION | 5th Street Shelter |
-| 2001 | 2.1 | DROP_OR_PICKUP | Drop-off |
-| 2002 | 2.2 | ITEM_NAME | Boyâ€™s Hoodie |
-| 2002 | 2.2 | CATEGORY | Kids |
-| 2002 | 2.2 | SIZE | M |
-| 2002 | 2.2 | CONDITION | New |
-| 2002 | 2.2 | QUANTITY | 2 |
-| 2002 | 2.2 | IMAGE | hoodie_kids.jpg |
-| 2002 | 2.2 | REQUEST_TYPE | Borrow temporarily |
-| 2002 | 2.2 | PICKUP_DATETIME | 7/20/2025 10:30 |
-| 2003 | 2.3.1 | NUM_ADULTS | 2 |
-| 2003 | 2.3.1 | NUM_CHILDREN | 3 |
-| 2004 | 2.4 | ALERT_TYPE | Summer Essentials |
-| 2004 | 2.4 | SIZE | L |
-| 2004 | 2.4 | DATE_RANGE | 2025-08-10 to 2025-08-12 |
-| 2005 | 2.5 | GARMENT_DETAILS | Jacket, zipper broken |
-| 2005 | 2.5 | IMAGES | zipper_issue.jpg |
-| 2005 | 2.5 | DELIVERY_METHOD | Home Pickup |
-| 3001 | 3.1 | CITY_ZIP_CODE | 90210 |
-| 3001 | 3.1 | RENT_RANGE | $700 - $1000 |
-| 3001 | 3.1 | ROOMMATE_PREFERENCES | Pet Friendly, Quiet Hours |
-| 3002 | 3.2 | HELP_TYPE | Understand tenant rights |
-| 3002 | 3.2 | DOCUMENT_UPLOADED | lease_agreement.pdf |
-| 3003 | 3.3 | ITEM_TYPE | Dining Table |
-| 3003 | 3.3 | LISTING_LINK | furniture-sale-listing.com/123 |
-| 3004 | 3.4 | MOVE_IN_ADDRESS | 456 Oak Avenue |
-| 3004 | 3.4 | SUPPORT_TYPE | Lifting Boxes |
-| 3004 | 3.4 | TIME_SLOT | Morning |
-| 3005 | 3.6 | REPAIR_TYPE | Plumbing |
-| 3005 | 3.6 | ISSUE_DESCRIPTION | Leaky faucet in kitchen |
-| 3006 | 3.7 | UTILITY_TYPE | Electricity |
-| 3006 | 3.7 | MOVE_IN_DATE | 8/1/2025 |
-| 4001 | 4.1 | APPLICATION_AREA | Resume Building |
-| 4001 | 4.1 | UPLOADED_DOCUMENTS | resume_draft.pdf |
-| 4001 | 4.1 | PREFERRED_TIMELINE | Within a week |
-| 4002 | 4.2 | DOCUMENT_TYPE | SOP |
-| 4002 | 4.2 | FEEDBACK_TYPE | Full Review |
-| 4002 | 4.2 | DEADLINE | 8/1/2025 |
-| 4003 | 4.3 | SUBJECT | Math |
-| 4003 | 4.3 | GRADE_LEVEL | High School |
-| 4003 | 4.3 | TUTORING_MODE | Video Call |
-| 4003 | 4.3 | AVAILABILITY | Evenings, IST |
-| 5001 | 5.1 | LOCATION | New York, 10001 |
-| 5001 | 5.1 | CONSULTATION_METHOD | Video Call |
-| 5001 | 5.1 | URGENCY_LEVEL | Soon |
-| 5002 | 5.2 | DELIVERY_TYPE | OTC Pickup |
-| 5002 | 5.2 | ITEM_LIST | Vitamin C, Cough Syrup |
-| 5002 | 5.2 | ADDRESS | 10 Elm Street |
-| 5002 | 5.2 | DELIVERY_TIME | 2 PM - 5 PM |
-| 5003 | 5.3 | HELP_TYPE | Self-Help Resources |
-| 5004 | 5.4 | REMINDER_METHOD | SMS |
-| 5004 | 5.4 | REMINDER_TIME | 9 AM, 9 PM |
-| 5004 | 5.4 | REPETITION_SCHEDULE | Twice Daily |
-| 5004 | 5.4 | DURATION | 7 Days |
-| 5005 | 5.5 | EDUCATION_TOPIC | Nutrition Basics |
 | 5005 | 5.5 | PREFERRED_FORMAT | PDF Booklet |
 | 5001 | 6.1 | PREFERRED_LOCATION | San Jose, CA |
 | 5001 | 6.1 | FACILITY_TYPE | Assisted Living |
-| 5001 | 6.1 | AMENITIES | Private Rooms, Meal Plans |
-| 5002 | 6.2 | TECH_HELP_TYPE | WhatsApp video call setup |
-| 5002 | 6.2 | DEVICE_TYPE | Android Tablet |
-| 5003 | 6.3 | MEDICATION_COUNT | 3 |
-| 5003 | 6.3 | REMINDER_TYPE | Phone call |
-| 5004 | 6.4 | ERRAND_TYPE | Grocery shopping |
-| 5004 | 6.4 | PICKUP_LOCATION | 123 Main Street |
-| 5004 | 6.4 | DELIVERY_LOCATION | 456 Oak Ave |
-| 5005 | 6.5 | SOCIAL_ACTIVITY | Phone chat |
-| 5005 | 6.5 | SOCIAL_FREQUENCY | Weekly |
-| 5006 | 6.6 | MEAL_HELP_TYPE | Cooking together |
 | 5006 | 6.6 | DIETARY_PREFERENCES | Vegetarian |
 
+\* These values will be generated dynamically
 
 
 ## 1.0 MVP Supported Help Request Categories
