@@ -88,32 +88,6 @@ CREATE TABLE Request_Additional_Info (
 );
 ```
 
-# 🧭 Help Categories – Overview
-
-## 🥝 Food & Essentials
-
-The **Food & Essentials** category helps users access food support, nutrition assistance, and basic grocery services through community volunteers or public resources. It includes subcategories for locating food banks, requesting grocery deliveries, or receiving cooking guidance.
-
-## 👕 Clothing and Support
-
-The **Clothing and Support** category offers a community-driven platform where users can **donate, borrow, repair, or request clothing assistance**. It addresses both regular and emergency needs through well-defined subcategories and workflows.
-
-## 🏠 Housing Assistance
-
-The **Housing Assistance** category supports users with a variety of housing-related needs, including **finding a roommate, renting guidance, home setup support, repairs, moving assistance**, and more. It offers both **remote** and **in-person** support through a structured request and volunteer matching system.
-
-## 🎓 Education & Career Support
-
-The **Education & Career Support** category empowers users by connecting them with volunteers who provide remote guidance for college applications, SOP and essay reviews, academic tutoring, and career preparation, including study group formation. All support is offered by vetted, non-commercial volunteers.
-
-## 🩺 Healthcare & Wellness
-
-The **Healthcare & Wellness** category helps users navigate basic health and wellness needs through safe, accessible, and non-clinical volunteer assistance. It includes medical navigation support, over-the-counter medicine pickup and delivery, mental wellness resources, appointment reminders, and general health education.
-
-## 👵 Elderly & Community Support
-
-The **Elderly & Community Support** category provides non-medical assistance for seniors, including help with daily tasks, transportation, tech setup, meal support, and social connection—offered by trusted, trained volunteers through remote or in-person channels.
-
 ---
 
 ## Help_Category
