@@ -17,13 +17,12 @@ This contains fields a help request object can represent.
 ## RequestStatus Enum
 Represents various states a help request can transition through.
 -	Created  
--	Pending_Volunteer_Assignment <-- volunteer assignment
--	Being_Managed
--	Completed 
+-	Matching Volunteer
+-	Managed
+-	Closed 
 -	Cancelled
 -	Deleted
--	Rated_By_Requestor
--	Rated_By_Volunteer
+
 
 ## RequestPriority Enum
 Represents values a help request's urgency/importance level can have.
