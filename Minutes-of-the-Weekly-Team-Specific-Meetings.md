@@ -31,3 +31,20 @@ This page is designed to document weekly check-in updates where team members sha
 
 ---
 
+<details>
+<summary>Meeting - 09/04/2025</summary>
+
+### Time:  
+- 3:00 PM - 4:00 PM (60 minutes) 
+
+
+### Meeting Lead:  
+- Bhavana Kuppadapu, Yash Bhavsar, Rao 
+
+### Attendees:  
+- Shariq, Fatima, Pallavi Chitrada
+
+
+### Topics Discussed:    
+   - **Progress:** Shariq made changes in the new API and discussed it with Rao. Rao suggested documenting his classes in Java for future explanation about the classes. Pallavi joined from the database team since the Bkend team needed some assistance for integration. Fatima and Shariq are working on issue#42.
+   - **Challenges/Blockers:** Unable to connect the database with the API. 
