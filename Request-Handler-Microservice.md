@@ -31,16 +31,13 @@ Represents values a help request's urgency/importance level can have.
 -	High
 -	Critical (Note: we will NOT handle any life threatening use cases)
 
-## RequestCategory Enum (We have a separate doc for these categories)
-Represents values for type of help request can have.
--	Technical Support
--	Financial Support
--	Legal Support
--	Other
+## RequestCategory Enum ([We have a separate doc for these categories](https://github.com/saayam-for-all/request/wiki/Categories-of-Help-Requests))
+Represents values for the category of help request can have.
+
 
 ## Request For enum
 -	Self
--	Other<-- User is filing request for others. This other person does NOT have account with our system. We need a little more description of this person such as age, sex, language preference etc. These fields will be conditionally shown on the screen.
+-	Other<-- User is filing request for others. This other person does NOT have account with our system. We should first create this user in our system before creating the request. We need a little more description of this person such as age, sex, language preference etc. These fields will be conditionally shown on the screen.
 
 ## RequestType Enum
 Represents values type of help request. This is helpful for service providers in understanding the nature of the request and how best to assist the user.
