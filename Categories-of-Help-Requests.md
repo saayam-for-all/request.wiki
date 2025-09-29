@@ -89,6 +89,17 @@ CREATE TABLE Request_Additional_Info (
 ```
 
 ---
+## 🧭 Endpoints
+
+| Method | Endpoint                                      | Description                                             | Response Type                 |
+|--------|-----------------------------------------------|---------------------------------------------------------|-------------------------------|
+| GET    | `/api/helpCategories`                         | Get all help categories in a hierarchical structure     | `List<HelpCategoryDto>`       |
+| GET    | `/api/helpCategories/parent/{parentId}`       | Get immediate children of a specific parent category ID | `List<HelpCategoryMapDto>`    |
+| GET    | `/api/helpCategories/{catId}`                 | Get categories that start with the given catId prefix   | `List<HelpCategory>`          |
+| GET    | `/api/helpCategories/categoryMap`             | Get full flat map of parent-child category relations    | `Map<String, List<String>>`   |
+
+---
+---
 
 ## Help_Category
 
