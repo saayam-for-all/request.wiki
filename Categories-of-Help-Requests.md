@@ -99,7 +99,6 @@ CREATE TABLE Request_Additional_Info (
 | GET    | `/api/helpCategories/categoryMap`             | Get full flat map of parent-child category relations    | `Map<String, List<String>>`   |
 
 ---
----
 
 ## Help_Category
 
