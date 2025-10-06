@@ -52,7 +52,7 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 
 <details>
-<summary>Meeting - 09/01/2025</summary>
+<summary>Meeting - 10/01/2025</summary>
 
 ### Time:  
 - 1 PM - 1:30 PM (30 minutes) 
