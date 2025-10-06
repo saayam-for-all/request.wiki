@@ -48,3 +48,39 @@ This page is designed to document weekly check-in updates where team members sha
 ### Topics Discussed:    
    - **Progress:** Shariq made changes in the new API and discussed it with Rao. Rao suggested documenting his classes in Java for future explanation about the classes. Pallavi joined from the database team since the Bkend team needed some assistance for integration. Fatima and Shariq are working on issue#42.
    - **Challenges/Blockers:** Unable to connect the database with the API. 
+
+---
+
+<details>
+<summary>Meeting - 09/01/2025</summary>
+
+### Time:  
+- 1 PM - 1:30 PM (30 minutes) 
+
+
+### Meeting Lead:  
+- Sriya Avirneni, Yash Bhavsar
+
+### Attendees:  
+- Neeraj, Shariq, Fara, Chandra, Satish, Rishab, Ranjitha, Poojan, Ayan, Shams.
+
+
+### Topics Discussed:    
+   - **Progress:** 
+Neeraj – Currently working on Issue #10.
+
+Shariq and Fara – Collaborating with the Database team; once the database work is complete, they will move on to the API and enums.
+
+Chandra – Assigned to Issue #41, working with Pallavi. Will begin once Pallavi provides the necessary updates.
+
+Satish – Working on Issue #40 with Madhuri. They encountered a database setup issue and are coordinating with a senior developer to resolve it.
+
+Rishab – Newly onboarded and currently working on the onboarding issue ticket.
+
+Ranjitha – Self-assigned Issue #17.
+
+Ayan – Requested GitHub access to collaborate with Ranjitha on Issue #17.
+   - **Challenges/Blockers:** None
+
+
+---
