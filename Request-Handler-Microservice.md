@@ -19,7 +19,7 @@ Represents various states a help request can transition through.
 -	Created  
 -	Matching Volunteer
 -	Managed
--	Closed 
+-	Resolved 
 -	Cancelled
 -	Deleted
 
