@@ -11,6 +11,31 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 
 <details>
+<summary>Meeting - 10/22/2025</summary>
+
+### Time:  
+- 1 PM - 1:30 PM (30 minutes) 
+
+
+### Meeting Lead:  
+- Bhavana Kuppadapu
+
+### Attendees:  
+- Shariq, Fara, Chandra, Manojna, sneha, Ranjitha, Ayan
+
+
+### Topics Discussed:    
+   - **Progress:** 
+    chandra - working on issue 41
+    sneha - is new and have not been assigned a task yet
+    ranjitha - working on the crud operations issue 17
+    Ayan - have been assigned to issue 17, but assigned newly to the edit request page details page issue 49
+    shariq and fara - worked on the issue 47,done with the request enum creation
+   - **Challenges/Blockers:** None
+
+---
+
+<details>
 <summary>Meeting - 08/28/2025</summary>
 
 ### Time:  
