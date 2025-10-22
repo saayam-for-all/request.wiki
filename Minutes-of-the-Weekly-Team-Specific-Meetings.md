@@ -6,7 +6,7 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 
 ## Table of Contents  
-- Every Tuesday at 11 AM PST our request microservices meeting is scheduled.   
+- Every wednesday at 1 PM PST our request microservices meeting is scheduled.   
 
 ---
 
