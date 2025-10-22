@@ -26,6 +26,7 @@ This page is designed to document weekly check-in updates where team members sha
 
 ### Topics Discussed:    
    - **Progress:** 
+
 Chandra - working on issue 41.
 
 Sneha - is new and have not been assigned a task yet.
