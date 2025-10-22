@@ -26,11 +26,16 @@ This page is designed to document weekly check-in updates where team members sha
 
 ### Topics Discussed:    
    - **Progress:** 
-    chandra - working on issue 41
-    sneha - is new and have not been assigned a task yet
-    ranjitha - working on the crud operations issue 17
-    Ayan - have been assigned to issue 17, but assigned newly to the edit request page details page issue 49
-    shariq and fara - worked on the issue 47,done with the request enum creation
+Chandra - working on issue 41.
+
+Sneha - is new and have not been assigned a task yet.
+
+Ranjitha - working on the crud operations issue 17.
+
+Ayan - have been assigned to issue 17, but assigned newly to the edit request page details page issue 49.
+
+Shariq and fara - worked on the issue 47,done with the request enum creation.
+
    - **Challenges/Blockers:** None
 
 ---
