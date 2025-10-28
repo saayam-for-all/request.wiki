@@ -266,6 +266,12 @@ CREATE TABLE Request_Additional_Info (
 
 ## Request_Additional_Info
 
+List type should be like this:
+1.1.A Meal Type
+  1.1.A.1 Vegetarian
+  1.1.A.2 Non Vegetarian
+  1.1.A.3 Kosher
+
 | request_id | category_id | field_name_key | field_value |
 | --- | --- | --- | --- |
 | 3001 | 1.1 | PREFERRED_MEAL_TYPE | Vegetarian |
