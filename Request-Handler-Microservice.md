@@ -22,6 +22,8 @@ Represents various states a help request can transition through.
 -	Resolved 
 -	Cancelled
 -	Deleted
+-       Rated By Beneficiary
+-       Rated By Volunteer
 
 
 ## RequestPriority Enum
