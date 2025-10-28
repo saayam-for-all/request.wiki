@@ -146,7 +146,7 @@ CREATE TABLE Request_Additional_Info (
 
 | category_id | field_name_key | field_type | status |
 | --- | --- | --- | --- |
-| 1.1.A | PREFERRED_MEAL_TYPE | string | active |
+| 1.1.A | PREFERRED_MEAL_TYPE | list | active |
 | 1.1.B | DIETARY_RESTRICTIONS | string | active |
 | 1.1.C | HOUSEHOLD_SIZE | int | active |
 | 1.2.A | GROCERY_LIST | string | active |
