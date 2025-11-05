@@ -9,6 +9,33 @@ This page is designed to document weekly check-in updates where team members sha
 - Every wednesday at 1 PM PST our request microservices meeting is scheduled.   
 
 ---
+<details>
+<summary>Meeting - 11/05/2025</summary>
+
+### Time:  
+- 1:00 PM – 2:20 PM PST
+
+### Meeting Lead:  
+- Usha, Sriya Avirneni
+
+### Attendees:  
+- Rao, Yashasvi Reddy, Neeraj Ghate, Rishab
+
+### Topics Discussed:    
+   - **Progress:**  
+
+Rishab – Working on issue 10 and collaborating with Yashasvi and Neeraj.
+
+Neeraj – Working on issue 10.
+
+Yashasvi – Collaborating with Neeraj and Rishab (Send Notification Services).
+
+   - **Challenges/Blockers:**  
+
+Discussed in today’s meeting and resolved by Rao.
+
+---
+</details>
 
 <details>
 <summary>Meeting - 10/22/2025</summary>
