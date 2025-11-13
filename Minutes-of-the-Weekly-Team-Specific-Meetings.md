@@ -7,6 +7,36 @@ This page is designed to document weekly check-in updates where team members sha
 
 ## Table of Contents  
 - Every wednesday at 1 PM PST our request microservices meeting is scheduled.   
+---
+<details>
+<summary>Meeting - 11/12/2025</summary>
+
+### Time:  
+- 1:00 PM – 2:00 PM PST
+
+### Project Manager's:  
+- Bhavana, Sriya Avirneni, Usha Sree
+
+### Attendees:  
+- Rao, Yashasvi Reddy, Neeraj Ghate, Rishab, Anurag Choubey, Kavana Manvi, Sriya Avirneni, Bhavana, Ushasree, Ranjitha Narayana, Ayan Gorai, Fara Fatima, Satish Mallikarjun, Madhuri Reddy, Manojna Angara, Siddhartha
+
+### Topics Discussed:    
+
+#### **Progress:**  
+- **Rishab** – Working on Issue 10 and collaborating with Yashasvi and Neeraj.  
+- **Neeraj** – Working on Issue 10.  
+- **Yashasvi** – Collaborating with Neeraj and Rishab (Send Notification Services).  
+- **Anurag Choubey** – Trying to run a dev branch locally. Working on Issue 22. Adding unit tests and understanding the code.  
+- **Kavana Manvi** – New volunteer; working in the healthcare category and adding subcategories.  
+- **Ranjitha Narayana** – Working on the comments tab; reached out to the Database team to create a table for comments.  
+- **Ayan Gorai** – Working on details; faced DB issues and resolved them. Created DB tables and needs to create pipelines.
+- **Fara Fatima** – Issue 41; creating help request. 
+- **Madhuri Reddy** – Issue 46; figured out implementation logic and will finish it by next week.  
+- **Manojna Angara** – Working on Issue 48 and also supporting other security-related issues.  
+- **Siddhartha** – New volunteer; will pick an issue this week and assist Ayan.  
+
+#### **Challenges/Blockers:**  
+- Discussed in today’s meeting and resolved by Rao.  
 
 ---
 <details>
