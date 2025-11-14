@@ -18,7 +18,7 @@ This page is designed to document weekly check-in updates where team members sha
 - Bhavana, Sriya Avirneni, Usha Sree
 
 ### Attendees:  
-- Rao, Yashasvi Reddy, Neeraj Ghate, Rishab, Anurag Choubey, Kavana Manvi, Sriya Avirneni, Bhavana, Ushasree, Ranjitha Narayana, Ayan Gorai, Fara Fatima, Satish Mallikarjun, Madhuri Reddy, Manojna Angara, Siddhartha
+- Rao, Yashasvi Reddy, Neeraj Ghate, Rishab, Anurag Choubey, Kavana Manvi, Sriya Avirneni, Bhavana, Ushasree, Ranjitha Narayana, Ayan Gorai, Fara Fatima, Satish Mallikarjun, Madhuri Reddy, Manojna Angara, Siddhartha, Chandra Teja Kurapati
 
 ### Topics Discussed:    
 
@@ -34,6 +34,7 @@ This page is designed to document weekly check-in updates where team members sha
 - **Madhuri Reddy** – Issue 46; figured out implementation logic and will finish it by next week.  
 - **Manojna Angara** – Working on Issue 48 and also supporting other security-related issues.  
 - **Siddhartha** – New volunteer; will pick an issue this week and assist Ayan.  
+- **Chandra Teja Kurapati** - Working on issue 41. Completed "Create Request" story.
 
 #### **Challenges/Blockers:**  
 - Discussed in today’s meeting and resolved by Rao.  
