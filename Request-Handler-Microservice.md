@@ -20,8 +20,8 @@ Represents various states a help request can transition through.
 -	Matching Volunteer
 -	In Progress
 -	Resolved 
--	Cancelled
--	Deleted
+-	Cancelled <-- Done by our system admins because it is a bad request or beneficiary is NOT responding
+-	Deleted <-- Done by the beneficiary
 -       Rated By Beneficiary
 -       Rated By Volunteer
 
