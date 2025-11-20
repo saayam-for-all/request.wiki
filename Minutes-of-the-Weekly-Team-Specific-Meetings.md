@@ -6,7 +6,30 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 
 ## Table of Contents  
-- Every wednesday at 1 PM PST our request microservices meeting is scheduled.   
+- Every wednesday at 1 PM PST our request microservices meeting is scheduled.  
+<details>
+<summary>Meeting - 11/19/2025</summary>
+
+### Time:  
+- 1:00 PM – 2:00 PM PST
+
+### Project Manager's:  
+- Ushasree
+
+### Attendees:  
+- Rao, Fara Fatima, Rishab Muzhangathu, Vanitha Sannaobappa, Span Shah, Chandra tej, Prashant Salunke
+
+### Topics Discussed:    
+
+#### **Progress:**  
+- **Vanitha & Sapan**- New volunteers waiting to be assigned tasks
+- **Rishab** – Working on Issue 10; working with Neeraj, waiting on AWS access likely to complete by the end of the week. 
+- **Issue 17**- Waiting on database team to create database to create a new table   
+- **Prashant** - Assigned new task by Rao. 
+
+#### **Challenges/Blockers:**  
+- Discussed in today’s meeting and resolved by Rao.  
+ 
 ---
 <details>
 <summary>Meeting - 11/12/2025</summary>
