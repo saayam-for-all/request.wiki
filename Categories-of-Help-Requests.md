@@ -144,7 +144,7 @@ CREATE TABLE Request_Additional_Info (
 
 ## Request_Additional_Info_Metadata
 
-| category_id | field_name_key | field_type | status |
+| field_id | field_name_key | field_type | status |
 | --- | --- | --- | --- |
 | 1.1.A | PREFERRED_MEAL_TYPE | list | active |
 | 1.1.B | DIETARY_RESTRICTIONS | string | active |
