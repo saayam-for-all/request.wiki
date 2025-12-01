@@ -43,7 +43,7 @@ Stores metadata definitions for dynamic fields required per help category.
 
 **Key Fields:**
 
-- `category_id`: Links to `Help_Category`
+- `field_id`: Links to `Help_Category`
 - `field_name_key`: Field name (e.g., `size`, `condition`)
 - `field_type`: Data type (e.g., `string`, `int`, `float`)
 - `status`: Indicates whether the field is currently in use (`active` or `inactive`)
