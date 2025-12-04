@@ -8,6 +8,30 @@ This page is designed to document weekly check-in updates where team members sha
 ## Table of Contents  
 - Every wednesday at 1 PM PST our request microservices meeting is scheduled.  
 <details>
+<summary>Meeting - 12/03/2025</summary>
+
+### Time:  
+- 1:00 PM – 2:00 PM PST
+
+### Project Manager's:  
+- Bhavana, Ushasree
+
+### Attendees:  
+- Rao, bhavana, ushasree, Rishab Muzhangathu, Ayan, Prashant Salunke, Ranjitha, Sahana, Yashasvi
+
+### Topics Discussed:    
+
+#### **Progress:**  
+- **Ayan**- working on the request detail api and already created an api checking the functionality
+- **Rishab & Yashasvi** – Working on Issue 10; working with Neeraj, have some challenges with volunteer team checking with volunteer team 
+- **Ranjitha* - working on the issue 17, waiting on the db team to create request_comment table in database
+- **Prashant** - Assigned new task by Rao. 
+
+#### **Challenges/Blockers:**  
+- Discussed in today’s meeting and resolved by Rao.  
+ 
+---
+<details>
 <summary>Meeting - 11/19/2025</summary>
 
 ### Time:  
