@@ -2,7 +2,36 @@
 
 **Purpose:**  
 This page is designed to document weekly check-in updates where team members share what they worked on, what they are working on, and any blocks they’re facing, keeping everyone aligned, improving collaboration, and removing roadblocks to ensure smooth progress and project transparency.
+---
+## Table of Contents  
+- Every wednesday at 1 PM PST our request microservices meeting is scheduled.  
+<details>
+<summary>Meeting - 12/10/2025</summary>
 
+### Time:  
+- 1:00 PM – 2:00 PM PST
+
+### Project Manager's:  
+- Ushasree
+
+### Attendees:  
+- Rao, Ushasree,Suraj Reddy Alluri, Neeraj Ghate, Ayan Gora, Rishab Muzhangathu, Yashasvi Musku, Sri Chanran Balankundhi, Prashant Salunke, Ranjitha*
+
+
+### Topics Discussed:    
+
+#### **Progress:**  
+- **Suraj Alluri** – Working on the *Create Help Request* page; needs access to the `application.properties` file.  
+- **Rishab Muzhangathu** – Working on Issue 10 (asynchronous notifications) and inclusion of Step Functions.  
+- **Neeraj Ghate** – Working on Issue 10.  
+- **Yashasvi Musku** – Working on Issue 10 and collaborating with Rishab and Neeraj.  
+- **Sri Charan Balakundhi**  
+- **Ayan Ghate** – Working on Issue 49 (Enable Edit Functionality for Help Request Details Page). Code completed; waiting on confirmation regarding additional help tabs. Code sent to testing.  
+- **Prashant Salunke** – Not actively working on an issue yet; waiting to connect with another volunteer for support. If not possible, will self-assign a new task from the repo.
+- **Ranjitha Narayana*** - Table is created by database team will verify the code changes with the latest code  
+
+#### **Challenges/Blockers:**  
+- Discussed in today’s meeting and resolved by Rao. 
 ---
 
 ## Table of Contents  
