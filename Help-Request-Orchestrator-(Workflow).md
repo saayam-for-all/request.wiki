@@ -1,0 +1,1 @@
+Every help request that comes into our system goes through a specific workflow. This workflow is executed by AWS StepFunction service. Following diagram illustrates this flow:
