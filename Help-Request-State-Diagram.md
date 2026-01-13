@@ -4,12 +4,12 @@ Following diagram summarizes various states it goes through in our implementatio
 ## States
 
 - **Created**: Initial state when a new matching request is created
-- **MatchingVolunteer**: System actively searching for suitable volunteers
-- **InProgress**: Volunteer has accepted and the assignment is active
-- **ReassignmentRequested**: A change in assignment has been requested
+- **Matching Volunteer**: System actively searching for suitable volunteers
+- **In Progress**: Lead volunteer has accepted and request is being handled by the lead volunteer
+- **Reassignment Requested**: A change in assignment has been requested
 - **Resolved**: Assignment successfully completed
-- **RatedByBeneficiary**: Beneficiary has rated the volunteer
-- **RatedByVolunteer**: Volunteer has rated the beneficiary
+- **Rated by Beneficiary**: Beneficiary has rated the volunteer
+- **Rated By Volunteer**: Volunteer has rated the beneficiary
 - **Cancelled**: Request has been cancelled
-- **Deleted**: Record has been removed from the system
+- **Deleted**: Request has been removed from the system
 - **End**: Terminal state (indicated by the bullseye symbol)
