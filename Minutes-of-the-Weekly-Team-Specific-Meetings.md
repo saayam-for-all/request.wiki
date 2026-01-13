@@ -4,6 +4,30 @@
 This page is designed to document weekly check-in updates where team members share what they worked on, what they are working on, and any blocks they’re facing, keeping everyone aligned, improving collaboration, and removing roadblocks to ensure smooth progress and project transparency.
 ---
 ## Table of Contents  
+- Every Wednesday at 1 PM PST our request microservices meeting is scheduled.  
+<details>
+<summary>Meeting - 01/07/2025</summary>
+
+### Time:  
+- 1:00 PM – 2:00 PM PST
+
+### Project Manager's:  
+- Ushasree
+
+### Attendees:  
+- Ushasree, Rishab Muzhangathu, Suraj Alluri, Vanitha Sannaobappa 
+
+### Topics Discussed:    
+
+#### **Progress:**  
+- **Rishab** – Working on Issue 10 and issue 1; have some blockers with step function diagram implementation, waiting to discuss with exec team and Rao 
+- **Suraj Alluri** – Working on the issue 53 *Create Help Request* page ; waiting on test team to test code in the volunteer req team to implement the same code 
+- **Vanitha** - New volunteer onboarding is completing initial task  
+
+#### **Challenges/Blockers:**  
+- Discussed in the team meeting   
+ 
+## Table of Contents  
 - Every wednesday at 1 PM PST our request microservices meeting is scheduled.  
 <details>
 <summary>Meeting - 12/10/2025</summary>
