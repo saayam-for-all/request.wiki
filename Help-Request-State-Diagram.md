@@ -1,5 +1,5 @@
 Following diagram summarizes various states it goes through in our implementation:
-![request_state_diagram](https://github.com/user-attachments/assets/332366ec-b78e-454a-8fcc-f09c256ad7c4)
+![request_state_diagram](https://github.com/user-attachments/assets/400789cd-5045-437f-bc4e-8922d9c49218)
 
 ## States
 
