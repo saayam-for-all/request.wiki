@@ -4,7 +4,28 @@
 This page is designed to document weekly check-in updates where team members share what they worked on, what they are working on, and any blocks they’re facing, keeping everyone aligned, improving collaboration, and removing roadblocks to ensure smooth progress and project transparency.
 ---
 ## Table of Contents  
-- Every Wednesday at 1 PM PST our request microservices meeting is scheduled.  
+- Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
+<details>
+<summary>Meeting - 01/21/2026</summary>
+
+### Time:  
+- 1:00 PM – 2:00 PM PST
+
+### Project Manager's:  
+- Usha
+
+### Attendees:  
+- Usha, Hemalatha Shanmugam, Rishab Muzhangathu, Neeraj Ghate, Prashant Salunke   
+
+#### **Progress:**  
+- **Rishab** – Working on issue 1;discussing blockers with exec team and in conversation with Rao about Step function diagram
+- **Prashant** – Working on the issue 47 *Create Enumerations for Request Instance* ; assigned the task today and will start working on it 
+- **Neeraj Ghate** - Working on issue 10 *Send Asynchronous Notifications to Users* SQS created by Rishab on Dec 5th. Will work on creating a payload 
+- **Hemalatha Shanmugam**- New volunteer just got github and AWS access. Is working on the initial setup and task. Will get help from Rishab to get started working on the first task
+
+#### **Challenges/Blockers:**  
+- Discussed in the meeting 
+---
 <details>
 <summary>Meeting - 01/14/2026</summary>
 
