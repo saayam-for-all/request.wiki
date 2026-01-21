@@ -6,6 +6,24 @@ This page is designed to document weekly check-in updates where team members sha
 ## Table of Contents  
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.  
 <details>
+<summary>Meeting - 01/14/2026</summary>
+
+### Time:  
+- 1:00 PM – 2:00 PM PST
+
+### Project Manager's:  
+- Ushasree
+
+### Attendees:  
+- Usha, No attendance from developers or leads   
+
+#### **Progress:**  
+- N/A  
+
+#### **Challenges/Blockers:**  
+- N/A   
+---
+<details>
 <summary>Meeting - 01/07/2026</summary>
 
 ### Time:  
@@ -26,9 +44,7 @@ This page is designed to document weekly check-in updates where team members sha
 
 #### **Challenges/Blockers:**  
 - Discussed in the team meeting   
- 
-## Table of Contents  
-- Every wednesday at 1 PM PST our request microservices meeting is scheduled.  
+--- 
 <details>
 <summary>Meeting - 12/10/2025</summary>
 
@@ -57,9 +73,7 @@ This page is designed to document weekly check-in updates where team members sha
 #### **Challenges/Blockers:**  
 - Discussed in today’s meeting and resolved by Rao. 
 ---
-
-## Table of Contents  
-- Every wednesday at 1 PM PST our request microservices meeting is scheduled.  
+ 
 <details>
 <summary>Meeting - 12/03/2025</summary>
 
