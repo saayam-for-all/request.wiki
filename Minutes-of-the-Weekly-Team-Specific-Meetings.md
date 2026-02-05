@@ -6,6 +6,29 @@ This page is designed to document weekly check-in updates where team members sha
 ## Table of Contents  
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 <details>
+<summary>Meeting - 02/04/2026</summary>
+
+### Time:  
+- 1:00 PM – 2:00 PM PST
+
+### Project Manager's:  
+- Usha
+
+### Attendees:  
+- Usha, Yashasvi Musku, Rishab Muzhangathu, Prashant Salunke, Anu, Gopi Kotadiya   
+
+#### **Progress:**  
+- **Prashant Salunke**- #issue 47 Enable e-num based entities. Verified the code base, exposing the missing gate API's.  
+- **Gopi Kotadiya**- New volunteer, Joined in Jan 1st week, Part of req team/ volunteer team 
+issues with project set up- getting help from Yashasvi   
+- **Yashasvi Musku**- #issue 10 implementing notification service. Done with SQS integration. Working on SNS topic. Neeraj is taking a break for a month from Saayam  
+- **Anu**- Part of Gen AI joining req microservices to take up task. will work on  initial task issue37 getting started 
+- **Rishab** - Step function diagram, working on task assigned by Rao 
+
+#### **Challenges/Blockers:**  
+- Discussed in the meeting
+--- 
+<details>
 <summary>Meeting - 01/21/2026</summary>
 
 ### Time:  
@@ -76,7 +99,7 @@ This page is designed to document weekly check-in updates where team members sha
 - Ushasree
 
 ### Attendees:  
-- Rao, Ushasree,Suraj Reddy Alluri, Neeraj Ghate, Ayan Gora, Rishab Muzhangathu, Yashasvi Musku, Sri Chanran Balankundhi, Prashant Salunke, Ranjitha*
+- Rao, Ushasree,Suraj Reddy Alluri, Neeraj Ghate, Ayan Gora, Rishab Muzhangathu, Yashasvi Musku, Sri Charan Balankundhi, Prashant Salunke, Ranjitha*
 
 
 ### Topics Discussed:    
