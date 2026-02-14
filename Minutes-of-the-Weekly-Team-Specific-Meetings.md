@@ -18,10 +18,10 @@ This page is designed to document weekly check-in updates where team members sha
 - Usha, Suraj Alluri, Yashwanth Kumar Chunduri, Hemalatha Shanmugham, Prashant Salunke   
 
 #### **Progress:**  
--**Yashwanth**- Working on Getting started and initial task setup. Running the code. 
--**Hemalatha Shanmugham**- Assigned BA #issue 26 
--**Suraj Alluri**-Working on issue 53. blockers and challenges cleared by Rao and exec team
--**Prashant Salunke**- issue 47 Verifying API's for req status and req type 
+- **Yashwanth**- Working on Getting started and initial task setup. Running the code. 
+- **Hemalatha Shanmugham**- Assigned BA #issue 26 
+- **Suraj Alluri**-Working on issue 53. blockers and challenges cleared by Rao and exec team
+- **Prashant Salunke**- issue 47 Verifying API's for req status and req type 
 
 #### **Challenges/Blockers:**  
 - Discussed in the meeting by Suraj 
