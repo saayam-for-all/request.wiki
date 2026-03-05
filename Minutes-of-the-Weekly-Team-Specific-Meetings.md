@@ -6,6 +6,27 @@ This page is designed to document weekly check-in updates where team members sha
 ## Table of Contents  
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 <details>
+<summary>Meeting - 03/04/2026</summary>
+
+### Time:  
+- 1:00 PM – 2:00 PM PST
+
+### Project Manager's:  
+- Usha
+
+### Attendees:  
+- Usha, Linda Sunil, Yashwanth Kumar Chunduri, Hemalatha Shanmugham, Prashant Salunke   
+
+#### **Progress:**  
+- **Yashwanth**- Working on issue #47 Running the code. 
+- **Hemalatha Shanmugham**- Assigned BA #issue 26 , Providing API Support for Create help request and additional fields req issue 57, 58
+- **Linda Sunil**- Part of Volunteer team, doing initial setup and getting started #37
+- **Prashant Salunke**- working on issue 47  
+
+#### **Challenges/Blockers:**  
+- Discussed in the meeeting
+---
+<details>
 <summary>Meeting - 02/11/2026</summary>
 
 ### Time:  
