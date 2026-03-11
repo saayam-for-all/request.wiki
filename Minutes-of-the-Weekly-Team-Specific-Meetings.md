@@ -5,6 +5,30 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 ## Table of Contents  
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
+---
+<details>
+<summary>Meeting - 03/11/2026</summary>
+
+### Time:  
+- 1:00 PM – 2:00 PM PST
+
+### Project Manager's:  
+- Usha, Giritej
+
+### Attendees: 
+- Saivarun paruchuri, Yashwanth Kumar Chunduri, Jahnavi Ravi, Prashant Salunke, Giritej Naidu    
+
+#### **Progress:**  
+- **Prashant Salunke**- #issue 47 Implemented API's. Reach out to Pallavi for database support     
+- **Yashwanth Kumar Chunduri**- #issue49 Implemented code. Waiting on some support/implementation from frontend team to clarify a new things. Will push the code to test branch once that is done
+- **Jahnavi Ravi**- Part of volunteer team, helping out the request team to provide API support for the Get Help request and additional fiealds issue #57, #58 
+- **Saivarun Paruchuri**- New volunteer joined Saayam yesterday. Waiting on GitHub access 
+- **Giritej**- Joined as a new project manager.  
+
+
+#### **Challenges/Blockers:**  
+- Discussed in the meeeting
+-----
 <details>
 <summary>Meeting - 03/04/2026</summary>
 
