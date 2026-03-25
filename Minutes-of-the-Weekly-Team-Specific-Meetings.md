@@ -7,6 +7,34 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 ---
 <details>
+<summary>Meeting - 03/25/2026</summary>
+
+### Time:  
+- 1:00 PM – 2:00 PM PST
+
+### Project Manager's:  
+- Usha, Giritej, Siddardth 
+
+### Attendees: 
+- Usha,Giritej Naidu, Siddardth Pathipaka, Saivarun Paruchuri, Yashwanth Kumar Chunduri, Jahnavi Ravi, Prashant Salunke, Shariq Ahmed, Kousalya, Linda Sunil, Chandrateja Kurapati, Harshawardhan TV, Sai Nikhil Reddy Kunduri        
+
+#### **Progress:**  
+- **Chandrateja Kurapati**- finished writing the code for get help req API support needs to push code to dev branch
+- **Prashant Salunke**- #issue 47  Reimplementing the function in the control and service layer. Database part is resolved. Can finish the issue and close it by the end of the week.
+- **Yashwanth Kumar Chunduri**- #issue49 Implemented code. Waiting on create help req with additional help req to be implemented to test code. Assigned new issue BA issue #64  
+- **Linda Sunil**- Has to still start working on code implementation of issue #59
+- **Saivarun Paruchuri**- Waiting on GitHub access will start working on getting started tasks #37
+- **Kousalya** -Waiting on GitHub access will start working on getting started tasks #37
+- **Harshawardhan TV**- New volunteer submitted GitHub access 
+- **Sai Nikhil Reddy Kunduri**- New volunteer submitted GitHub access
+- **Siddardth Pathipaka**- Joined as new project manager    
+
+
+
+#### **Challenges/Blockers:**  
+- Discussed in the meeting and solved by Shariq
+---
+<details>
 <summary>Meeting - 03/11/2026</summary>
 
 ### Time:  
