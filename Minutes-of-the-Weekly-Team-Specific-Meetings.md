@@ -7,6 +7,49 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 ---
 <details>
+<summary>Meeting - 04/01/2026</summary>
+
+### Time:  
+- 1:00 PM – 2:00 PM PST
+
+### Project Manager's:  
+- Siddardth, Usha, GiriTej
+
+### Attendees:  
+- Siddardth Pathipaka, Ushasree Perakalapudi, GiriTej Naidu, Aniruddha, Saivarun Paruchuri, Janvi, Suraj, Yashwant, Sudharshan, Shubham, Gaurav, Shasank
+
+#### **Progress:**  
+- **Gaurav** - #issue 37: Recently joined; was traveling last week, getting started today  
+- **Janvi** - #issue 58: Create help request API implemented and hosted on AWS Lambda for front-end integration; working with Rashmi on additional fields before raising PR to dev branch  
+- **Suraj** - #issue 53: Started file attachment implementation building on Janvi's prior work; updates to be posted in group  
+- **Yashwant** - #issue 49: Additional fields code complete and tested; pending front-end integration with Rashmi; to push code to dev branch with Janvi's assistance  
+- **Yashwant** - #issue 64: BA task; required details received from BA team today, beginning to look into it  
+- **Sudharshan** - #issue 37: New joiner; has both GitHub and AWS access; assigned to issue 37 to begin onboarding  
+- **Shubham** - #issue 37: New joiner; GitHub invite received but needs to switch primary email before accepting; to be assigned to issue 37 once confirmed  
+- **Saivarun** - #issue 37: GitHub access delayed; resubmitted access form (specifying "request" repo only, not "request backend") after coordination with Siddardth and Sharanya  
+- **Aniruddha** - #issue 37: Submitted AWS access form; to be assigned to issue 37 after GitHub organization access is granted  
+- **Shasank** - #issue 37: Pending AWS access; will be assigned to issue 37 upon confirmation  
+
+#### **Challenges/Blockers:**  
+- Saivarun did not receive GitHub access despite Sharanya indicating it was granted; resolved by resubmitting the access form specifying "request" repository only — Siddardth to notify Sharanya once resubmission is confirmed  
+- Multiple new joiners (Aniruddha, Saivarun, Shasank) still awaiting AWS access approval  
+- Yashwant unsure how to push code to dev branch; Sharik unavailable — Janvi agreed to assist; Yashwant to schedule a sync with Janvi  
+- Janvi holding PR to dev branch until front-end integration with Rashmi is finalized  
+- Shubham needs to switch primary email before accepting GitHub organization invite  
+- GitHub repositories are public for viewing, but organization membership is required for issue assignments  
+
+#### **Action Items:**  
+- **Siddardth**: Coordinate with Sharanya to confirm Saivarun's GitHub access after form resubmission  
+- **Janvi**: Assist Yashwant with dev branch deployment process for issue 49  
+- **Janvi**: Continue front-end integration with Rashmi for issue 58 until demo-ready before raising PR to dev branch  
+- **Yashwant**: Push code to dev branch for issue 49; coordinate with Rashmi on front-end integration; begin work on BA issue 64  
+- **Suraj**: Complete file attachment feature (issue 53) and post updates in group  
+- **Gaurav, Sudharshan**: Complete issue 37 environment setup  
+- **Aniruddha, Shubham, Shasank**: Complete issue 37 after access confirmation  
+- **Siddardth**: Post meeting minutes in project documentation  
+
+---
+<details>
 <summary>Meeting - 03/25/2026</summary>
 
 ### Time:  
