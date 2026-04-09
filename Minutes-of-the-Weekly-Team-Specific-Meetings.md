@@ -13,26 +13,26 @@ This page is designed to document weekly check-in updates where team members sha
 - 1:00 PM – 2:00 PM PST
 
 ### Project Manager's:  
-•⁠  ⁠Siddardth, GiriTej
+-  ⁠Siddardth, GiriTej
 
 ### Attendees:  
-•⁠  ⁠Siddardth Pathipaka, GiriTej Naidu, Rishab Muzhangathu, Sudharshan Madhavan, Suraj Reddy, Saivarun Paruchuri (joined, could not be heard)
+-  ⁠Siddardth Pathipaka, GiriTej Naidu, Rishab Muzhangathu, Sudharshan Madhavan, Suraj Reddy, Saivarun Paruchuri (joined, could not be heard)
 
 #### *Progress:*  
-•⁠  ⁠*Sudharshan* - #issue 37: Completed getting started issue; set up project in local environment; now ready to move to feature work and assigned to assist Rishab with step functions
-•⁠  ⁠*Rishab* - Step Functions: Returned after a 2-week absence; working on identifying all Lambda functions required for the step function workflow (Start → Created → Matching Volunteers); clarified that SQS/SNS integration (issue #47) is a priority for relaying request state updates to the front end; assigned Sudharshan as collaborator; to sync with Usha on current priority issues for the 1.0 MVP release
-•⁠  ⁠*Suraj* - #issue 53: File attachment implementation ongoing; built on top of Janvi's completed work; no blockers; expects to complete by next week; will coordinate with Rashmi for front-end integration once done
+-⁠  ⁠*Sudharshan* - #issue 37: Completed getting started issue; set up project in local environment; now ready to move to feature work and assigned to assist Rishab with step functions
+-  ⁠*Rishab* - Step Functions: Returned after a 2-week absence; working on identifying all Lambda functions required for the step function workflow (Start → Created → Matching Volunteers); clarified that SQS/SNS integration (issue #47) is a priority for relaying request state updates to the front end; assigned Sudharshan as collaborator; to sync with Usha on current priority issues for the 1.0 MVP release
+-⁠  ⁠*Suraj* - #issue 53: File attachment implementation ongoing; built on top of Janvi's completed work; no blockers; expects to complete by next week; will coordinate with Rashmi for front-end integration once done
 
 #### *Challenges/Blockers:*  
-•⁠  ⁠Saivarun joined the call but was not audible and could not provide an update
-•⁠  ⁠Rishab has been absent for 2 weeks and is not on Slack; needs to re-sync with Usha on updated priority issues and current state of the 1.0 MVP scope
+-  ⁠Saivarun joined the call but was not audible and could not provide an update
+-⁠  ⁠Rishab has been absent for 2 weeks and is not on Slack; needs to re-sync with Usha on updated priority issues and current state of the 1.0 MVP scope
 
 #### *Action Items:*  
-•⁠  ⁠*Siddardth*: Follow up with Usha on priority issues for 1.0 MVP release and communicate to the team
-•⁠  ⁠*Rishab*: Text Usha directly to get updated priority list and current issue ownership; re-join Slack
-•⁠  ⁠*Sudharshan*: Message Rishab on Slack to schedule a sync on step functions and Lambda function identification
-•⁠  ⁠*Rishab & Sudharshan*: Begin working together on step function workflow — identify all Lambda functions needed up to the matching volunteer stage, starting with SQS/SNS integration (issue #47)
-•⁠  ⁠*Suraj*: Complete file attachment feature (#issue 53) and coordinate with Rashmi for front-end integration
+-⁠  ⁠*Siddardth*: Follow up with Usha on priority issues for 1.0 MVP release and communicate to the team
+-⁠  ⁠*Rishab*: Text Usha directly to get updated priority list and current issue ownership; re-join Slack
+-⁠  ⁠*Sudharshan*: Message Rishab on Slack to schedule a sync on step functions and Lambda function identification
+-⁠  ⁠*Rishab & Sudharshan*: Begin working together on step function workflow — identify all Lambda functions needed up to the matching volunteer stage, starting with SQS/SNS integration (issue #47)
+-⁠  ⁠*Suraj*: Complete file attachment feature (#issue 53) and coordinate with Rashmi for front-end integration
 
 
 ---
