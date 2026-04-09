@@ -6,6 +6,38 @@ This page is designed to document weekly check-in updates where team members sha
 ## Table of Contents  
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
+<details>
+<summary>Meeting - 04/08/2026</summary>
+
+### Time:  
+- 4:41 PM (GMT-4:00), Wed Apr 8, 2026
+
+### Project Manager's:  
+- Siddardth, GiriTej
+
+### Attendees:  
+- Siddardth Pathipaka, GiriTej Naidu, Rishab Muzhangathu, Sudharshan Madhavan, Suraj Reddy, Saivarun Paruchuri (joined, could not be heard)
+
+> **Note:** Usha was absent — no meeting reminder was sent, which led to low attendance. Several volunteers may not have known the meeting was happening.
+
+#### **Progress:**  
+- **Sudharshan** - #issue 37: Completed getting started issue; set up project in local environment; now ready to move to feature work and assigned to assist Rishab with step functions
+- **Rishab** - Step Functions: Returned after a 2-week absence; working on identifying all Lambda functions required for the step function workflow (Start → Created → Matching Volunteers); clarified that SQS/SNS integration (issue #47) is a priority for relaying request state updates to the front end; assigned Sudharshan as collaborator; to sync with Usha on current priority issues for the 1.0 MVP release
+- **Suraj** - #issue 53: File attachment implementation ongoing; built on top of Janvi's completed work; no blockers; expects to complete by next week; will coordinate with Rashmi for front-end integration once done
+
+#### **Challenges/Blockers:**  
+- Usha absent and unreachable; no meeting reminder was sent, resulting in low developer turnout
+- Saivarun joined the call but was not audible and could not provide an update
+- Rishab has been absent for 2 weeks and is not on Slack; needs to re-sync with Usha on updated priority issues and current state of the 1.0 MVP scope
+- Priority issue list for the 1.0 MVP release (discussed with Rao last week) not yet communicated to the full team
+
+#### **Action Items:**  
+- **Siddardth**: Follow up with Usha on priority issues for 1.0 MVP release and communicate to the team
+- **Rishab**: Text Usha directly to get updated priority list and current issue ownership; re-join Slack
+- **Sudharshan**: Message Rishab on Slack to schedule a sync on step functions and Lambda function identification
+- **Rishab & Sudharshan**: Begin working together on step function workflow — identify all Lambda functions needed up to the matching volunteer stage, starting with SQS/SNS integration (issue #47)
+- **Suraj**: Complete file attachment feature (#issue 53) and coordinate with Rashmi for front-end integration
+
 ---
 <details>
 <summary>Meeting - 04/01/2026</summary>
