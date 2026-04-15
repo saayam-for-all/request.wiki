@@ -5,7 +5,47 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 ## Table of Contents  
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
+<details>
+<summary>Meeting - 04/15/2026</summary>
 
+### Time:  
+- 1:00 PM – 2:00 PM PDT
+
+### Project Manager's:  
+- Siddardth, GiriTej
+
+### Attendees:  
+- Siddardth Pathipaka, GiriTej Naidu, Shubham Mendapara, Yashwanth Kumar Chundru, Aniruddha Rajnekar, Linda Sunil, Shashank Reddy
+
+> **Note:** Jahnavi Ravi was unable to attend due to an ongoing interview process; update submitted offline.
+
+#### **Progress:**  
+- **Jahnavi Ravi** - #issue 58: Front-end integration complete and deployed on AWS Lambda; only remaining step is raising a PR for code changes; test branch is currently behind the dev branch — needs to sit down with leads to resolve before PR can be raised
+- **Shubham Mendapara** - #issue 37: Had GitHub access issues due to accepting the org invite with a non-primary email; re-submitted access form with primary GitHub ID during the meeting; access resolved — assigned to issue 37 (Getting Started)
+- **Yashwanth Kumar Chundru** - #issue 49: Development complete and working in local environment; facing deployment issues on AWS; front-end integration with Rashmi pending deployment resolution; to reach out to Suraj for assistance and leave an ETA comment on the GitHub issue
+- **Aniruddha Rajnekar** - #issue 37: AWS access form reply had gone to spam; re-submitted form; received GitHub org access during the call (granted by Aishwarya Zadaw); to complete local environment setup — assigned to issue 37 (Getting Started)
+- **Linda Sunil** - #issue 59: Blocker — was coordinating with Hema for guidance, who has since left the organization; directed to reach out to senior developers (Suraj and others mentioned by Rao) for continued support
+- **Shashank Reddy** - #issue 10: Had submitted AWS access form twice (Apr 14 and Apr 15) without response; access resolved after meeting — to begin work on issue 10, coordinate with Yashasvi, and post ETA on GitHub
+
+#### **Challenges/Blockers:**  
+- Jahnavi's PR for issue 58 is blocked — test branch is behind the dev branch; requires a sync with leads to fix before PR can be raised
+- Shubham's GitHub invite was accepted under a non-primary email, making his username invisible in the org — resolved by re-submitting with the correct primary ID
+- Aniruddha's initial AWS access email went directly to spam; delayed onboarding by several weeks — resolved during the call
+- Shashank submitted the AWS access form twice with no response prior to the meeting — access expedited and resolved post-meeting
+- Yashwanth's code is working locally but failing on AWS deployment for issue 49; Suraj to assist with resolution
+- Linda's issue 59 point of contact (Hema) has left the organization; needs reassignment of support contact
+
+#### **Action Items:**  
+- **Siddardth**: Schedule a sync with Jahnavi and leads to resolve test branch being behind dev so she can raise her PR for issue 58
+- **Siddardth**: Coordinate with HR/Aishwarya to expedite remaining access requests; follow up with Shubham via WhatsApp once primary GitHub ID is confirmed
+- **Jahnavi**: Raise PR for issue 58 once test/dev branch discrepancy is resolved with leads
+- **Shubham**: Complete issue 37 (Getting Started) environment setup now that access is confirmed
+- **Aniruddha**: Complete local project setup for issue 37 and notify the group when done
+- **Shashank**: Begin work on issue 10 now that AWS access is confirmed; coordinate with Yashasvi and post ETA on the GitHub issue
+- **Yashwanth**: Reach out to Suraj for help resolving AWS deployment issues for issue 49; comment ETA on GitHub issue once resolved; coordinate with Rashmi for front-end integration
+- **Linda**: Reach out to Suraj or other senior developers (per Rao's guidance) for unblocking issue 59
+
+---
 <details>
 <summary>Meeting - 04/08/2026</summary>
 
