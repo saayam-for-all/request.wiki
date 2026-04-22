@@ -5,6 +5,52 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 ## Table of Contents  
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
+
+<details>
+<summary>Meeting - 04/22/2026</summary>
+
+### Time:  
+- 1:00 PM – 2:00 PM PDT
+
+### Project Manager's:  
+- Siddardth, Giritej
+
+### Attendees:  
+- Siddardth, Giritej, Janvi, Suraj, Yashwant, Shubham, Pradnya, Linda, Gaurav
+
+> **Note:** Some team members were absent — Siddardth to request updates from absent members via group chat.
+
+#### **Progress:**  
+- **Janvi** - #issue 58: Blocked on test/dev branch permissions; working with Suraj to resolve; available for additional work in the meantime — assigned to Task #26 (Rashmi's request)
+- **Shubham** - #issue 37: Completed environment setup; needs guidance on next steps — to be paired with Pradnya who completed the same issue 3 days ago
+- **Pradnya** - #issue 37: Completed; assigned to #issue 47 (create enumerations) to work alongside Yashwant; also serving as collaborator and guide for Shubham on issue 37
+- **Linda** - #issue 59 (API support - get help request): Resolved blockers after Friday's meeting with Rao; working with Ramya for additional support; **ETA: Saturday**
+- **Suraj** - #issue 53 (File attachment): Local testing complete; APIs sent to frontend team; waiting on frontend verification; **ETA: Next week**
+- **Yashwant** - #issue 50/49: Blocked on AWS DB read/write access; Suraj coordinating with AWS team; advised to complete local testing in the meantime
+- **Gaurav** - #issue 37: Recently onboarded; pending assignment to a senior developer for pairing
+
+#### **Challenges/Blockers:**  
+- Janvi blocked on test/dev branch permissions — waiting on Suraj (team lead for both volunteer & backend request teams) to resolve
+- Yashwant cannot proceed with full deployment until AWS DB access is granted; Suraj is coordinating with the AWS team
+- Issue 53 frontend verification pending — Suraj waiting on frontend team response
+- Issue 47 (create enumerations) — Pradnya and Yashwant assigned; progress tracking begins this week
+- Limited senior resources available; no senior dev identified yet to pair with Gaurav
+- Low meeting attendance; several volunteers absent without updates
+
+#### **Action Items:**  
+- **Siddardth**: Post meeting summary in group chat and request updates from absent members
+- **Siddardth**: Identify a senior developer to pair with Gaurav on an existing task
+- **Siddardth**: Confirm Pradnya–Shubham pairing for issue 37 guidance
+- **Suraj**: Continue coordinating with AWS team for Yashwant's DB read/write access; attend all internal team meetings going forward
+- **Yashwant & Pradnya**: Begin work on issue 47 (create enumerations); post ETA on GitHub issue
+- **Yashwant**: Complete local testing while waiting for AWS DB access
+- **Janvi**: Resolve test/dev branch permissions with Suraj; continue Task #26 in the meantime
+- **Linda**: Continue working with Ramya to complete issue 59 by Saturday
+- **All**: Use group chat for all technical questions to ensure visibility and faster response
+- **All**: Inactive members to respond with a status update or be removed from the team
+
+---
+</details>
 <details>
 <summary>Meeting - 04/15/2026</summary>
 
