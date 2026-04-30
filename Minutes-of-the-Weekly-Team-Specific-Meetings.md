@@ -7,6 +7,66 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 04/29/2026</summary>
+
+### Time:  
+-  1:00 PM – 2:00 PM PDT
+
+### Project Manager's:  
+- Siddardth,Giritej
+
+### Attendees:  
+- Siddardth, Giritej, Prashant, Aniruddha, Kush, Janvi, Linda, Yashwant, Gaurav, SaiVarun, Keerthi, Shashank, Pradnya.
+
+> **Note:** This was a priority task and issue tracking meeting. Multiple team members joined throughout the call to provide updates on their assigned issues.
+
+#### **Progress:**  
+- **Prashant** - #issue 47: Discovered the issue was already fully implemented by Rishabh during the 2 weeks Prashant's system was under repair; Rishabh used new architecture with more precise functions; Rishabh has since left the organization after accepting a new job — Prashant to reach out to get his contact and obtain closure comments before closing the issue; yet to select a new priority issue
+- **Aniruddha** - #issue 37: Still in progress due to interview commitments; expects to complete within 1–2 days this week; blocker resolved — was unable to find "request microservice" option in Monday/Thursday work forms; Siddardth clarified to use "backend request" option instead
+- **Kush** - #issue 11: Backend implementation for request detail tabs complete; PR raised with CRUD operations — get and post endpoints; assigned to #issue 17 (CRUD functionality) and will begin work immediately; note — Pradnya also assigned to #issue 17 and Kush is redoing the PR the correct way
+- **Pradnya** - #issue 17: Assigned after the meeting; to coordinate with Kush who is also working on the same issue and redoing the PR correctly
+- **Janvi** - #issue 26 (BA issue): Active; needs to coordinate with BA team and database team for requirements; to use prod wiki table or BA group for contact; will mentor Gaurav (new team member) on issues 58 and 26
+- **Linda** - #issue 59 (dashboard APIs): Active; mentoring Saivarun (new team member) on the issue
+- **Yashwant** - #issue 49: Recently received AWS access and now actively working on the issue; coordinating with HR team.
+- **Shashank** - #issue 10: Working alongside Yashasvi; considering taking on additional issues
+- **Gaurav** - #issue 37/58: New team member completing setup; being paired with Janvi for mentoring on issues 58 and 26
+- **Saivarun** - #issue 59: New team member completing setup; being paired with Linda for mentoring
+
+#### **Challenges/Blockers:**  
+- Issue 47 cannot be formally closed — Rishabh (implementer) has left the organization; Prashant needs to obtain his contact to get final closure comments for GitHub
+- Aniruddha delayed on issue 37 due to interview commitments; form options confusion resolved during the meeting
+- Multiple team members still awaiting DevSecOps WhatsApp group access — requires HR lead (tejasree) to expedite approval
+- Test branch is critically behind the dev branch — root cause identified as a force-push directly to dev bypassing the workflow; proposed fix is to create a new test branch from current dev (similar to volunteer microservices approach); to be discussed with Rao in Friday scrum
+- Issue 17 has dual assignment (Kush + Pradnya) — Kush is redoing the PR the correct way; coordination required between both to avoid overlap
+- Prashant yet to select a new priority issue
+
+#### **Action Items:**  
+- **Siddardth**: Follow up on pending AWS access requests with appropriate teams; share prod wiki table link with team for BA contact information
+- **Prashant**: Contact Rishabh for issue 47 closure comments and update GitHub; select new priority issue from list (#17, #33, #14, #40, #34, #29, #41) — pending as of meeting
+- **Aniruddha**: Complete issue 37 setup before Friday scrum call
+- **Kush & Pradnya**: Coordinate on issue 17; Kush to redo PR correctly; align on task split to avoid overlap
+- **All team members awaiting access**: Follow up with Keerthi ( Team lead) for DevSecOps WhatsApp group access
+- **Janvi**: Contact BA team via prod wiki table or BA group for issue 26 requirements; guide Gaurav on issues 58 and 26 over the next week
+- **Linda**: Work with Shashank on issue 59
+- **Yashwant**: Coordinate with HR on issue 49 and any new issue selection
+- **Shashank**: Confirm whether taking on additional issue 64; coordinate with Yashasvi
+- **Janvi (ravi)**: Provide detailed analysis of branching errors to support the test branch resolution discussion with Rao
+- **Team**: Discuss test branch synchronization issue with Rao in Friday scrum call; proposed solution — create new test branch from current dev, retain old test as backup
+- **All available members**: Select from priority issues list (#17, #33, #14, #40, #34, #29, #41) and update Siddardth before Friday scrum
+
+---
+
+### Deployment Workflow Clarification (Process Reference)
+*Clarified during the meeting for Kirthi's question on PR process:*
+1. Deploy to AWS and test via API Gateway
+2. Share with frontend team for integration testing
+3. Push to test branch after frontend approval
+4. Write test cases with **90% code coverage**
+5. Raise PR to dev branch for review
+
+</details>
+
+<details>
 <summary>Meeting - 04/22/2026</summary>
 
 ### Time:  
