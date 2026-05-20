@@ -7,6 +7,100 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 05/20/2026</summary>
+
+### Time:  
+-  [1:00 PM – 2:00 PM PDT]
+
+### Project Manager's:  
+- Siddardth, GiriTej
+
+### Attendees:  
+- Siddardth, Gaurav, Linda, Yashwant, Pavan Kalyan, Prashant, Krishna.
+
+> **Note:** This was a weekly progress and issue tracking standup. Pradnya was not on the call due to active blockers — Linda to follow up on her behalf and relay ETA to Sid. Shashank has ongoing access issues and is coordinating with Yashwant to resolve.
+
+#### **Progress:**  
+- **Gaurav** - BA #26: Took over from Janvi Ravi; had a call with Rashmi on Friday to understand frontend and backend requirements; APIs partially complete — edit functionality still needs to be implemented; local setup issues currently preventing testing; Gaurav is relocating to Seattle and will be unavailable for approximately 1 week in late May/early June; requested 1 day to confirm ETA for full issue completion
+- **Linda** - #issue 59 (Complete), #issue 17 (New): Completed issue #59 (API support — Get Help Requests); now assigned to issue #17 (CRUD functionality for comments on the request page); will collaborate with Pradnya on issue #17 — Pradnya has blockers and was not on the call; Linda to follow up and relay ETA to Sid
+- **Yashwant** - BA #64: Completed both dashboards (My Request Tab and Other Request Tab); implemented a sorting fix (descending order) per Rashmi's request; frontend integration pending Rashmi's sign-off on testing; will provide ETA for remaining work by end of day; Shashank has access issues and needs to connect with Yashwant to resolve
+- **Pavan Kalyan** - #issue 40 (New): Completed the getting started onboarding task — repository pulled, test branch connected, Postgres working; assigned to issue #40 alongside Prashant; to connect with Prashant via group message for guidance on the issue
+- **Prashant** - #issue 14 (Complete), #issue 10 (New): Implemented issue #14; code complete but needs verification due to VS Code setup issues; ETA for PR submission: Friday; reassigned from issue #40 to issue #10 (send asynchronous notifications); will coordinate with Shashank on issue #10 progress
+- **Megha Narendhra** - Getting Started: New volunteer onboarded following Siddardth's GitHub access restoration; assigned to getting started task; environment setup in progress
+- **Himaja Dudhal** - Getting Started: New volunteer onboarded following Siddardth's GitHub access restoration; assigned to getting started task; environment setup in progress
+
+#### **Challenges/Blockers:**  
+- Issue #58 branch blocker (P0): Janvi's completed work cannot be merged — the test branch is behind the dev branch due to a prior force-push directly to dev; Gaurav is the current point of contact but needs senior developer assistance; Krishna requested this be posted in the main Slack channel for broader visibility and help
+- No senior developer on the Backend Request team: Sharik and Fatima have left the org; Kirti has moved to the volunteer team; Rashmi is currently providing senior developer support for blockers on an as-needed basis
+- Gaurav unavailability: Will be unreachable for approximately 1 week during relocation (late May/early June), leaving BA #26 without a point of contact during that window
+- Pradnya blocked: Was not on the call; nature of blockers not detailed; Linda to follow up and get status on issue #17 coordination
+- Frontend integration pending for BA #64: Yashwant's dashboards are backend-complete; integration is waiting on Rashmi's testing confirmation
+
+#### **Action Items:**  
+- **Gaurav**: Provide ETA for BA #26 within 1 day
+- **Linda**: Contact Pradnya regarding issue #17 collaboration; get blocker details and ETA to share with Sid
+- **Yashwant**: Provide ETA for BA #64 completion by end of day; resolve Shashank's access issues
+- **Pavan Kalyan**: Connect with Prashant via group message for issue #40 guidance
+- **Prashant**: Complete issue #14 verification and submit PR by Friday; begin coordination with Shashank on issue #10
+- **Siddardth**: Post the issue #58 branch blocker in the main Slack channel to get senior developer support; assign an additional volunteer to issue #10
+- **Krishna**: Schedule a 1-hour session with Kirti next week; sync with Yashwant on codebase review
+
+---
+
+### MVP Priority Status (as of 05/20/2026)
+*Noted during the meeting for team visibility:*
+1. P0 tasks (2): Issue #58 (branch blocker — PR merge blocked) and Issue #59 (dashboard data display — backend complete, frontend integration in progress)
+2. P1 tasks (11): 6 assigned, 5 unassigned
+3. 3 new volunteers available for issue assignment — pending allocation
+
+</details>
+
+<details>
+<summary>Meeting - 05/13/2026</summary>
+
+### Time:  
+-  [1:00 PM – 2:00 PM PDT]
+
+### Project Manager's:  
+- Siddardth, Giritej
+
+### Attendees:  
+- Siddardth, Yashwant, Linda, Gaurav, Pradnya, Prashant, Aniruddha, Shashank, SaiVarun.
+
+> **Note:** This was a weekly progress and issue tracking standup. Notes reconstructed from post-standup summary — confirm attendee list with Sid. Sid's GitHub access was unavailable during this meeting, blocking multiple new issue assignments.
+
+#### **Progress:**  
+- **Yashwant** - #issue 49 / BA #64: Deployed the getRequest API for the My Requests tab; initial testing confirmed working — Rashmi reported: "In initial testing it is working. I'll be testing it thoroughly tomorrow."; frontend integration with Rashmi ongoing
+- **Linda** - #issue 59: Recovered from sickness and back active; confirmed working on issue 59; needs a new issue assigned once Sid's GitHub access is restored
+- **Gaurav** - #issue 58, BA #26: Took over from Janvi following her departure from the org; met with Rashmi to collect frontend and backend requirements for BA #26; coding in progress; ETA pending
+- **Pradnya** - #issue 17: Actively working on CRUD functionality for the request comments page; ETA to be confirmed at next standup
+- **Prashant** - #issue 40: In progress; ETA to be confirmed at next standup; issue #47 remains blocked — Rishabh implemented the feature before leaving the org without providing final closure comments
+- **Kush** - #issue 11: Backend implementation complete per prior update; ETA was 5/7 — follow-up needed on PR status and AWS deployment
+- **Aniruddha** - #issue 37: Getting started task still in progress; progress has been slow over multiple weeks; direct follow-up required
+- **SaiVarun** - #issue 59: Assisting Linda; new issue assignment pending Sid's GitHub access
+
+#### **Challenges/Blockers:**  
+- Sid's GitHub access is down — blocking issue assignments for Linda, SaiVarun, Aniruddha, Pavan Kalyan, and two new GenAI team volunteers; 6 developers total waiting on assignments
+- Test branch is behind the dev branch — blocking the PR merge for issue #58 (Janvi's completed work is stuck); senior developer needed to resolve
+- Issue #47 cannot be formally closed — Rishabh left the org without providing final closure comments; Prashant needs to obtain his contact
+- Aniruddha has had minimal progress on issue #37 for multiple weeks; needs a direct push
+- Shubham has missed multiple consecutive standups with no response; escalation pending
+
+#### **Action Items:**  
+- **Siddardth**: Resolve GitHub access and assign new issues to Linda, SaiVarun, Aniruddha, Pavan Kalyan, and 2 new GenAI volunteers once access is restored
+- **Siddardth**: Escalate Shubham's repeated absences to Jeevan; determine whether to reassign issue #37
+- **Siddardth**: Identify a senior developer to resolve the test branch / dev branch gap blocking issue #58
+- **Gaurav**: Continue requirements gathering with Rashmi for BA #26; provide ETA at next standup
+- **Pradnya**: Provide ETA for issue #17 at next standup
+- **Prashant**: Provide ETA for issue #40 at next standup; contact Rishabh for issue #47 closure comments
+- **Kush**: Confirm PR status and AWS deployment for issue #11; provide update to Sid
+- **Aniruddha**: Complete issue #37 getting started task and move to a new priority issue; provide update to Sid by EOD
+
+---
+
+</details>
+
+<details>
 <summary>Meeting - 04/29/2026</summary>
 
 ### Time:  
