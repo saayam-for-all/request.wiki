@@ -7,6 +7,52 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 05/27/2026</summary>
+
+### Time:  
+- 1:00 PM – 1:30 PM PDT
+
+### Project Manager's:  
+- Siddardth, GiriTej
+
+### Attendees:  
+- Siddardth, Gaurav, Linda, Shubham, Prashant, Pradnya, Kush Ahir, Anirudh, Shashank.
+
+> **Note:** This was the weekly progress and issue tracking standup. Wednesday standups at 1 PM PDT are now mandatory for all active team members. All members must attend at least two meetings per week: Wednesday standup and Friday scrum with Rao. If unable to join Friday scrum, Wednesday attendance is required so Siddardth can relay updates to Rao. Two team members (Shubham, Anirudh) have flagged upcoming departures due to OPT timelines.
+
+#### **Progress:**  
+- **Gaurav** - BA #26, new: #10 — BA #26 edit and delete APIs complete; additional details section in progress; will test locally with Rashmi once the build is done; ETA for full completion: June 3 (traveling with flight on Monday). Newly assigned to issue #10 (sendex synchronous notifications, high priority, collaborating with Linda)
+- **Linda** - #17 (complete), new: #10 — Raised and completed PR for issue #17. Newly assigned to issue #10 (sendex synchronous notifications, collaborating with Gaurav); will contact Shashank for handoff context on prior #10 progress
+- **Shubham** - new: #14 — Resolved local database connection issues; environment ready; newly assigned to issue #14. Note: OPT ending soon with no STEM extension available; expects to leave the org within 1-2 weeks
+- **Prashant** - #40 — Main implementation complete; blocked on test branch refactoring per the new architecture; PR expected Friday evening (May 29) or Saturday (May 30); will coordinate with Pradnya on branch issues after PR is submitted
+- **Pradnya** - #17 (complete), new: test branch coordination — PR for issue #17 raised against main branch; currently undergoing checks, not yet merged. Shifted focus to test branch refactoring; will coordinate with Prashant and share DevSecOps documentation with the team for PR creation guidance
+- **Kush Ahir** - #11 — Functionality working locally on feature branch; fixed helper response issue and Maven test suites; all test cases passing. Blocked since yesterday: GitHub 403 access errors and AWS Lambda access denied. Newly assigned to issue #33 (pending access restoration); action required with DevSecOps
+- **Anirudh** - new: #34 — AWS access obtained and database connection established; ready for new work; assigned to issue #34. Note: OPT ends June 15, has secured a contract job for STEM extension application. Needs HR contact for employment background verification
+- **Shashank** - #29 — Issue #10 reassigned to Linda and Gaurav. Newly assigned to issue #29. Ongoing blocker: AWS SQS integration access denied; has been coordinating with Aishwarya on the access issue
+
+#### **Challenges/Blockers:**  
+- **Test branch blocker (P0, multiple devs affected):** The dev branch is ahead of the test branch due to a prior forced PR merge, preventing several developers from raising PRs. A similar issue was previously resolved by the volunteer microservices group with Kirti's help. Pradnya and Prashant are coordinating on the fix; may require escalation to DevSecOps and Kirti
+- **GitHub and AWS access issues (Kush Ahir, Shashank):** Kush Ahir has GitHub 403 errors and AWS Lambda access denied since yesterday; Shashank has AWS SQS access denied; Siddardth will personally escalate to DevSecOps team leadership
+- **Departing members:** Shubham departing within 1-2 weeks; Anirudh departing June 15. Both to give one week's notice before last day
+- **Anirudh HR verification:** Needs a contact in HR for employment background check required for STEM contract application
+
+#### **Action Items:**  
+- **Gaurav**: Complete BA #26 by June 3; begin issue #10 in parallel
+- **Linda**: Start issue #10; coordinate with Gaurav; contact Shashank for handoff details on prior #10 progress
+- **Prashant**: Submit PR for issue #40 by Friday May 29; then assist Pradnya with test branch refactoring
+- **Pradnya**: Lead test branch refactoring coordination with Prashant; share DevSecOps documentation link in group channel
+- **Kush Ahir**: Add comment on issue #11 with current progress and move to blocked status; contact DevSecOps immediately to restore GitHub and AWS access
+- **Shashank**: Write up detailed description of AWS SQS access issue and send to Siddardth for escalation
+- **Anirudh**: Post in group asking for HR contact for background verification
+- **Shubham**: Give at least one week's notice before last working day; confirm ETA on issue #14 progress
+- **Siddardth**: Schedule call with Kirti to help resolve the test branch blocker
+- **Siddardth**: Escalate GitHub and AWS access issues directly to DevSecOps team PM
+
+---
+
+</details>
+
+<details>
 <summary>Meeting - 05/20/2026</summary>
 
 ### Time:  
