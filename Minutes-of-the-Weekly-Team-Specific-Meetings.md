@@ -7,6 +7,70 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 06/03/2026</summary>
+
+### Time:
+- 1:00 PM – 1:30 PM PDT
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Prashant, Gaurav, Pradnya, Yashwanth, Shubham, Aniruddha, Kush, Shashank, Pawan, Srinivas Vasudevan, Dharmik Patel
+
+> **Note:** This was the weekly progress and issue tracking standup. Two new volunteers (Srinivas Vasudevan, Dharmik Patel) joined this week and were onboarded during the call. Two team members (Shubham, Aniruddha) are departing June 14–15 due to OPT timelines and have been asked to complete their assigned issues before leaving.
+
+#### **Progress:**
+
+- **Prashant** - #40 — Main implementation complete; currently refactoring testing layers (two layers remaining). PR to be raised by tomorrow evening (June 4). After PR: assigned to BA #21; point of contact is Sudisha Palle (another team's PM who reached out for backend request microservices support).
+
+- **Gaurav** - BA #26, #10 — Delete and update APIs for BA #26 working and tested locally. Blocker on the additional information display in the request details section — data not found in request body; connecting with Rashmi for clarification and AWS deployment guidance (first-time deployer). Also assigned to issue #10 with Linda; has not yet connected with her. Not yet on Slack — will share email ID in the WhatsApp group.
+
+- **Pradnya** - #17 (PR raised), new: #58 — PR for issue #17 raised. Investigated the test branch blocker: a PR was merged into the test branch approximately one month ago that conflicted with the dev branch, leaving test branch ahead of dev. Sid to get a DevSecOps point of contact via Jeevan; Kirti (volunteer microservices lead, left org but still assisting) was previously referenced but may be unavailable this week. Newly assigned to issue #58 — code is already complete (done by Gaurav and Jahnvi); task is only to raise the PR. Pradnya to coordinate with Gaurav to get the code and submit the PR.
+
+- **Yashwanth** - BA #64, #59 — BA #64 blocked on step functionality; Rashmi directed Yashwanth to contact Trisha; awaiting Trisha's response. Issue #59 code complete; Rashmi confirmed readiness for deployment today — PR to be raised shortly. Side task: when speaking with Rishab (re: BA #64), Yashwanth will ask if he is the same Rishab who worked on backend request issue #47; if so, to have him contact Siddardth directly.
+
+- **Shubham** - #14 — Newly assigned (last week). Could not start yet due to OPT/STEM paperwork. OPT ends June 14; STEM starts June 15. Goal: complete issue #14 by June 14. Will ask in the group if blockers arise; Rashmi and Rao available for help.
+
+- **Aniruddha** - #34 — Completed issue #37. Newly assigned to issue #34. Also busy with OPT/STEM documentation (background check, offer signing). OPT ends June 15; will try to attend the next two standups or provide updates if unable. Goal: complete issue #34 and give a full update by next week.
+
+- **Kush** - #33 — GitHub and AWS access issues resolved as of Monday (June 1). Currently working on issue #33; reviewing AWS services and understanding deployment. No current blockers. ETA: next Friday (June 12).
+
+- **Shashank** - #29 — Code changes complete; all standard test cases passing; finalizing testing. PR to be raised by Friday (June 6). Will text in the group when PR is submitted; Siddardth to assign next task after that.
+
+- **Pawan** - #10, BA #29 — Has AWS account access but not the required service-level permissions (Lambda, SLS, etc.); knows the process and will obtain access. Assigned to issue #10 with Linda and Gaurav; will get on a call with them and aim to complete #10 by next Wednesday. Also assigned BA #29 (Healthcare and Well-being); will contact Rashmi to understand what support is needed from the backend request microservices team.
+
+- **Srinivas Vasudevan** *(new)* - Getting Started (#37) — Onboarded yesterday. GitHub access form submitted; waiting for access. Assigned issue #37 (getting started); will text in the group when complete for next assignment.
+
+- **Dharmik Patel** *(new)* - Getting Started (#37) — Joined from the broader backend volunteer group after Rao mentioned the team needed help in an org-wide meeting. On Slack (request microservices channel); joined WhatsApp group during the call. GitHub ID: Decapital7601; confirmed org access and assigned to issue #37 (getting started). Will text in the group when complete for next assignment.
+
+#### **Challenges/Blockers:**
+
+- **Test branch blocker (ongoing):** Dev branch is ahead of test branch due to a prior forced merge ~1 month ago. Pradnya is leading the investigation. Sid to get a DevSecOps point of contact via Jeevan by end of week; Kirti previously helped with a similar issue but may be unavailable.
+- **BA #26 — additional info missing from request body:** Gaurav cannot find the additional information data in the request payload for the request details display. Connecting with Rashmi for guidance.
+- **BA #64 — step functionality blocker (Yashwanth):** Rashmi directed Yashwanth to Trisha; awaiting response.
+- **Pawan — AWS service permissions pending:** Has base AWS access but not Lambda/SLS/specific policy access required for issue #10.
+- **Departing members (Shubham, Aniruddha):** Both leaving June 14–15. Goals set for each to complete their assigned issues before departure.
+
+#### **Action Items:**
+
+- **Prashant**: Raise PR for #40 by June 4 EOD; text in the group when done; then reach out to Sudisha Palle to begin BA #21
+- **Gaurav**: Contact Rashmi for BA #26 deployment guidance and additional info blocker; share Slack email ID in WhatsApp group; connect with Linda and Pawan for issue #10
+- **Pradnya**: Coordinate with Gaurav to get the #58 code and raise the PR; continue working with Siddardth on the test branch fix once DevSecOps contact is provided
+- **Yashwanth**: Raise PR for #59; follow up with Trisha on BA #64 step functionality; ask Rishab if he worked on backend request issue #47 and if so refer him to Siddardth
+- **Shubham**: Start issue #14 immediately; ask in group for help with blockers; complete by June 14
+- **Aniruddha**: Begin issue #34; provide full update at next week's standup; attend or send update before departure (June 15)
+- **Kush**: Continue issue #33; update group with progress; ETA June 12
+- **Shashank**: Finalize testing and raise PR for #29 by June 6; text in group when raised
+- **Pawan**: Obtain required AWS service permissions; connect with Linda and Gaurav for a joint call on #10; reach out to Rashmi on BA #29; target #10 completion by next Wednesday
+- **Srinivas Vasudevan**: Complete issue #37 (getting started); text group when done
+- **Dharmik Patel**: Complete issue #37 (getting started); text group when done
+- **Siddardth**: Get DevSecOps point of contact from Jeevan for the test branch fix; assign Pradnya to that contact once confirmed; follow up on Rishab/#47 if Yashwanth confirms identity
+
+---
+
+</details>
+<details>
 <summary>Meeting - 05/27/2026</summary>
 
 ### Time:  
