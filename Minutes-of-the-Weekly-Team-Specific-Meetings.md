@@ -7,6 +7,75 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 06/10/2026</summary>
+
+### Time:
+- 1:00 PM – 1:30 PM PDT
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Gaurav, Shubham, Yashwant, Pavan Koppula, Prashant, Linda, Kush, Shashank, Rashmi, Srinivas Vasudevan, Rupa Jampani, Suja Prabaharan, Yashvi Navadia.
+
+> **Note:** This was the weekly progress and issue tracking standup. Three new volunteers (Rupa Jampani, Suja Prabaharan, Yashvi Navadia from web app team) onboarded today. Shubham completed his last working day. Aniruddha absent (OPT paperwork; departs June 15). Dharmik Patel absent. Rashmi joined mid-call and surfaced a P0 gap (issue #57) and recommended a team lead appointment.
+
+#### **Progress:**
+
+- **Gaurav** - #10, BA #26 — Reviewed Linda's code changes on issue #10; Linda raised the PR. Pavan confirmed local stack testing (SQS and Lambda triggering correctly). Gaurav remains POC for #10 frontend integration with Rashmi but is handing off the conversation to Linda and Pavan since they authored the code. Returns focus to BA #26; will coordinate with Pradnya to check whether BA #26 and issue #58 share the same API.
+
+- **Pavan Koppula** - #10 (complete), BA #29 — Issue #10 verified working locally; PR raised by Linda. Moving to BA #29 (Healthcare & Well-being); will contact Rashmi for scope. Currently traveling in Florida for an in-person interview, limited bandwidth this week.
+
+- **Prashant** - #40, BA #21 (next) — Implementation for issue #40 complete; full test branch refactoring done. Waiting on DB credentials from Pradnya to test locally before raising PR. After #40 PR is in, will start on BA #21 (POC: Sudisha Palle). Will route progress updates through Siddardth as the BA team liaison.
+
+- **Linda** - #10 — Issue #10 PR raised. Available for next assignment. Asked about BA #20 (Soumya tagged her on GitHub); Siddardth investigating ownership — likely belongs to Volunteer Microservices, will confirm. Linda willing to take it if it is ours.
+
+- **Shubham** - #14 — Final standup; today is his last day. Did initial brainstorming on issue #14 but was occupied with STEM OPT RFE paperwork. Will leave a context comment on the issue. **#14 requires reassignment.**
+
+- **Kush** - #33 — Deployment to AWS Lambda complete. Testing currently blocked: Lambda needs VPC access to connect to RDS database, and the execution role is missing required IAM permissions. Messaged Aishwarya (DevSecOps) yesterday; awaiting response. ETA: Friday, June 12.
+
+- **Shashank** - #29, BA #65 (next) — Issue #29 complete; PR raised. While the PR awaits review, picking up BA #65. Siddardth will communicate next step on #29 once a review path is in place.
+
+- **Yashwant** - #59, BA #64, Edit Request, new Create-User API — Issue #59 PR raised. BA #64 still blocked on Rishab for step function implementation; Yashwant to reach out via the exec group, Siddardth to also try to contact Rishab. Took on a new API surfaced by Rashmi: when a request is created on someone else's behalf, the new user must be inserted in the users table via a Volunteer Microservice call (check user exists → create user). Yashwant to find existing issue or create new one and sync with VM team.
+
+- **Srinivas Vasudevan** *(new)* — Completed getting started issue #37. Needs AWS and Netlify access; resubmitted forms Monday with no response. Siddardth will forward access request batch to the DevSecOps PM and share Aishwarya's contact directly with Srinivas.
+
+- **Rupa Jampani** *(new)* — Submitted access form approximately one week ago; no response yet. Confirmed GitHub access exists (rupabunda). Assigned to issue #37 (getting started).
+
+- **Suja Prabaharan** *(new, joined today)* — Joined via Rao's scrum call this morning. Walked through Google Form submission process for backend GitHub access during the call. Expects access within 24 hours; will be assigned to issue #37 (getting started) once access is confirmed.
+
+- **Yashvi Navadia** *(transfer from web app team)* — Submitted backend GitHub access form yesterday. Assigned to issue #37 (getting started) to ramp up on backend environment before taking on feature work.
+
+#### **Challenges/Blockers:**
+
+- **Issue #57 (P0, newly resurfaced):** "Additional fields info API for GET request details" was incorrectly closed previously. Blocks Gaurav on BA #26 (additional info display) and Yashwant's Edit Request API (cannot edit fields that are not retrievable). Needs to be reopened and assigned immediately.
+- **No team lead for PR reviews:** Linda's #10 PR, Yashwant's #59 PR, and Shashank's #29 PR are all sitting without a designated reviewer. Rashmi recommended appointing Yashwant (already executive) as lead. Siddardth to raise with Rao at Friday's scrum.
+- **BA #64 step function blocker (ongoing):** Yashwant still waiting on Rishab for guidance on step function implementation; over two weeks with no contact.
+- **Kush — IAM/VPC permissions for issue #33:** Lambda execution role missing IAM permissions; needs VPC access for RDS. Awaiting Aishwarya's response.
+- **Pavan — AWS service permissions:** Base AWS access in place; Lambda/SLS service permissions still pending.
+- **Test branch DB credentials:** Prashant cannot finalize issue #40 testing until Pradnya shares DB credentials.
+- **Departing members:** Shubham departed today (last day); Aniruddha departs June 15 with #34 status unknown (absent today).
+- **New volunteer access pipeline:** Srinivas, Suja, Rupa, and Yashvi each have access requests in various states; need batched escalation to DevSecOps PM.
+
+#### **Action Items:**
+
+- **Siddardth:** Reopen issue #57, assign owner (P0); raise team lead appointment with Rao at Friday scrum (recommending Yashwant, backed by Rashmi); reassign issue #14; reach out to Rishab on Yashwant's behalf for BA #64; confirm BA #20 ownership with Volunteer Microservices; forward batched new-volunteer access requests to DevSecOps PM; share Aishwarya's contact with Srinivas; confirm Aniruddha's #34 status before June 15.
+- **Gaurav:** Continue BA #26; coordinate with Pradnya on potential #58 / BA #26 API overlap; share Rashmi's contact with Linda and Pavan for #10 frontend integration.
+- **Pavan Koppula:** Contact Rashmi on BA #29 scope; pursue AWS service permissions.
+- **Prashant:** Get DB credentials from Pradnya; raise #40 PR; start BA #21 and route progress updates through Siddardth.
+- **Linda:** Stand by on next assignment; available for BA #20 if confirmed in our scope.
+- **Shubham:** Leave detailed context comment on issue #14 for the next owner.
+- **Kush:** Follow up with Aishwarya; complete #33 testing by Friday June 12.
+- **Shashank:** Begin BA #65; awaiting reviewer assignment for #29 PR.
+- **Yashwant:** Reach Rishab via exec group on BA #64 step function; scope the new Create-User API with Volunteer Microservice team (find existing issue or create one); attend Friday scrum.
+- **Srinivas Vasudevan:** Send Siddardth a consolidated access request with GitHub ID; reach out to Aishwarya directly once contact is shared.
+- **Rupa Jampani:** Begin issue #37; flag if access form gets no response by end of week.
+- **Suja Prabaharan:** Submit Google Form for backend GitHub access immediately; flag if no email within 24 hours.
+- **Yashvi Navadia:** Begin issue #37 onboarding; flag access issues if any.
+
+</details>
+
+<details>
 <summary>Meeting - 06/03/2026</summary>
 
 ### Time:
