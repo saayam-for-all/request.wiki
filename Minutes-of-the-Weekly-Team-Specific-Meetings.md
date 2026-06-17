@@ -7,6 +7,96 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 06/17/2026</summary>
+
+### Time:
+- 1:00 PM – 1:30 PM PDT
+
+### Project Manager's:
+- Siddardth, Giritej (Co-PM)
+
+### Attendees:
+- Siddardth, Giritej, Gaurav, Pradnya, Shashank, Yashwanth, Dharmik Patel, Srinivas Vasudevan, Suja Prabaharan, Ishan Jawade, Sai Krishna Vinjamuri, Dev Patel, Krishna.
+
+> **Note:** Weekly progress and issue tracking standup. Yashwanth is now the team lead for the Backend Request microservice; all PR review and technical escalation routes through him going forward. Krishna (BA lead) joined as an observer and requested a one-hour hands-on session for new volunteers. Four new joiners onboarded this week: Suja Prabaharan and Ishan Jawade (joined during the call), plus Sai Krishna Vinjamuri and Dev Patel (joined earlier this week). All four assigned to issue #37 (getting started). Prashanth and Kush sent updates via WhatsApp (absent). Pawan Koppula has left the org (accepted a full-time role).
+
+#### **Progress:**
+
+- **Gaurav** - BA #26 — Delete API working and tested locally. Identified that the test branch he was using did not have the latest code; synced with Rashmi, pulled the correct branch (`feature/create-request-58` with Jahnvi's additional details save logic). Now unblocked. Next step: build the GET API for additional details and surface them on the front end. Coordinating with Rashmi on which fields the front end needs.
+
+- **Pradnya** - #58 — Blocked by the same two-test-branches issue Gaurav hit. The test branch she pulled did not have #17 resolved. Needs to confirm which test branch is the source of truth before raising her PR. Sid directed her to ping Yashwanth (new tech lead) in the WhatsApp group first; Rashmi as escalation path if Yashwanth cannot resolve.
+
+- **Shashank** - BA #65 — Confirmed assignment after initial confusion with BA #64. Will work on BA #65 (create help request, housing support category). Akshil Kumar is the BA point of contact. To raise PR as soon as possible and stay in touch with Akshil. PR for prior issue #29 sits with Yashwanth (new lead) for review.
+
+- **Yashwanth** - "Others request" flow (new, no issue yet), BA #64 (blocked) — Picked up the "create request on behalf of someone else" flow surfaced by Krishna and Rashmi: when the beneficiary is not in the system, the create-request call must also create a user (beneficiary) record before submitting. Yashwanth to create a new GitHub issue for this. BA #64 step function still blocked on Rishab. Issue #57 (additional fields info API) confirmed complete by Rashmi.
+
+- **Srinivas Vasudevan** - #57 (closed), needs reassignment — Was working on #57 after Yashwanth flagged it had been reopened. Rashmi has since confirmed #57 is complete and the reopen was incorrect; the issue is closed again. Srinivas needs a new assignment from Sid this week. AWS access landed yesterday so he can now test code paths once assigned.
+
+- **Dharmik Patel** - #37 complete; pairing on BA #26 — Completed the getting started issue. Sid paired him with Gaurav on BA #26 to learn the flow. Dharmik to ping Gaurav on WhatsApp (Gaurav not yet on Slack) to set up a call.
+
+- **Suja Prabaharan** *(new)* — GitHub access granted (handle: suja1013). Assigned to #37 (getting started). To text the group with any setup blockers.
+
+- **Ishan Jawade** *(new)* — Just joined the Backend Request microservice. Posted email for Slack access. Filled the GitHub access Google Form during the call. Expects access within 24 hours; will then be assigned #37 (getting started) and paired with an active developer once that is done.
+
+- **Sai Krishna Vinjamuri** *(new)* — Joined earlier this week. Assigned #37 (getting started). To text the group with any setup blockers.
+
+- **Dev Patel** *(new)* — Joined earlier this week. Assigned #37 (getting started). To text the group with any setup blockers.
+
+- **Prashanth** *(WhatsApp update, absent)* - #40, BA #21 (next) — No new technical progress this week; was tied up with personal matters. Will raise PR for issue #40 ASAP and pick up BA #21 right after. *Sid follow-up: Prashanth still needs Rishab's final comments on his prior issue (#47) to fully close that thread — folded into the Rishab escalation below.*
+
+- **Kush** *(WhatsApp update, absent)* - #33 — Onsite interview today (major tech company), confirmed Thursday. Still blocked on AWS IAM/VPC permissions needed to connect Lambda to RDS for testing. Contacted DevOps; they committed to granting access by EOD today. Original Friday ETA slipped due to interview prep. Available for any non-AWS-dependent issue in the meantime. *Sid to flag a fallback task if anything fits.*
+
+- **Linda Sunil** *(offline update)* — #10 PR landed; available again and asked Sid for a new issue. To be assigned this week.
+
+- **Krishna** *(BA lead, observer)* — Walked through a live demo of the create-request flow to highlight the "others request" gap (beneficiary not in system). Requested a one-hour hands-on session for all new volunteers and offered to coordinate with Rao to bring in senior resources. Asked Sid to send a poll for availability. Will be added to the WhatsApp group.
+
+#### **Challenges/Blockers:**
+
+- **Rishab unreachable (TOP PRIORITY):** Two issues backlogged because of this. Yashwanth blocked on BA #64 step function implementation. Prashanth's prior issue #47 still needs Rishab's final review comments. Rishab is the only person with context on both. Sid to escalate finding Rishab as the top action this week.
+- **Kush blocked on AWS IAM/VPC permissions:** DevOps committed to EOD access today. Kush available for any non-AWS task in the meantime. Sid to identify a fallback if today's grant slips.
+- **Pawan Koppula departed:** Accepted a full-time role and left the org. Any work he was on (#10 follow-up, BA #29) needs reassignment. Sid to confirm hand-off state with Linda and check BA #29 owner with Rashmi.
+- **Two-test-branches confusion (recurring):** Gaurav hit it last week and resolved by syncing with Rashmi; Pradnya hit the same blocker today on #58. Needs a one-time normalization. Yashwanth (new lead) to own this fix; Rashmi as escalation.
+- **Issue #57 reassignment:** Srinivas now free since #57 confirmed done. Needs a new issue from Sid.
+- **No GitHub issue yet for "others request" flow:** Yashwanth to create one before starting work.
+- **Slack access pipeline:** Gaurav, Ishan, Suja, Krishna, and several others still pending Slack access. Sid to escalate to PM lead this week.
+- **Inactive volunteers:** Aniruddha and Shubham confirmed inactive (OPT period ended). No contributions logged. Roster needs cleanup.
+
+#### **Action Items:**
+
+- **Siddardth:** Find Rishab this week (top priority); reassign Srinivas to a new issue; assign Linda Sunil a new issue; identify a fallback task for Kush if AWS access slips past EOD today; reassign Pawan's open threads (#10 follow-up, BA #29); escalate Slack access batch (Gaurav, Ishan, Suja, Sai Krishna, Dev, Krishna, others) to PM lead by end of week; send poll for Krishna's hands-on session; add Krishna to WhatsApp group; remove Aniruddha and Shubham from active roster.
+- **Yashwanth:** Create GitHub issue for the "others request" / create-beneficiary-on-submit flow; review pending PRs (Shashank #29 and others); own the test-branch normalization fix; continue chasing Rishab via exec channels for BA #64.
+- **Gaurav:** Build GET API for BA #26 additional details; confirm field list with Rashmi; sync with Dharmik to onboard him on the flow.
+- **Pradnya:** Ping Yashwanth on test branch source of truth for #58; raise PR once unblocked.
+- **Shashank:** Pick up BA #65; coordinate with Akshil Kumar; follow up with Yashwanth on #29 PR review.
+- **Dharmik Patel:** Reach out to Gaurav on WhatsApp; pair on BA #26.
+- **Srinivas Vasudevan:** Stand by for new assignment from Sid; do not work on #57 (confirmed done).
+- **Suja Prabaharan:** Start #37 (getting started); flag any setup issues in the group.
+- **Ishan Jawade:** Confirm GitHub access within 24 hours; flag in group if not received.
+- **Sai Krishna Vinjamuri:** Start #37 (getting started); flag setup issues in the group.
+- **Dev Patel:** Start #37 (getting started); flag setup issues in the group.
+- **Prashanth:** Raise PR for #40 ASAP; pick up BA #21 right after; flag if Rishab's #47 comments are still blocking closure.
+- **Kush:** Follow up with DevOps on AWS access today; resume #33 testing once granted; ping Sid if a non-AWS fallback is needed.
+- **Linda Sunil:** Stand by for new assignment from Sid this week.
+- **Krishna:** Coordinate with Sid on hands-on session timing.
+
+---
+
+### Process Clarification — Test Branch Source of Truth
+*Surfaced after both Gaurav and Pradnya hit the same blocker. Until Yashwanth normalizes:*
+1. Confirm with Rashmi (or Yashwanth once he's up to speed) which test branch is current before raising a PR.
+2. For features extending Jahnvi's previous work (e.g., #58, BA #26 additional details), the source branch is `feature/create-request-58`.
+3. Post in the WhatsApp group when you hit branch confusion so others see it and don't repeat the cycle.
+
+### Process Clarification — New Volunteer Onboarding
+*Walked through for Krishna's question on team ramp-up:*
+1. New volunteer fills the GitHub access Google Form (24-hour turnaround).
+2. Assigned to issue #37 (getting started) — environment setup, tooling, IDE.
+3. Paired with an active developer on an existing issue (learn-by-doing).
+4. Solo issue assignment once the volunteer is comfortable.
+
+</details>
+
+<details>
 <summary>Meeting - 06/10/2026</summary>
 
 ### Time:
