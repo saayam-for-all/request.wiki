@@ -7,6 +7,112 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 06/24/2026</summary>
+
+### Time:
+- 1:00 PM – 1:30 PM PDT
+
+### Project Manager's:
+- Siddardth, Giritej (Co-PM)
+
+### Attendees:
+- Siddardth, Yashwanth Kumar Chundru (Tech Lead), Gaurav Bharat Jethwani, Kush Jayesh Ahir, Linda Sunil, Srinivas Vasudevan, Sai Krishna Vinjamuri, Saquib Baig (cross-team — Data Engineering), Rashmi Bilaskar (joined mid-call for technical guidance).
+
+> **Note:** Weekly progress + issue assignment standup. Yashwanth's first standup as Tech Lead — drove all new issue assignments based on the priority list Sid shared in advance. Major wins: Kush completed #33 (Lambda deployment) and Gaurav completed BA #26 APIs (delete + additional details + unit tests). Rishab Muzhangathu confirmed Friday 6/26 sync with Yashwanth on stepfunction (unblocks BA #64). Saquib Baig from Data Engineering joined as cross-team contributor and was assigned #37. Pradnya, Shashank, Suja, Dharmik, Ishan, Prashanth, Dev Patel, and Yashvi Navadia were absent; assignments for absent devs will be communicated via the WhatsApp group.
+
+#### **AWS Deployment Walkthrough (Yashwanth)**
+
+At Rashmi's request, Yashwanth opened the meeting with a quick AWS deployment process walkthrough for the team. The steps:
+
+1. Finish local development and testing
+2. Create a JAR file
+3. Raise access for three AWS services: **S3 bucket, Lambda, API Gateway**
+4. Upload JAR to S3 (mandatory if >50MB; recommended even if smaller)
+5. Wire up via Lambda and API Gateway
+
+Yashwanth offered to do live demos with anyone deploying for the first time — direct DM him to set up a call.
+
+#### **Progress:**
+
+- **Gaurav** - BA #26 — Delete API + GET additional details API complete. Local testing done. **Wrote unit test cases today; all passing.** Ready for AWS deployment. First-time deployer — will fill AWS access form (S3 + Lambda + API Gateway) and pair with Yashwanth on the PR + deployment. Dharmik reached out over the weekend; Gaurav will share the code so Dharmik can review changes async. Plan: when Gaurav syncs with Yashwanth for deployment, Dharmik will join the call to learn the flow.
+
+- **Kush** - #33 (resolved), BA #29 (newly assigned) — **Completed #33 yesterday (6/23).** Lambda deployment finished, integrated secure DB config via parameter store, resolved startup issues, smoke-tested the Lambda, verified DB connection, tested read-only API routes successfully. Code pushed to GitHub; PR to be raised today. **Newly assigned BA #29** (Healthcare & Wellbeing). POC: Bhavna Shree Kaki. Kush to reach out to her to clarify scope.
+
+- **Yashwanth** - Issue #46 (Others Request flow, in progress), BA #64 (stepfunction, Friday sync) — Local testing complete on #46. Currently blocked on AWS permission issues; coordinating with Rashmi. Once permissions are resolved, will hand to Rashmi for testing and close the issue. BA #64 unblocking: Rishab Muzhangathu confirmed Friday 6/26 sync; Yashwanth to prep questions and invite anyone interested. Confirmed during discussion that **#31 is a duplicate of #46** (Yashwanth covers both via the Others Request work). Also flagged a follow-up: the all-requests API needs to expose additional fields from the request table (creator ID, beneficiary ID, possibly lead volunteer ID) for the Request Details page.
+
+- **Sai Krishna Vinjamuri** - #37 — Working through the getting started issue. ETA: completion by EOD today. No blockers. Will text the group if anything comes up; available for new issue starting tomorrow.
+
+- **Srinivas Vasudevan** *(no spoken update; assigned new issue)* - #14 (paired with Linda) — Picked up from Yashwanth's priority list.
+
+- **Linda Sunil** *(no spoken update; assigned new issue)* - #14 (paired with Srinivas) — Picked up from Yashwanth's priority list. ETA by next standup.
+
+- **Saquib Baig** *(cross-team, Data Engineering)* - #37 — Joined the team after reaching out to Yashwanth via Krishna Kishore Katta. Has bandwidth to help the Java team. Yashwanth shared the initial setup info; Saquib will complete #37 (getting started) first, then Yashwanth will assign him a priority issue from the list.
+
+- **Pradnya Kadam** *(absent — assignment to be communicated via group)* - BA #64 OR add-fields-to-request-API (Yashwanth's call), paired with Yashvi Navadia — Yashwanth to pick between the stepfunction work and the add-fields-to-request-API and update Pradnya in the WhatsApp group. Yashvi Navadia (new joiner who completed #37) will pair with Pradnya regardless of which one Yashwanth selects.
+
+- **Shashank Reddy Pala** *(absent — appointment; covered via WhatsApp 6/23)* - BA #65 (done, ready to merge) — Shashank reported BA #65 is complete and ready to merge. Sid asked him to connect with Yashwanth for the deployment + PR review.
+
+- **Other absentees with prior context (WhatsApp updates 6/17 → 6/24):**
+  - **Suja Prabaharan** — preparing for Friday interview; resumes Monday 6/30
+  - **Dharmik Patel** — moving; pairing with Gaurav async per plan
+  - **Prashanth Salunkke** — still blocked on Pradnya for DB credentials on #40; Sid to nudge Pradnya
+  - **Ishan Jawade, Dev Patel** — no update
+
+#### **Decisions / Kanban Cleanup (with Rashmi)**
+
+During the assignment discussion, Rashmi joined and confirmed several issues that should not have been on the active priority list:
+
+| Issue | Decision | Reason |
+|---|---|---|
+| #34 | Move to **Testing** | Already done; was a 2025 task — DB schema + create help request UI changes are live |
+| #41 | Move to **Testing** | Already done; create method + categories + additional info covered |
+| #27 | Move out of P1, into **TODO / general** | Old practice task for Lambda deployment; not a real feature issue |
+| #31 | Mark as **duplicate of #46** | Both cover the "create help request for another user" flow; Yashwanth working on #46 |
+| #16 | Yashwanth to verify | Possibly related to notifications; status TBC |
+| #57 | Already CLOSED (confirmed last week) | — |
+
+#### **Challenges / Blockers:**
+
+- **Gaurav — AWS access pending.** Filling the access form for S3 + Lambda + API Gateway today. **Note for form owner:** the form is missing "API Gateway" as a checkbox option; Gaurav will write it in the "other" field. Form should be updated.
+- **Yashwanth — AWS permissions for #46.** Coordinating with Rashmi to resolve.
+- **Pradnya unresponsive on DB credentials.** Blocking Prashanth's #40 PR (WhatsApp 6/23). Sid to escalate today.
+- **PR review backlog.** Existing PRs awaiting review: #49 (Edit Request, deployed), #58 (Pradnya — Get Request Details), #17 (Pradnya — CRUD comments), #10 (Linda — merged but follow-up), #33 (Kush — PR landing today), #59 (Yashwanth — own PR). Yashwanth to triage as Tech Lead and figure out the right review flow between QA, PR, and team lead.
+
+#### **Action Items:**
+
+- **Siddardth:** Update Pradnya in WhatsApp group on her new assignment (BA #64 step function OR add-fields-API per Yashwanth's pick + paired with Yashvi); nudge Pradnya on DB credentials for Prashanth #40; share Rishab Muzhangathu's Friday sync link with anyone who wants to join; coordinate Kanban cleanup with Yashwanth post-meeting; flag API Gateway gap in the AWS access form to form owner.
+- **Yashwanth Kumar Chundru:** Resolve AWS permissions for #46 with Rashmi; sync with Rishab Friday 6/26 on stepfunction; review backlog of pending PRs (#49, #58, #17, #10, #33, #59) and define the QA/review flow; pair with Gaurav on BA #26 PR + deployment; help Kush close out #33 PR; decide Pradnya's assignment (BA #64 vs add-fields-API) and update group; assign Saquib his next issue after #37; verify #16 status.
+- **Gaurav Jethwani:** Fill AWS access form; coordinate with Yashwanth for BA #26 PR + first deployment; loop in Dharmik to learn the deployment flow.
+- **Kush Ahir:** Raise PR for #33; reach out to Bhavna Shree Kaki on BA #29 scope.
+- **Sai Krishna Vinjamuri:** Complete #37 by EOD today; flag any blockers in the group; available for new issue from tomorrow.
+- **Srinivas Vasudevan:** Begin #14 (paired with Linda); provide ETA by next standup.
+- **Linda Sunil:** Begin #14 (paired with Srinivas); provide ETA by next standup.
+- **Saquib Baig:** Complete #37 (getting started); flag any setup issues; Yashwanth will assign next issue once done.
+- **Pradnya Kadam** *(comms via group):* Take assignment from Yashwanth (BA #64 OR add-fields-API); pair with Yashvi Navadia; respond to Prashanth on DB credentials today.
+- **Yashvi Navadia** *(comms via group):* Pair with Pradnya on whichever issue Yashwanth assigns her.
+- **Shashank Reddy Pala** *(comms via WhatsApp):* Connect with Yashwanth on BA #65 deployment + PR review.
+- **Rashmi Bilaskar:** Continue supporting Yashwanth on #46 AWS permissions.
+
+---
+
+### Process Clarification — Tech Lead vs PM Split (Yashwanth as Tech Lead)
+*Communicated by Sid at the start of the meeting:*
+1. **Yashwanth (Tech Lead)** drives technical decisions: issue assignment based on priority, code reviews, deployment guidance, database / test branch / AWS questions, technical blockers.
+2. **Sid (PM)** drives blockers + ETAs + cross-team escalation: removing access blockers, coordinating with other teams (DevSecOps, BA, FE), ETAs for the weekly PM report.
+3. **Rashmi Bilaskar** continues as active technical advisor — reach her in the group for FE integration questions and end-to-end testing.
+
+### Process Clarification — AWS Deployment Process
+*Walked through by Yashwanth at the start:*
+1. Finish local dev + testing.
+2. Create the JAR file.
+3. Raise AWS access for **S3 bucket + Lambda + API Gateway** (form is in the group description; if "API Gateway" is missing from the form, use the "other" field).
+4. Upload JAR to S3 (required if >50MB; recommended either way).
+5. Wire up the Lambda + API Gateway.
+6. First-time deployers: DM Yashwanth for a live walk-through.
+
+</details>
+
+<details>
 <summary>Meeting - 06/17/2026</summary>
 
 ### Time:
