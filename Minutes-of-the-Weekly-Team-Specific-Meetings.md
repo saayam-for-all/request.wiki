@@ -7,6 +7,106 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 07/01/2026</summary>
+
+### Time:
+- 1:00 PM – 1:30 PM PDT
+
+### Project Manager's:
+- Siddardth, Giritej (Co-PM)
+
+### Attendees:
+- Siddardth, Yashwanth Kumar Chundru (Tech Lead), Kush Jayesh Ahir, Gaurav Bharat Jethwani, Dharmik Patel, Shashank Reddy Pala, Suja Prabaharan (dropped early), Ishan Jawade (first standup — assigned #37 during call), Prakriti (new), Renuka Challa (BA Exec Lead — joined mid-call for cross-team coordination discussion).
+
+> **Note:** Weekly progress + onboarding + BA cross-team coordination standup. Two new joiners onboarded during the call (Ishan and Prakriti); Saket also joined the WhatsApp group yesterday. Renuka Challa (BA Exec Lead) joined mid-call to discuss the recurring BA ↔ microservice coordination gap. **Critical flag: Pradnya Kadam has missed three consecutive standups (6/17, 6/24, 7/1) with no responses** — blocking Prashanth on #40 DB credentials and unresponsive on her own #58. Absent (per WhatsApp updates or no reply): Pradnya, Prashanth, Linda, Sai Krishna Vinjamuri (out of town), Srinivas Vasudevan (assessment during call), Dev Patel, Yashvi Navadia.
+
+#### **Progress:**
+
+- **Suja Prabaharan** *(dropped early — pre-updates)* - #37 (complete), awaiting next issue — Completed getting started. Interview rescheduled to **Friday 7/3**; then out of town Mon 7/6 through Wed 7/8. Available to resume Thursday 7/9. Sid to assign via WhatsApp; Suja will pair with an active developer once back.
+
+- **Yashwanth (Tech Lead)** - #46 (Others Request), BA #64 (stepfunction), review backlog — Two updates: (1) Last week was busy with interview, no time on the pending PR reviews; will clear the backlog this week. Ran deployment walkthrough with Gaurav; call with Shashank pending scheduling. (2) **Sunday 6/29: connected with Rishab Muzhangathu**, who gave a brief description of step function. Yashwanth now going through the AWS Step Functions documentation and will start work on BA #64. Sid asked him to reach out to Prashanth about the #40 blocker (Pradnya database credentials) — Yashwanth to see if it's actually a deployment issue vs credentials.
+
+- **Kush** - BA #29 (Healthcare & Wellbeing) — Reached out to Bhavna Shree Kaki; understanding scope. Started work. Target: complete by next week (7/8). Will share ETA with Bhavna; will flag any blockers in the group.
+
+- **Dharmik Patel** - #37 done; pairing with Gaurav on BA #26 — Moved states last week (couldn't attend the 6/24 meeting). **Now has AWS credentials.** In touch with Gaurav; the branch share was delayed because of a permission issue Gaurav is resolving. Missed the AWS deployment session on Monday. Will schedule a new sync with Gaurav.
+
+- **Gaurav** - BA #26 (deploying), #10 wrap-up — Met with Yashwanth 1-on-1, got AWS credentials and full deployment walkthrough. Recorded the session; will share with Dharmik. Ran into an issue: pushed fresh code to an old branch — Yashwanth advised switching to a new branch. Created the new branch but is currently **unable to commit into it**; will resolve with Yashwanth. **Target: deploy BA #26 tonight or by tomorrow (7/2).** Will walk Dharmik through the deployment as part of the flow; ready for new issue by Friday 7/3.
+
+- **Shashank** - BA #65 (PR raised, awaiting deployment review) — Tried to schedule with Yashwanth for the PR review + deployment last week; no common window. Target: schedule and complete by this weekend.
+
+- **Ishan Jawade** *(first standup)* - #37 (just assigned) — Still waiting for Slack access; had not received the getting-started assignment yet. **Sid assigned #37 in the meeting**; Ishan confirmed he received the notification. GitHub access is confirmed. Slack access still pending — Sid to follow up with the access team. Ishan to complete #37 by Friday 7/3; reach Yashwanth, Sid, or the WhatsApp group for setup help.
+
+- **Prakriti** *(new)* - No access yet; GitHub form to resubmit — First standup. Filled the GitHub access form ~1 week ago but never got GitHub access. GitHub ID: **prakriti31**. Sid re-sent the access form link in the WhatsApp group with instructions to select "GitHub access" this time. No Slack access yet either. Blocked on both until forms resubmitted.
+
+- **Sai Krishna Vinjamuri** *(WhatsApp update, absent — out of town)* - #37 (setup complete), awaiting next — Completed the beginner setup. Open to new task assignment. Will not be in today's call.
+
+- **Srinivas Vasudevan** *(WhatsApp update, absent — assessment during call)* - #14 + two Rao-priority APIs — Has been working on **issue #14** and also on **two new APIs that Rao requested targeting the Volunteer Microservice**. Pushing the #14 branch today and will post fix details in the group. Sid to confirm scope of the two Rao APIs with Yashwanth (may need coordination with Volunteer Microservice team).
+
+- **Linda Sunil** *(WhatsApp update, absent)* - #14 (paired with Srinivas) — No update this week; will share ETA soon.
+
+- **Saket** *(WhatsApp, new — joined 6/30)* - No assignment yet — Joined Saayam yesterday and was added to the backend WhatsApp group. Wants to join the team. Sid to onboard via the standard flow (GitHub access form → #37 → pair with active dev).
+
+- **Absent, no update this week:**
+  - **Prashanth Salunkke** — still blocked on Pradnya for DB credentials on #40. Third week carry-over. Yashwanth to reach out to unblock.
+  - **Pradnya Kadam** — **3rd consecutive missed standup** (6/17, 6/24, 7/1). No responses on DB credentials for Prashanth. Sid to escalate this week.
+  - **Dev Patel** — no update.
+  - **Yashvi Navadia** — no update; had been slotted to pair with Pradnya per 6/24 assignment.
+
+#### **Cross-Team Coordination — BA ↔ Microservices (Renuka Challa, BA Exec Lead)**
+
+Renuka joined mid-call to discuss a recurring issue the BA team is facing: **BAs cannot identify which microservice (Request, Volunteer, or Python-based) owns their issue**, which causes them to chase multiple team POCs looking for the right developer.
+
+Sid's suggestions:
+
+1. **Map BA issue numbers to Request + Volunteer microservice issue numbers.** Example: BA #21 → Request #53 → Volunteer #48 (each dashboard / API touches multiple team repos but the underlying feature is the same). A shared mapping would let BAs go straight to the right microservice.
+2. **Clear stale assignees from GitHub issues.** Many backend issues still have 1-2 year old assignees (people who left the org) listed alongside the current owner, so BAs can't tell who is actually working on the issue. Keep only the current active assignee.
+3. **Team lead sync.** Get the Request Microservice lead (Yashwanth), the Volunteer Microservice lead, Rashmi (Frontend / DoE), and the BA leads together for a one-time coordination + then a recurring cadence. Would unblock the "who owns this?" problem.
+4. **Use GitHub as the single source of truth for status.** If assignees are current, anyone (including Rao, BA leads, Renuka) can tag the assignee in the issue directly for status — no need to hunt via Slack/WhatsApp.
+
+Renuka to follow up with Rashmi on the developer mapping and cross-team coordination cadence. Renuka also confirmed the BA repo has ~60 issues but only a subset overlap with Backend Request (mostly the create-help-request features + dashboards).
+
+#### **Challenges / Blockers:**
+
+- **P0 — Pradnya Kadam: 3rd consecutive miss.** Blocks Prashanth #40 (DB credentials) and status of her own #58 unknown. **Sid to escalate directly this week** (WhatsApp DM → if no response, escalate to Jeevan).
+- **P0 — Prashanth #40 still blocked.** Carry-over from 6/17. Yashwanth to reach out to Prashanth to clarify whether the blocker is DB credentials or a deployment issue.
+- **P1 — Gaurav commit issue on new branch.** Fresh code pushed to old branch by mistake; created new branch but cannot commit. Will resolve with Yashwanth.
+- **P1 — PR review backlog.** Still pending: #49 (Edit Request), #58 (Pradnya — Get Request Details), #17 (Pradnya — CRUD comments), #10 (Linda — merged follow-up), #33 (Kush — PR should be up), #59 (Yashwanth). Yashwanth to clear this week.
+- **P2 — New joiner access.** Prakriti (no GitHub, no Slack), Ishan (Slack pending), Saket (no access yet). Sid to escalate to access team.
+- **P2 — Srinivas working on two undocumented Rao-priority APIs** targeting the Volunteer Microservice. Sid to confirm scope with Yashwanth; may need Volunteer Microservice team coordination.
+
+#### **Action Items:**
+
+- **Siddardth:** Escalate Pradnya (3rd miss) directly this week; nudge her on Prashanth's DB credentials; onboard Saket via standard flow (form → #37); re-send GitHub access form to Prakriti; follow up with the access team on Ishan and Prakriti's Slack; assign Suja an issue via WhatsApp; confirm the two Rao-priority APIs Srinivas is working on with Yashwanth; connect Renuka Challa with Rashmi for the BA developer-mapping discussion.
+- **Yashwanth Kumar Chundru:** Clear the PR review backlog (#49, #58, #17, #10, #33, #59) this week; reach out to Prashanth on the #40 blocker (verify if DB credentials or deployment issue); help Gaurav resolve the commit issue on the new BA #26 branch; schedule the deployment review call with Shashank this weekend; go through AWS Step Functions docs and start BA #64; verify Srinivas's two Rao APIs scope.
+- **Kush Ahir:** Continue BA #29; share ETA with Bhavna Shree Kaki; flag blockers in the group; target completion by next week (7/8).
+- **Gaurav Jethwani:** Resolve the commit issue with Yashwanth; deploy BA #26 tonight or by tomorrow (7/2); share the recorded deployment walkthrough with Dharmik; onboard Dharmik on the deployment flow; message the group when deployment is done; take next priority issue from Friday 7/3.
+- **Dharmik Patel:** Reach Gaurav to schedule branch share + deployment walkthrough (with recording); complete BA #26 pairing.
+- **Shashank Reddy Pala:** Schedule the deployment review call with Yashwanth for this weekend; complete BA #65 PR merge + deployment.
+- **Ishan Jawade:** Complete #37 by Friday 7/3; reach out for help if blocked.
+- **Prakriti:** Re-submit the GitHub access form (select "GitHub access"); flag if no response within 24 hours.
+- **Saket:** Fill GitHub access form (Sid to share); once access lands, take #37.
+- **Sai Krishna Vinjamuri:** Await next issue assignment from Yashwanth.
+- **Srinivas Vasudevan:** Push #14 branch today; post fix details in the group; confirm the two Rao-priority APIs scope with Yashwanth.
+- **Linda Sunil:** Share ETA on #14 by end of week.
+- **Prashanth Salunkke:** Coordinate with Yashwanth on the #40 blocker; clarify DB creds vs deployment issue.
+- **Renuka Challa (BA Exec Lead):** Follow up with Rashmi on developer mapping + cross-team coordination.
+
+---
+
+### Process Clarification — Mutual Interview Coverage (Sid ↔ Yashwanth)
+*Communicated by Sid at the end of the meeting:*
+
+Given the current job market ("sudden interview surprises"), Sid and Yashwanth agreed to a mutual coverage arrangement:
+
+1. If Sid has an interview or personal conflict, Yashwanth can run the standup + assignments.
+2. If Yashwanth has an interview, Sid can cover technical routing to Rashmi.
+3. Notify each other in advance so the standup runs without gaps.
+
+Extended to the full team: if anyone has an interview or personal conflict, message Sid in advance — schedule can be adjusted.
+
+</details>
+
+<details>
 <summary>Meeting - 06/24/2026</summary>
 
 ### Time:
