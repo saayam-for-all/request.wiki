@@ -7,6 +7,71 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 07/08/2026</summary>
+
+### Time:
+- 1:00 PM – 1:50 PM PDT
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Gaurav Bharat Jethwani, Pradnya Kadam, Linda Sunil, Srinivas Vasudevan, Ishan Jawade, Shashank Reddy Pala, Krishna Katta (BA Exec Lead — joined mid-call), Bhavesh (prospective new joiner, undecided on team), Pranshu Swaroop (Volunteer Microservices — attended by mistake).
+
+> **Note:** Yashwanth (Tech Lead) was absent — Cisco interview rounds this week; confirmed via WhatsApp that AWS Step Function work (BA #64) will be ready by Friday 7/10. Meeting ran long due to Krishna's cross-team/executive-prep discussion; the planned Scrumban process announcement was posted to WhatsApp afterward instead of covered live.
+
+#### **Progress:**
+- **Gaurav Bharat Jethwani** - BA #26: Met with Yashwanth, who walked him through the deployment process. Hit a new error after applying Yashwanth's fix; pinged Yashwanth today and is waiting on a reply. Also asked by Yashwanth to help Shashank with his deployment once unblocked. Hasn't been able to sync with Dharmik (out last week for a move) but sent him the recorded walkthrough; will loop him in when helping Shashank.
+- **Pradnya Kadam** - #34 (reassigned from #58): Missed last week's meeting (interview). Posted in the group that she was working #58; Rashmi confirmed it was already resolved (by Jahnvi), so she was moved to #34 and worked it over the weekend. Now blocked raising a PR — passes local testing but fails PR checks; confirmed this is a different issue than the branching problem she hit on #17 (resolved earlier with Amandeep's help). Yashvi is also assigned to #34; Pradnya will check if Yashvi hits the same issue before escalating.
+- **Linda Sunil** - #14: Hit a blocker and wasn't sure who to route it to; Srinivas fielded part of the question live, but one item (see Srinivas below) needs Yashwanth or Rashmi.
+- **Srinivas Vasudevan** - #14 (supporting Linda): Raised an open question on the right way to handle the migration — pushing a build to Lambda / migrating the Postgres DB with schema changes — wants to make sure it's done correctly before proceeding, will take it to Yashwanth and Rashmi. Also flagged that fully closing #14 needs frontend (web app repo) changes the team doesn't have access to; Siddardth reconfirmed the standard handoff: backend PR → team lead review → push to test branch → Rashmi (frontend) integrates, with a designated point-of-contact per issue. Per Rao's code-coverage requirement, issues generally stay in "Testing" status rather than closing immediately after the backend PR lands.
+- **Ishan Jawade** - #37: Completed the onboarding task last Saturday and posted it in the group. Ready for a new task assignment.
+- **Shashank Reddy Pala**: Was waiting on Gaurav for help with his deployment issue; Gaurav is stuck on the same problem. Plan is to get on a call together regardless and troubleshoot, and wait for Yashwanth's availability if needed.
+
+#### **Misrouted / Not Our Team:**
+- **Pranshu Swaroop** - BA #19 (Tour Dashboard), Volunteer Microservices: Work is complete, but blocked raising a PR from his fork due to a repo permissions/admin issue; has been pinging Slack without response. Clarified this is a Volunteer Microservices issue, not Backend Request — redirected him to Renuka Challa (BA Lead) on Slack for the PR-access issue, and to his own team's PM/lead for status tracking, since Siddardth has no access to that repo.
+- **Bhavesh** (prospective new joiner): Graduated Arizona State University, joined Saayam 7/2, background in Android app development. Found today's meeting via Slack but had only just been added to the WhatsApp group (~1 hour prior) with no message history. Siddardth explained the org structure (Java-based: Request + Volunteer Microservices; Python-based: several teams including data analytics/GenAI) and noted the Java-based teams currently need the most help. Krishna encouraged him to take a few days to decide which team fits before committing to an onboarding task, and pointed out his software background transfers regardless of language given current LLM-assisted tooling. Directed to join Rao's daily 10 AM PDT org-wide scrum call to get oriented.
+
+#### **Cross-Team / Executive Update (Krishna Katta, BA Exec Lead):**
+Krishna joined mid-call to raise the delay on Rao's 4 priority APIs (~4 weeks behind) and push for a demo this week:
+1. Wants a concrete demo date (targeting Thu 7/9 or Fri 7/10) showing the 4 priority APIs' rough functionality to Rashmi and QA.
+2. Requested a Postman collection wrapping the 4 APIs so he can test request creation directly, independent of frontend integration.
+3. Flagged tomorrow's 9 AM executive meeting — asked Siddardth to prepare and present a status snapshot per API (status, owner, due date), in a corporate-style readout.
+4. Raised a longer-term (non-action) idea to eventually merge Request and Volunteer Microservices into one team given capacity constraints — no decision made.
+5. Encouraged the team, especially new volunteers, to proactively ask for short help sessions (himself, Rao, or teammates) rather than staying stuck silently.
+
+#### **Challenges/Blockers:**
+- **Gaurav — BA #26 deployment still blocked.** New error after Yashwanth's fix; awaiting reply. Yashwanth's availability limited this week (Cisco interviews).
+- **Pradnya — blocked raising PR on #34.** Passes local testing, fails PR checks; escalating to Yashvi/Rashmi/Yashwanth if unresolved.
+- **Shashank — blocked on the same deployment issue as Gaurav**, both waiting on Yashwanth.
+- **Linda/Srinivas — open technical questions on #14** (DB migration approach, frontend/web-app repo access) need Yashwanth or Rashmi.
+- **Demo readiness** — Krishna flagged the 4-priority-API demo has slipped ~4 weeks; needs a firm date and a Postman collection this week.
+- **New joiner routing gap** — Bhavesh was without WhatsApp access or clear direction for nearly a week after joining 7/2.
+- **Process update delivered async** — meeting ran long; Scrumban rollout was posted to WhatsApp after the call rather than covered live.
+
+#### **Action Items:**
+- **Siddardth:** Confirm a demo date with Yashwanth for Krishna (targeting Thu 7/9 or Fri 7/10); prepare the exec-meeting snapshot (status/owner/due date per API) for tomorrow's 9 AM meeting; put together the Postman collection for the 4 priority APIs; assign Ishan a new task; follow up on Gaurav's deployment blocker; redirect Pranshu to Renuka Challa + his own team PM; point Bhavesh to Rao's 10 AM scrum call.
+- **Yashwanth (via WhatsApp):** Reply to Gaurav on the BA #26 deployment error; deliver the AWS Step Function workflow (BA #64) by Friday 7/10; confirm demo readiness/date.
+- **Gaurav:** Continue troubleshooting BA #26 with Yashwanth; pair with Shashank on his deployment; reconnect with Dharmik.
+- **Pradnya:** Check with Yashvi on the #34 PR issue; escalate to Rashmi/Yashwanth if it persists.
+- **Shashank:** Pair with Gaurav on deployment; await Yashwanth's availability if still stuck.
+- **Linda:** Await Yashwanth/Rashmi response on #14 blockers.
+- **Srinivas:** Post the migration and frontend-access questions for #14 in the group, tagging Yashwanth and Rashmi.
+- **Ishan:** Await new task assignment.
+
+---
+
+### Process Update — Scrumban Rollout
+*Not covered live due to time; posted to the team WhatsApp group same day. Full detail: [[Scrumban Approach wiki](https://github.com/saayam-for-all/proj/wiki/Scrumban-Approach)](https://github.com/saayam-for-all/proj/wiki/Scrumban-Approach).*
+1. Developers pull their own next task from To-Do rather than being assigned.
+2. One task in progress per developer at a time.
+3. Reporting moves to two fixed weekly touchpoints — Monday (Thu–Sat) and Wednesday (Mon–Wed) — instead of ad hoc updates.
+4. Blockers and aging tasks are to be raised in the group promptly; unreachable volunteers across 2 consecutive updates may have their ticket reassigned.
+5. Sprint Review every two weeks to check what shipped.
+
+</details>
+
+<details>
 <summary>Meeting - 07/01/2026</summary>
 
 ### Time:
