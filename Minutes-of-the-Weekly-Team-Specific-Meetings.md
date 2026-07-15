@@ -10,7 +10,7 @@ This page is designed to document weekly check-in updates where team members sha
 <summary>Meeting - 07/15/2026</summary>
 
 ### Time:
-- [Not stated in the transcript — please fill in before posting]
+- 1 pm to 1:40 pm PST
 
 ### Project Manager's:
 - Siddardth
