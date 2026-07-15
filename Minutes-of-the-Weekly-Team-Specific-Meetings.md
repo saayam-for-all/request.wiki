@@ -7,6 +7,68 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 07/15/2026</summary>
+
+### Time:
+- [Not stated in the transcript — please fill in before posting]
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Kush, Pradnya Kadam, Gaurav Bharat Jethwani, Prakriti, Pranay, Shashank Reddy Pala, Srinivas Vasudevan, Suja Prabaharan, Yashwanth (Team Lead), Linda Sunil, Sameer.
+
+> **Note:** Sid counted ~11 attendees live, with 2–3 dropping off after giving their update (standard for this format — no news beyond an update needed to stay). **Saikrishna Vinjamuri** did not attend (out of town) and sent a WhatsApp update instead. **Prashanth has left the organization** this week — his two issues (#40, #47) were reassigned live on this call. **Linda Sunil** is also leaving the organization this week; handoff items below.
+
+#### **Progress:**
+- **Kush** - BA #29 (Healthcare & Well-being): Completed the backend implementation on his feature branch — additional-info persistence, validation, and unit tests — with build and tests passing. Blocked reaching the BA point of contact (previous contact unresponsive on Slack). Sid checked the updated BA tracker and determined BA #29 isn't actually Request-microservice scope — no active dev needed from our side on the reported bugs/label mismatch. **Kush is off BA #29**; Yashwanth to assign him a new backend issue after the call.
+- **Pradnya Kadam** - #34: Reported resolved; texted Rashmi, who is doing a thorough end-to-end check. Reassigned to **#47** (Prashanth's, following his departure). Context: Prashanth was originally assigned #47 ~2–3 months ago, took a 3–4 week leave, and during that window Rishab (still in the org, just hard to reach — not on Slack) apparently did some work on it; Prashanth resumed afterward but couldn't tell what Rishab had completed. Pradnya is to contact **Rishab** (Sid sharing contact) to confirm what's actually implemented — scope, API status, frontend integration — and confirm with **Rashmi** whether the work is done or still pending, then post the update in the group. Also updated the Scrumban tracker Monday; will update again tomorrow (7/16).
+- **Siddardth** - #40 (Prashanth's other issue, previously confirmed done and held in Testing for code coverage): Taking this on personally — will have the close-out conversation with Rishab directly rather than routing it through a dev, given Prashanth's departure.
+- **Gaurav Bharat Jethwani** - BA #26: Completed deployment over the weekend; Rashmi confirmed frontend integration is working. Now blocked committing to his own branch / raising the PR — has support lined up for tomorrow (~10 AM). Still no Slack access (registered by email only) — Sid to follow up on access; will try reaching him on WhatsApp in the meantime.
+- **Prakriti** - Getting-Started/repo setup: Done. Awaiting a new issue once Sid finishes reviewing the open-issues backlog.
+- **Sameer**: Wants to contribute to Request MS alongside Volunteer MS. GitHub access confirmed live on the call (handle sounds like "samidnagar-hub" — needs spelling confirmation); assigned the Getting-Started onboarding issue.
+- **Pranay** - Getting-Started: Done (completed last week per Krishna's direction in the Slack group). Awaiting a new assignment. Still has no AWS access despite submitting the access form twice — second submission only yielded GitHub access. Shashank to share his AWS-access contact with him.
+- **Shashank Reddy Pala** - BA #65: Deployment blocked on a forgotten AWS passcode; Aishwarya is helping reset it. Has the deployment flow from Gaurav and expects to proceed once unblocked.
+- **Srinivas Vasudevan** - #14 + Notification Service (new, spec-only, no issue filed yet): Connected with Linda, who has a branch with a working fix; will reconcile his own version of the #14 code and make sure the right/consolidated version is in the PR before Linda leaves the org this week. Working the Notification Service directly from specs Yashwanth gave him.
+- **Suja Prabaharan** - #31: Earlier access issue resolved; created a new branch and is actively working it. ETA: before next week's call.
+- **Yashwanth** *(Team Lead)* - BA #64 / AWS Step Function: Still blocked — the function is taking longer than expected; discussing with Rashmi. Sid offered extra developer support: Pranay, the new cross-team contributor, and Prakriti are available now; Shashank and Gaurav will be available once they clear their current work.
+- **Linda Sunil** - PR #66: Confirmed it already contains both the #14 code and the Notification Service code — Srinivas's branch is based off it, so no separate PR is needed. Sid confirmed she's leaving the org this week; shared **Kirti Madhuri's** (HR) contact for the relieving letter, and will arrange two recommendation letters — one from Sid, one from Rashmi (whoever Linda has worked with more closely).
+
+#### **Async Update (WhatsApp — did not attend live):**
+- **Saikrishna Vinjamuri** - #16: Working on the Request Volunteers functionality and sending volunteer info to SQS. Still waiting on AWS access.
+
+#### **Challenges/Blockers:**
+- **Kush** — blocked reaching the BA #29 point of contact; resolved by confirming the issue isn't actually our scope.
+- **Gaurav** — blocked on branch/PR mechanics for BA #26; support scheduled for tomorrow. Also still lacks Slack access.
+- **Shashank** — blocked on a forgotten AWS passcode; Aishwarya assisting.
+- **Yashwanth** — BA #64 Step Function still blocked; working with Rashmi, extra dev support offered.
+- **Pranay** — AWS access still pending after two form submissions.
+- **Prashanth departed the org this week** — #40 (Sid handling Rishab close-out) and #47 (reassigned to Pradnya) both need handoff.
+- **Linda Sunil departing the org this week** — #14 handoff to Srinivas in progress; relieving letter and recommendations in motion.
+- **13 issues sitting in "Requirements" status** — Sid flagged these still need scoping; to check with Rashmi whether they need PM support or are already resolved/duplicates.
+
+#### **Action Items:**
+- **Siddardth:** Loop in Yashwanth to assign Kush a new backend issue; share Rishab's contact with Pradnya; personally follow up with Rishab on #40 close-out; chase Gaurav's Slack access (try WhatsApp meanwhile); assign Prakriti a new issue after the open-issues review; confirm the new cross-team contributor's name and add both her/him and Pranay to the team roster and tracker; share Kirti Madhuri's HR contact with Linda and line up her two recommendation letters; check with Rashmi on the 13 unscoped Requirements-column issues.
+- **Yashwanth:** Assign Kush's new backend issue; continue troubleshooting BA #64 with Rashmi; pull in Pranay / the new contributor / Prakriti if extra hands are needed.
+- **Pradnya:** Confirm #34 closure with Rashmi; contact Rishab and Rashmi on #47 status; post findings in the group.
+- **Gaurav:** Get PR/branch support tomorrow; keep pushing BA #26 toward merge.
+- **Srinivas:** Get Linda's #14 branch (or push his own) before she leaves; confirm Notification Service scope against specs.
+- **Shashank:** Finish the AWS passcode reset with Aishwarya; share his AWS-access contact with Pranay.
+- **Suja:** Continue #31; ETA before next week's call.
+- **All developers:** Submit email for Scrumban tracker access if not already done; keep the tracker and timesheets updated weekly.
+
+---
+
+### Process Reminder — Attendance & Timesheets
+*Sid's closing announcement, covered live:*
+1. Attendance is being enforced strictly going forward — **missing two consecutive team meetings without notice risks removal from the org**, with HR involvement (formal letters, etc.). Message Sid or update the tracker directly if you can't make a call.
+2. **Timesheets are mandatory** — they're the primary proof of contribution for relieving letters and recommendation requests (checked against the tracker/tracker hours).
+3. Scrumban tracker (Google Sheet) access: only 3 people had requested it as of this call — everyone else should drop their email in the group or request access directly.
+4. **DB heads-up** (team note, speaker unclear from audio): the DB team is updating tables — avoid using the `user_notification_status` table for now.
+
+</details>
+
+<details>
 <summary>Meeting - 07/08/2026</summary>
 
 ### Time:
