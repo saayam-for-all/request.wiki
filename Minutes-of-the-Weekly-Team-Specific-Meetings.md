@@ -7,6 +7,60 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 07/29/2026</summary>
+
+### Time:
+- 1 pm to 1:40 pm PST
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Gaurav Bharat Jethwani, Prakriti Sharma, Srinivas Vasudevan, Suja Prabaharan, Shashank, Pranay, Ishan Jawade, Prathyush.
+
+> **Note:** Async (WhatsApp, did not attend live): **Kush** (interview at 4 PM), **Yashwanth** (personal work — sent updates via Kush... via WhatsApp directly), **Sameer Nagar** (traveling).
+
+#### **Progress:**
+- **Gaurav Bharat Jethwani** - BA #26: PR from yesterday's session should be finished today; will pick up a new issue once it lands (none currently in queue). Reassigned to continue on **#10** as POC in the interim — Sid is trying to reach Linda or Pawan (former devs) for the original API; Rashmi confirmed the API was never sent to the frontend team or to her directly, so Gaurav can also check for existing branches or ask Rashmi directly. New scope surfaced on BA #26: delete currently works but only removes the request — Rashmi wants a "reason for deletion" column added, which will need a DB change; Gaurav to loop in Pallavi (DB) or Rashmi on that. Will also update Sid once he has more info on the #10/notifications handoff.
+- **Prakriti Sharma** - BA #21 (Beneficiary/Admin Dashboard): New to the issue, requested context. Sid explained: she'll work under Yashwanth (Team Lead); currently blocked on an "Other User" field that needs to be added to the DB, which Yashwanth is handling on the backend side. Yashwanth was not on the call but has been told to reach out to her directly. Still doesn't have Slack access (email already shared with Sid — he'll follow up; team communication is on WhatsApp in the meantime while Slack access is rolled out gradually). Confirmed she already has Scrumban tracker access and has logged her issue there.
+- **Srinivas Vasudevan** - #14: PR pushed to the test branch; code is done. Needs a quick walkthrough from Yashwanth on how Lambda functions are deployed (Yashwanth is currently packed, so Sid redirected him to Gaurav, who knows the deployment process — Srinivas to set up a call with him directly, escalate to Sid today if he can't reach him). Confirmed as POC for **BA #39** as well, since it falls under the same notifications work as #14. Also flagged two features he's working for Rao without formal GitHub issues: (1) a volunteer-match notification confirmation flow, and (2) a personal/address-data validation check on request creation. Sid asked him to get both formalized as real issues via Yashwanth/Rashmi so they can be tracked and added to the repo — one of the two is already functionally complete, so creating the issue would let it be closed out immediately.
+- **Suja Prabaharan** - #53: Reviewed the issue, had questions, and reached out to Yashwanth, who is trying to get in touch with **Suraj** (departed dev who previously worked on this) to understand what was and wasn't completed. Sid confirmed the file-upload API itself is done and PR-tested; the remaining work is integrating it with the "Create Help Request" API (Rashmi's ask, since the upload API isn't meant to go directly to the frontend). Suja is also POC for **BA #27, #63, #65** — all three are blocked on this same integration, so finishing it in #53 resolves all three at once.
+- **Shashank** - #40: Confused it for a BA issue at first ("BA 40") — clarified as our own repo issue #40, newly assigned Monday (Sid confirmed he forgot to notify him at the time). Sid recapped the tangled history: originally Prashanth's, then picked up by Rishab, then back with Prashanth, who couldn't determine what Rishab had completed and left it blocked. *(Note: this account has Rishab leaving the org — worth double-checking against the earlier confirmation that he's still in the org, just hard to reach on Slack.)* Shashank has taken it up from the existing branch rather than starting over; will fall back to a rewrite if that doesn't pan out. No current point of contact on the issue — can loop in Yashwanth for technical help, or the group generally.
+- **Pranay** - #5 (requirement doc): Reviewing the codebase and Rao's existing comment on the issue for context. Can reach Sid, Rashmi, or Rao directly (including joining a daily scrum) for more clarity.
+- **Ishan Jawade** - #37: Done, environment fully set up, has been asking for a new assignment (missed the last 2–3 calls — relocated to Texas). **Newly assigned to #40 alongside Shashank**, in a mentoring/support role — Sid asked him to pair up and help Shashank work through it. Still no Slack access (Sid following up). Got Scrumban tracker access this call after sharing his email; had already logged some prior updates there before formal access was confirmed.
+- **Prathyush** - Onboarding: Joined the WhatsApp group this morning via HR; initially looked at the frontend/web-app team but found it oversubscribed (many volunteers, few open issues) and asked to join backend instead. Sid walked through the org structure (Java-based Request + Volunteer microservices vs. Python-based teams).
+
+#### **Async Update (WhatsApp — did not attend live):**
+- **Kush** - #1: Continuing to work on Request Workflow and State Diagram; will share updates as he has them. Missed the call for a 4 PM interview.
+- **Yashwanth** *(Team Lead)*: Couldn't join (personal work). Will connect with Gaurav on the BA #26 PR. Confirmed for Suja: he's reached out to Suraj about #53 and will update her once Suraj responds.
+- **Sameer Nagar**: Traveling, couldn't join. Setup is complete and he's ready for a new task — still needs to be told about the **#16** handoff from Sai Krishna Vinjamuri (open action item from last update).
+
+#### **Challenges/Blockers:**
+- **#10 / BA #41** — blocked on reaching Linda or Pawan (both departed) for the original API; Rashmi confirmed it never reached the frontend team or her. Gaurav is POC in the meantime.
+- **BA #26** — new DB change needed (reason-for-deletion column); Gaurav to loop in Pallavi/Rashmi.
+- **#53 / BA #27, #63, #65** — pending word from Suraj (departed) via Yashwanth on what was left incomplete.
+- **#40** — no current point of contact given its tangled Prashanth/Rishab history; Shashank picking up from the existing branch with Ishan now supporting him.
+- **Srinivas's two feature requests** — no formal GitHub issues yet, blocking proper tracking; needs Rashmi/Yashwanth to create them.
+- **Prakriti, Ishan, and the new recruit** — all still missing Slack access; Sid is working through admin-access backlog to migrate the team off WhatsApp.
+- Sid flagged he hasn't updated the team roster/tracker in ~2 weeks — updating it now (this ties to today's Saayam-Issue-Tracker.xlsx rebuild).
+
+#### **Action Items:**
+- **Siddardth:** Reach out to Linda or Pawan for the #10 API; follow up on Slack access for Prakriti, Ishan, and the new recruit; confirm the new recruit's name; assign the new recruit the Getting-Started issue once GitHub access lands; tell Sameer about the #16 handoff; update the team roster/tracker.
+- **Gaurav:** Finish the BA #26 PR; continue as POC on #10 and BA #41; loop in Pallavi/Rashmi on the reason-for-deletion column.
+- **Srinivas:** Set up a call with Gaurav for the Lambda deployment walkthrough; get his two feature requests formalized as real issues via Yashwanth/Rashmi.
+- **Suja:** Continue integration work on #53; wait on Suraj's response via Yashwanth.
+- **Shashank:** Continue #40 from the existing branch; loop in Yashwanth if technical help is needed.
+- **Pranay:** Review #5 requirements; reach out to Rashmi/Rao or join a scrum call if unclear.
+- **Ishan:** Pair with Shashank on #40; keep tracker updated going forward.
+- **Yashwanth (async):** Connect with Gaurav on BA #26 PR; update Suja once Suraj responds; reach out to Prakriti on BA #21.
+- **Kush (async):** Continue #1.
+- **All developers:** Keep the Scrumban tracker updated weekly.
+
+---
+
+</details>
+
+<details>
 <summary>Meeting - 07/15/2026</summary>
 
 ### Time:
