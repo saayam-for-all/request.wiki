@@ -7,6 +7,51 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 08/05/2026</summary>
+
+### Time:
+- 1:00–1:30 PM PST
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Kush, Krishna Kishore Katta, Gaurav, Pranay, Sameer Nagar, Shashank, Prakriti (Sharma), Yashvi, Venkat Yashwanth (new recruit),Pradnya, Yashwanth.
+
+#### **Progress:**
+- **Kush** - #1 (Request Workflow / State Diagram): Missed last week's call (back-to-back interviews). Has been reviewing the dev branch and recent commits against the request/API flow to understand the current workflow built by prior contributors. Not fully blocked — continuing to analyze the code and draft an initial workflow/state-transition diagram in parallel — but is waiting on access to a draw.io file and Google Drive folder (existing user-request-handler-service and new-user-request diagrams); access request submitted, no response yet. Sent Sid the drive link via WhatsApp. Sid suggested Kush also reach out to **Rishab** directly, who was originally assigned this state-diagram work, to ask what (if anything) he completed — *(note: team roster has Rishab marked as having left the org — worth confirming he's still reachable before Kush spends time chasing him down)*.
+- **Krishna Kishore Katta** - Notification services: No blockers. Sid clarified a demo can't be given yet — Krishna needs to identify and contact the BA tagged to the issue, update them on progress, and coordinate on demo scheduling. Separately, working (unassigned to a numbered issue) on a "p_data check" API for another team — has AWS/Lambda-adjacent access via Gaurav's help, code is written, but the requesting team wants it deployed and exposed as an API rather than just code; plans to deploy and share it over the weekend, referencing the original ask in the group chat rather than a formal issue.
+- **Gaurav** - Reassigned off issue #10 as POC: Sid informed Gaurav that Krishna has taken over notifications work on #10 and incorporated the previously-done work from a departed dev, so Gaurav is no longer POC there. Gaurav continues on his own BA #26 work with **Pallavi**. Picked up **#47** (the enum issue previously discussed with Pradnya, who Sid had said would be reassigned) since BA #26 is currently blocked — Sid assigned it live on the call; Gaurav to sync with Pradnya, who reportedly hadn't started anything on it yet. Also asked to verify **Pranay's** PR once raised, standing in for Yashwanth (Team Lead), who is currently swamped.
+- **Pranay** - Docs work (likely #5, requirement doc, per last week's assignment): Reports the documentation is done and ready for PR. Has not yet raised the PR — will do so and notify Gaurav, who Sid has asked to review and close out the issue.
+- **Sameer Nagar** *("Samish" in the raw transcript)* - #16: Confirmed he was handed this issue but the ticket has no documentation and a confusing assignment history (people added/removed with no context), so he doesn't know what's actually required. Sid will get a PM or BA to provide context and add it to the ticket; Sameer to ping Sid again by Friday if nothing comes through.
+- **Shashank** - #40: Reviewed the existing implementation, made changes, and raised **PR #71**, linked to issue #40. Remaining piece: needs to confirm with **Ishan Jawade** how the request ID is validated against the authenticated/logged-in user — plans to close this out over the weekend. When directly asked, Shashank confirmed he has **not** actually been coordinating with Ishan on this issue despite being paired with him for support two weeks ago — he's been working it solo. No other blockers. Also raised confusion about the Monday/Wednesday split tracker update — Sid acknowledged the split (3-day chunk on Monday, 3-day chunk on Wednesday) was causing confusion and will simplify to a single weekly update, logged on Mondays covering the full prior week.
+- **Prakriti** *(Sharma)* - Already gave her update (captured before this portion of the transcript). Sid asked her to stay in touch with Yashwanth (Team Lead) about a meeting scheduled for tomorrow with Rashmi — she's welcome to join directly (get the link from Yashwanth) or get the outcome relayed afterward. Escalate to Sid if Yashwanth doesn't respond.
+- **Yashvi** - Scoped the issue she's on; needs to confirm with Yashwanth (Team Lead) whether she has enough context to proceed.
+- **Venkat Yashwanth** *(new recruit)* - Onboarding: Introduced himself at the end of the call once other attendees had left. Comfortable on the Java side and volunteered to help there after a prior conversation with Rahul. Sid gave a verbal overview: Backend Request Microservices is one of two Java-based teams (alongside Volunteer) plus several Python-based Gen AI teams; ~80% of current effort is on the Java side given the 1.0 MVP push (originally targeted August 15, now delayed). Directed him to the test site (test-saayam.netlify.app) to explore the product. Filled out the GitHub access request form live on the call — team: "Backend Request Microservices," app: GitHub, repo: backend-request. Access expected in 24–48 hours; will be assigned the Getting-Started issue (**#37**) once it lands, then paired with an existing developer for the following week's call before taking on a standalone issue.
+
+#### **Challenges/Blockers:**
+- **Kush — pending drive/draw.io access:** Requested access to the diagram files needed for the state-diagram work; no response yet. Sid to chase down the access owner.
+- **Shashank / #40 — stalled coordination with Ishan Jawade:** Despite being paired together for support, Shashank confirmed he hasn't actually connected with Ishan; the remaining validation-logic question is still open.
+- **#16 (Sameer Nagar) — ticket has no documentation:** Needs PM/BA input before Sameer can meaningfully start.
+- **BA #26 (Gaurav) — currently blocked:** Reason not detailed in this portion of the call; Gaurav shifted focus to #47 in the meantime.
+- **Tracker update cadence — source of confusion:** Split Monday/Wednesday update structure is being retired in favor of one weekly Monday update.
+- **Yashvi — needs Yashwanth's confirmation:** Scoped her issue but isn't sure she has enough to start; waiting on Team Lead sign-off.
+
+#### **Action Items:**
+- **Siddardth:** Chase down draw.io/Google Drive access for Kush; get PM/BA context added to issue #16 for Sameer Nagar; simplify the tracker to a single weekly (Monday) update and communicate the change to the team; follow up on GitHub access for Venkat Yashwanth and assign #37 once it lands; update roster to reflect "Venkat" as the preferred name/handle for the new recruit to avoid confusion with Team Lead Yashwanth.
+- **Kush:** Continue analyzing the codebase and drafting the initial state-transition diagram; contact Rishab in parallel to check on his prior state-diagram work.
+- **Krishna Kishore Katta:** Identify and contact the BA for the notifications issue, update them, and coordinate demo scheduling; deploy the p_data check API over the weekend and share it via the group chat thread.
+- **Gaurav:** Continue BA #26 with Pallavi; pick up #47 and sync with Pradnya; review and verify Pranay's PR once raised.
+- **Pranay:** Raise the PR for the docs work; notify Gaurav once submitted.
+- **Sameer Nagar:** Wait for PM/BA context on #16; ping Sid again by Friday if nothing has come through.
+- **Shashank:** Actually connect with Ishan Jawade this weekend to resolve the request-ID/auth validation question on #40; move to a single Monday tracker update going forward.
+- **Prakriti:** Follow up with Yashwanth on tomorrow's meeting with Rashmi; escalate to Sid if no response.
+- **Yashvi:** Confirm with Yashwanth whether she has enough context to proceed on her scoped issue.
+- **Venkat Yashwanth:** Wait for GitHub access (24–48 hrs); ping Sid if it hasn't landed by Friday; explore the test site in the meantime.
+
+</details>
+
+<details>
 <summary>Meeting - 07/29/2026</summary>
 
 ### Time:
