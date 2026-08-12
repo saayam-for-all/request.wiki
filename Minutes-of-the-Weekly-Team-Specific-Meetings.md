@@ -7,6 +7,54 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 08/12/2026</summary>
+
+### Time:
+- 2:55 PM – 3:22 PM CDT
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Gaurav (Bharat Jethwani), Yashwanth Kumar Chundru (Team Lead), Kush (ahir), Pradnya (Mandale), Megha N, Prakriti, Suja Prabaharan, Sameer Nagar, Shasank Reddy, Yaswanth Mullamuri (new recruit, going by "Venkat" going forward).
+
+
+#### **Progress:**
+- **Gaurav** - BA #26: Pinged Pallavi; she's working on sequence generators and said the delete portion will take more time - she'll notify Gaurav once it's done before he can move further. #47: Setup complete and development started; will meet with Rashmi today or tomorrow to confirm the exact output/enum structure the frontend dropdowns need before building further. ETA: before next Wednesday. Also asked (in place of Yashwanth, who is currently swamped) to review a PR - Yashwanth will connect with him separately on what to check before approving.
+- **Kush** - Request flow / state diagram work: Finished the assigned task - traced the current dev branch against the older architecture history, read through the workflow, validated the draw.io and Miro files, and all test cases pass. Not yet pushed/committed; will raise the PR by EOD today. Sid asked Gaurav to combine review of Kush's PR with Prerna's PR once both are up.
+- **Pradnya** - Needed clarification on which "Yashwant" to connect with (name collision between Team Lead Yashwanth and new recruit Venkat) - confirmed it's Team Lead Yashwanth Kumar Chundru. Assigned to connect with Yashwanth to scope and join the step-functionality mini-team (with Kush, Rishabh, and new member Kabir).
+- **Megha N** - Issue #37: Started starter code setup - created a new local branch, setting up the Java code and running Swagger. Will follow up once done. No blockers currently; shared her GitHub ID in chat and was assigned #37 live on the call. Will post any blockers to the WhatsApp group going forward.
+- **Prakriti** - Issue #46: Reported no progress since there was no context to work from. Yashwanth clarified that Pallavi added a new field, beneficiary ID, that Prakriti can use per the requirement - she's cleared to start. Yashwanth offered to help if issues come up.
+- **Suja Prabaharan** - Issue #53: Got AWS access last week and looked into the API gateway. File attachment works via Postman but not through the UI - file isn't passing from frontend to backend, and she's unsure what's needed on the backend side. Had already contacted Rashmi before starting, who confirmed file attachment isn't implemented for UI uploads, but Suja hasn't gotten a follow-up response since. Also reached out to Yashwanth, who will check with Rashmi. Sid flagged this as one of the currently critical BA issues.
+- **Sameer Nagar** - Was blocked trying to locate a Lambda function (related to pushing the demo volunteer list to SQS) referenced in old GitHub comments - too many functions to identify the right one. Sid checked with the PM lead, who confirmed this work is not part of the MVP release scope; Sid will assign Sameer a new issue instead.
+- **Shasank Reddy** - Had a pending item from an earlier task; made no progress last week due to an interview. Already raised a PR but has a couple of things left to look into. Will give a further update Monday; confirmed with Sid that his ETA is this Friday (moved up from a tentative next Wednesday). Will loop in Yashwanth to review the changes and the PR once the pending work is done.
+- **Yashwanth Kumar Chundru (Team Lead)** - "Other user" work is done, pending testing; will update Rashmi once verified. Step functionality (issue #64 scope): implementation done, needs thorough testing; will also update Rashmi. Currently leading three threads: the "other user" work (with Prakriti), the #64 step-function piece, and coordinating context on Suja's #53 issue with Rashmi. Separately flagged incoming changes to the request table that he needs to review and pass on to the team so they can update their queries - DB changes in progress.
+- **Yaswanth Mullamuri ("Venkat")** - Raised a GitHub/repo access request with no response yet; dropped his GitHub ID to Sid via WhatsApp. Sid will follow up with the DevSecOps team today to get access created.
+
+#### **Challenges/Blockers:**
+- **Gaurav / BA #26:** Blocked on Pallavi completing the sequence-generator/delete work; no ETA yet from her side.
+- **Gaurav / #47:** Needs Rashmi's confirmation on the exact output/enum structure before development can proceed.
+- **Suja / #53:** File attachment not passing from frontend to backend on UI upload; initial contact with Rashmi went unanswered after her first reply. Called out as a currently critical BA issue.
+- **Sameer Nagar:** Was chasing work (Lambda/SQS volunteer-list push) that turned out to be out of MVP scope - needs reassignment.
+- **Yaswanth Mullamuri ("Venkat"):** GitHub/repo access request pending, no response yet.
+- **Step-functionality team - timezone sync:** Rishabh and Kabir are both on IST, making sync difficult for the India-based portion of this work; Sid wants to build out a US-timezone subteam instead of continuing to rely on Rishabh alone.
+- **Weekly Google Sheet compliance:** Only 4 people filled in last week's sheet. Sid needs this data complete and current - it's the documentation trail he's currently having to reconstruct manually (via MoMs and team meetings) to support a departing developer's relieving-letter/HR reference request, and it isn't sufficient as-is.
+
+#### **Action Items:**
+- **Siddardth:** Follow up with DevSecOps today to provision access for Venkat; assign Sameer Nagar a new issue by today/tomorrow; push the team to fill in the weekly Google Sheet (closes every Wednesday before standup) - reiterated to the whole team on this call; work with Yashwanth to stand up a US-timezone step-functionality subteam using freed-up Shashank and available Srinivas.
+- **Gaurav:** Sync with Rashmi on #47's output structure today/tomorrow; target #47 completion before next Wednesday; review Kush's and Prerna's PRs together once raised; continue BA #26 pending Pallavi.
+- **Kush:** Push and raise the PR for the request-flow/state-diagram work by EOD today; connect with Pradnya, Kabir, and Rishabh to divide the step-functionality work.
+- **Yashwanth:** Connect separately with Gaurav on PR review criteria; connect with Rashmi and form the step-functionality mini-team (Kush, Pradnya, Kabir, Rishabh); pull contacts from Rishabh/Kabir to help Sid build a US-based subteam; follow up with Rashmi on Suja's #53 blocker; review the incoming request-table DB changes and communicate impact to the team; report back to Sid if he can't reach Rishabh so Sid can step in directly.
+- **Pradnya:** Connect with Yashwanth to scope work on the step-functionality mini-team.
+- **Megha N:** Continue starter code / Java / Swagger setup on #37; post any blockers to the WhatsApp group.
+- **Prakriti:** Start on #46 using the new beneficiary ID field; reach out to Yashwanth if issues come up.
+- **Suja Prabaharan:** Awaiting Yashwanth's follow-up with Rashmi on the #53 UI-upload/backend fix; escalate to Sid if no response.
+- **Shasank Reddy:** Wrap up the pending item and deliver by this Friday; provide a Monday interim update; loop in Yashwanth for PR review once done.
+- **Yaswanth Mullamuri ("Venkat"):** Await GitHub/repo access (Sid following up with DevSecOps today).
+
+</details>
+
+<details>
 <summary>Meeting - 08/05/2026</summary>
 
 ### Time:
