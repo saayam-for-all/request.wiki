@@ -7,6 +7,63 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 08/19/2026</summary>
+
+### Time:
+- 1:00 Pm - 1:40 Pm PST
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Gaurav (Bharat Jethwani), Yashwanth Kumar Chundru (Team Lead), Megha N, Tejaswi (new), Shasank Reddy, Suja Prabaharan, Pranay, Sameer Nagar, Srinivas, Kush (ahir).
+
+> **Note:** Pradnya and Kabir were referenced as part of the newly formed sub-teams (BA issues and step functionality respectively) but were not confirmed as live on this call. Sid will loop Prakriti in separately; Kabir's involvement in the step-functionality sub-team was named by Sid but his attendance on this call is unconfirmed.
+
+#### **Progress:**
+- **Gaurav** - BA #26: Resumed work now that the database changes are complete. Code is done, doing local testing today, expects deployment to start tomorrow. #47: Started some coding but paused it midway to focus on BA #26; will resume once BA #26 is deployed. Separately, locked out of AWS (forgot credentials, reset flow points to an IAM admin who has since left the org) and asked who to contact. Also flagged that the request table was renamed to "requests" with new/changed fields; for BA #26 he'd added a delete-reason field to the old request table locally and needs the updated table details before he can update his entity classes and deploy to AWS.
+- **Yashwanth Kumar Chundru (Team Lead)** - Reported that several database tables were renamed as part of recent schema work, and that this broke the "create request" flow; he is fixing it now and will notify the team once resolved so testing can resume. Also directed to assign new issues to Megha and Tejaswi after the call, and named as lead of the new BA-issues sub-team.
+- **Megha N** - Finished the initial local project setup. No issue assigned yet; asked to stay on after the call so Yashwanth can assign her something to start on. Folded into the step-functionality sub-team under Srinivas.
+- **Tejaswi (new)** - Completed her onboarding task (#37). Asked for a new issue; asked to stay behind for Yashwanth to assign one. Folded into the step-functionality sub-team under Srinivas.
+- **Shasank Reddy** - Confirmed he's finished (or nearly finished) his task and has raised the PR for #40. Ready to pick up a new issue; asked to stay behind. Folded into the step-functionality sub-team.
+- **Suja Prabaharan** - Issue #53: Had a call Monday with Yashwanth and Rashmi to align on the backend approach. Currently coding; will test once done and update Yashwanth. Folded into the new BA-issues sub-team.
+- **Pranay** - Confirmed the task Sid had assigned him is done and the PR is raised. Asked for a new issue.
+- **Sameer Nagar** - Also asked for a new issue. Confirmed (in response to Sid's question) that he's also working as a full-stack developer on the GenAI/media team, covering frontend, backend, and microservices work there in addition to Backend Request. Folded into the step-functionality sub-team.
+- **Srinivas** - Confirmed the notification-service demo is set up with a separate coordination group; he's now checking additional edge cases (including ones Kalpana covered in her demo) and expects to be done once that's verified. Named by Sid as lead of the new step-functionality sub-team.
+- **Kush** - Finished the workflow/state-diagram task and raised the PR. Also raised a PR against the step-functionality issue but hasn't started actual work on it, since he hasn't been able to reach Rishab. Folded into the step-functionality sub-team.
+
+#### **Team Restructure (announced this call):**
+Sid split the team into two sub-teams:
+1. **BA issues team**, led by Yashwanth. Members: Gaurav (BA #26), Prakriti (not on this call, Sid to inform her separately), Suja (#53), Shashank (BA #62).
+2. **Step-functionality team**, a large cross-cutting feature (step functionality needs to be added across most existing APIs/features) currently owned by Rishab (India-based). Sid named Srinivas as team lead for this sub-team. New additions from this call: Megha, Tejaswi, Sameer, Kush, Pranay. Pradnya and Kabir were already working on this before today.
+
+Sid is scheduling a handoff call with Rishab for tomorrow (08/20) so he can walk through what's done and what's left; everyone on the step-functionality sub-team is asked to join. After that, Srinivas and Sid will scope the remaining work into individual issues and assign them.
+
+Rishab's availability, shared live on the call (times given in CST): Thursday 8:00 AM - 12:30 PM, Saturday 12:00 AM - 5:30 AM and 10:00 PM - 11:30 PM, Sunday same as Saturday. The group leaned toward Thursday around 12:30 PM CST (10:30 AM PT for the one Bay Area-based attendee). Sid will book the slot and share details in the group.
+
+The team also agreed to keep coordinating in the existing Backend Request WhatsApp group rather than spin up a separate one for the step-functionality sub-team.
+
+#### **Challenges/Blockers:**
+- **Gaurav - AWS credential reset:** The IAM admin who originally provisioned his access has left the org. Sid to find out who's currently handling DevSecOps access, or Gaurav can ask Yashwanth about deploying with his credentials in the meantime.
+- **Gaurav / #26 - needs updated table schema:** Needs the new request/requests table field details before he can update his entity classes and deploy to AWS.
+- **Database - "create request" broken:** Table renames broke request creation; Yashwanth fixing it now, blocking testing for others until resolved.
+- **Kush / step-functionality issue:** Has a PR raised but couldn't start real work since he hasn't been able to reach Rishab; resolves once tomorrow's handoff call happens.
+- **Timezone gap with Rishab:** Same IST/US sync difficulty as prior weeks; the team is working around it by scheduling a fixed Thursday slot rather than ad hoc contact.
+
+#### **Action Items:**
+- **Siddardth:** Find out who now owns DevSecOps access requests and connect Gaurav (or have Gaurav go through Yashwanth for deploy credentials in the meantime); inform Prakriti she's on the new BA-issues sub-team; book the Thursday slot with Rishab and share the link/details in the group; work with Srinivas after tomorrow's Rishab call to scope and assign step-functionality issues to Megha, Tejaswi, Shasank, Sameer, Kush, and Kabir.
+- **Gaurav:** Finish local testing on BA #26 today, deploy starting tomorrow, target Friday ETA; resume #47 once #26 is deployed; get updated table/field details to update entity classes for #26; resolve AWS credential reset.
+- **Yashwanth:** Fix the "create request" flow broken by the table renames and share the full list of renamed tables/new fields with the group; assign new issues to Megha and Tejaswi; lead the BA-issues sub-team with Gaurav, Prakriti, and Suja.
+- **Megha N / Tejaswi / Shasank Reddy / Sameer Nagar:** Stay available for Yashwanth to assign a new issue; join the step-functionality sub-team under Srinivas.
+- **Suja Prabaharan:** Continue coding on #53 per the approach aligned with Yashwanth and Rashmi; test once done and report back to Yashwanth.
+- **Pranay:** Awaiting a new issue assignment from Sid.
+- **Srinivas:** Take over as team lead for the step-functionality sub-team; join tomorrow's Rishab handoff call; scope remaining work into issues with Sid afterward; finish verifying notification-service edge cases.
+- **Kush:** Join tomorrow's Rishab handoff call; pick up step-functionality work once scoped.
+- **All step-functionality sub-team members (Megha, Tejaswi, Shasank, Sameer, Kush, Kabir):** Confirm availability for the Thursday Rishab call once Sid shares the booked time.
+
+</details>
+
+<details>
 <summary>Meeting - 08/12/2026</summary>
 
 ### Time:
