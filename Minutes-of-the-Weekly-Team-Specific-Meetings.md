@@ -7,6 +7,40 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 08/26/2026</summary>
+
+### Time:
+- 1 pm - 1:20 Pm PST
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Pradnya Mandale, Srinivas, Pranay, Yaswanth Mullamuri ("Venkat").
+
+> **Note:** Turnout was low this week, most of the team called off. This was a short meeting, mainly a step-functionality sync plus a GitHub access follow-up.
+
+#### **Progress:**
+- **Pradnya** - Reported no task currently assigned. Confirmed she was at last week's regular standup but missed the separate handoff call where Srinivas, Kabir, and others met with Rishab, she wasn't aware that meeting had happened. Sid recapped the new structure for her: Srinivas now leads the step-functionality team alongside Kabir, the team will keep using the same Backend Request WhatsApp group rather than a separate one, there's no separate weekly meeting for this sub-team, and Srinivas is currently creating issues to assign to the group.
+- **Srinivas** - Finished pushing his integration code yesterday so Nirupama can start integration testing (she's also working on notifications, from a different angle than his). Now starting to create issues for the step-functionality work and expects to have them assigned to the team by start of tomorrow. Sid asked him to loop in Kabir before finalizing the issues, since Kabir has more context on what Rishab covered and Sid doesn't want issues scoped without that context. Srinivas agreed to message Kabir first.
+- **Pranay** - Confirmed he's part of the step-functionality team and is waiting on Srinivas to assign him an issue.
+- **Yaswanth Mullamuri ("Venkat")** - Still hasn't received GitHub/org access, no organization invite email either. Confirmed he'd already sent his GitHub ID to Sid by text two weeks ago and will resend it. Sid explained the access delay is org-wide: the DevSecOps person who used to handle these requests has left, and every team is currently affected. Sid has already followed up once and will push again today; asked Venkat to check back tomorrow if it's still not resolved. Venkat offered to reach out to someone directly if that would help move it along.
+
+#### **Challenges/Blockers:**
+- **Pradnya - missed context:** Wasn't aware of the Rishab handoff call or the resulting step-functionality team restructure until this call surfaced it. Resolved on this call via Sid's recap.
+- **Yaswanth Mullamuri ("Venkat") - GitHub/org access:** Still pending after multiple weeks; root cause is the DevSecOps access owner having left the org, affecting every team, not specific to Venkat.
+- **Step-functionality issue creation:** Srinivas needs to sync with Kabir before finalizing issues, to make sure nothing Rishab covered gets missed in scoping.
+
+#### **Action Items:**
+- **Siddardth:** Follow up again today on Venkat's GitHub/org access; confirm his GitHub ID once resent; ask Kabir to reach out to Srinivas before issue creation starts.
+- **Srinivas:** Message Kabir before finalizing step-functionality issues; finish creating and assigning issues to the team by start of tomorrow; confirm handoff with Nirupama on integration testing.
+- **Pradnya:** Wait for Srinivas to create and assign an issue.
+- **Pranay:** Wait for Srinivas to assign an issue.
+- **Yaswanth Mullamuri ("Venkat"):** Resend his GitHub ID to Sid; check back tomorrow if access still hasn't come through; message the group directly going forward per Sid's suggestion, rather than individual messages.
+
+</details>
+
+<details>
 <summary>Meeting - 08/19/2026</summary>
 
 ### Time:
