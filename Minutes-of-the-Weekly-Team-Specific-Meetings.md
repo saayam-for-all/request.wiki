@@ -18,7 +18,6 @@ This page is designed to document weekly check-in updates where team members sha
 ### Attendees:
 - Siddardth, Gaurav Jethwani, Srinivas Vasudevan, Megha N, Suja Prabaharan, Prakriti Sharma, Tejaswi Baggam, Shasank Reddy, Kush Ahir, Venkat Mullamuri, Pranay Beela, Ishan, Yashwanth Kumar Chundru (Team Lead).
 
-> **Note:** The call transcript's speaker labels were unreliable in places (several turns were tagged "Suja Prabaharan" or "Srinivas Vasudevan" when the content clearly belonged to someone else, confirmed by Sid greeting them by name mid-conversation, e.g. "Hi, Prakriti," "Hi, Ishan"). Below, each update is attributed by content and by Sid's own address, not by the raw transcript tag.
 
 #### **Progress:**
 - **Gaurav** - BA #26: Deployment for the delete and additional-details part is complete; asked Rashmi to go ahead with front-end integration. Has an interview Friday and will prep for that until then; picking up #47 over the weekend after.
