@@ -7,6 +7,54 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 09/02/2026</summary>
+
+### Time:
+- 1:00 - 1:40 PM PST
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Gaurav Jethwani, Srinivas Vasudevan, Megha N, Suja Prabaharan, Prakriti Sharma, Tejaswi Baggam, Shasank Reddy, Kush Ahir, Venkat Mullamuri, Pranay Beela, Ishan, Yashwanth Kumar Chundru (Team Lead).
+
+> **Note:** The call transcript's speaker labels were unreliable in places (several turns were tagged "Suja Prabaharan" or "Srinivas Vasudevan" when the content clearly belonged to someone else, confirmed by Sid greeting them by name mid-conversation, e.g. "Hi, Prakriti," "Hi, Ishan"). Below, each update is attributed by content and by Sid's own address, not by the raw transcript tag.
+
+#### **Progress:**
+- **Gaurav** - BA #26: Deployment for the delete and additional-details part is complete; asked Rashmi to go ahead with front-end integration. Has an interview Friday and will prep for that until then; picking up #47 over the weekend after.
+- **Srinivas** - Gave the notification service demo to Rao today; only minor non-core feedback (additional features, not core functionality), so development is essentially done. Will push the code to the test branch in both the volunteer and request microservice repos and post it in the group. Step-functionality issue creation is not done yet (the notification demo took priority) but he'll prioritize it since people are waiting. Sid gave him a heads-up that Vignesh Sridhar (also working on step functions with Rishabh) may reach out.
+- **Megha N** - Missed last week's call; finished her onboarding tasks and is waiting on a new issue. Confirmed she's on the step-functionality team and will pick up work once Srinivas posts issues in the group.
+- **Suja Prabaharan** - Issue #53: coding and local testing complete, file attachments now work when creating a request; informed Yashwanth, who needs to review and deploy to AWS before the PR conversation. Separately flagged confusion around BA task #28 (a request from Nirupama that Suja isn't actually assigned to, involving BRD docs, user journeys, and test cases) and a status check from a BA contact (Arish) on BA #27 (clothing support), which Suja said depends on #53 being reviewed. Sid will handle both the #28 mixup and follow up with Nirupama directly. No blockers on #53 itself, just waiting on Yashwanth's review.
+- **Yashwanth (on Suja's #53)** - Needs to verify two things and deploy to AWS; API needs to be stood up before the PR conversation happens.
+- **Prakriti Sharma** - Raised PR #73 for issue #46 (tied to BA #21), asked Sid to review and merge; Yashwanth to verify. Asked for additional work, but Sid asked her to stay on #46/BA #21 until it's fully done, deployed, and demoed, then she'll join the step-functionality team.
+- **Tejaswi Baggam** - Completed her initial assigned task, following up (as she did last week) on a new one; told to stand by for Srinivas's issues.
+- **Shasank Reddy** - Finished and tested his work, flow is working as expected, sent the APIs to Rashmi and Sid, and raised a PR. Had briefly lost Rashmi's contact but found it and sent the APIs about 10 minutes before the call. Sid asked him to post a confirmation in the group tagging Rashmi and Rao so Rao knows it's ready.
+- **Kush Ahir** - Finished the request workflow/state diagram task last week and raised the PR. Still waiting on a step-functionality issue Sid mentioned assigning him; texted Sid directly with no response yet. Ready to start as soon as it's assigned.
+- **Venkat Mullamuri** - Finished the onboarding issue, currently setting up his dev environment, ready to pick up issues. Added to the step-functionality team by Sid on this call.
+- **Pranay Beela** - Still waiting on an issue, no new update.
+- **Ishan** - Also waiting on an issue; was busy the last two weeks and couldn't join. Asked to be added to Slack; Sid explained that's currently blocked since it's unclear who has admin access to the BA/backend Slack group, and will add him once that's resolved. Also asked Sid to resend the weekly tracking form link so he can keep it updated.
+- **Yashwanth (team-wide DB update)** - Confirmed the regressions from the recent database changes (create request, dashboards) are fixed. Currently building a new admin dashboard; once done, will test BA #64 and report back. Sid noted Yashwanth has multiple PRs pending review (Prakriti's #73 among them); the conversation on branch cleanup and review priority was still in progress when the transcript cut off. Per the call's own notes, Yashwanth also has a long-standing (~6 month) branch issue to assess and report back on, and wants 2-3 senior volunteers to help address it.
+
+#### **Challenges/Blockers:**
+- **Step-functionality issue creation:** Still not done; Srinivas prioritized the notification demo this week. Multiple people (Megha, Tejaswi, Kush, Venkat, Pranay, Ishan) are idle waiting on this.
+- **Kush - no response from Sid:** Texted directly about the step-functionality assignment with no reply yet; resolved live on this call.
+- **BA #28 confusion:** Suja was pinged about a task she isn't assigned to; needs Sid to sort out directly with Nirupama.
+- **Slack access:** Nobody has clear ownership of BA/backend Slack group admin access, blocking Ishan (and possibly others) from being added.
+- **PR/branch review backlog:** Yashwanth has multiple PRs pending (including Prakriti's #73) plus a long-standing branch issue to assess; needs bandwidth and possibly senior volunteer help.
+
+#### **Action Items:**
+- **Siddardth:** Sort out the BA #28 mixup directly with Nirupama; figure out who owns Slack group admin access and add Ishan once resolved; resend the weekly tracking form link to Ishan; take over day-to-day step-functionality team management once Srinivas finishes creating issues.
+- **Gaurav:** Start #47 over the weekend, after Friday's interview.
+- **Srinivas:** Push notification service code to the test branch in both the volunteer and request microservice repos and post in the group; create the step-functionality issues, run them by Kabir first, then post them in the group; push the resulting APIs as Lambdas to AWS.
+- **Suja Prabaharan:** Wait on Yashwanth's review and AWS deploy for #53; no action needed on BA #28 (Sid handling).
+- **Prakriti Sharma:** Stay on #46/BA #21 until fully deployed and demoed, then join the step-functionality team.
+- **Shasank Reddy:** Post a confirmation in the group tagging Rashmi and Rao that the APIs were sent.
+- **Kush Ahir, Venkat Mullamuri, Tejaswi Baggam, Megha N, Pranay Beela, Ishan:** Wait for Srinivas to post step-functionality issues in the group and pick up from there (assignment method, post-and-pick-up vs. direct assignment, is Srinivas's call).
+- **Yashwanth:** Review pending PRs (including Prakriti's #73); deploy Suja's #53 API to AWS; finish the admin dashboard, then test and report on BA #64; assess the status of the long-standing branch issue and report back on an approach, factoring in the need for 2-3 senior volunteers.
+
+</details>
+
+<details>
 <summary>Meeting - 08/26/2026</summary>
 
 ### Time:
