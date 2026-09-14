@@ -7,6 +7,57 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - [09/09/2026]</summary>
+
+### Time:
+- 1 pm - 1:40 pm PST
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Gaurav Jethwani, Srinivas Vasudevan, Shasank Reddy, Yashwanth Kumar Chundru, Prakriti Sharma, Pradnya, Kush, Megha, Pranay, Tejaswi, Venkat, Ishan, Karthik Goud, Achyutha Sushanth Ariga, Alisha Rawat, Sri Vishaak Ramesh Babu, and Kalpana Santhana Gopala Krishnan.
+
+#### **Progress:**
+- **Gaurav Jethwani** - BA #26 deployment is complete. Gaurav asked Rashmi to proceed with frontend integration and informed the BA team. He has moved to issue #47, where most development is complete. He plans to finish development and local testing by Friday and deploy by Monday.
+- **Srinivas Vasudevan** - Created the initial Step Functions issues in the Request repository. Issues #77-#80 were confirmed during the meeting and labeled under Step Functions. These initial issues focus on checking the existing implementation and adding missing pieces. Srinivas expects approximately six additional development-focused issues after the first set is complete.
+- **Srinivas Vasudevan - Notification Service** - Demonstrated the notification feature to Rao. Rao requested complete end-to-end integration and a full demonstration. Srinivas raised PRs against the test and dev branches for both the Request and Volunteer microservices. His next steps are to merge the changes, create the AWS Lambda functions, and proceed with end-to-end integration. This work is expected to support BA #39 and BA #41.
+- **Shasank Reddy** - Completed the requested changes for issue #62, as identified during the call, after receiving feedback from Rashmi. He raised a PR and will share the APIs with Rashmi after the meeting. He will continue making any changes required for frontend integration.
+- **Yashwanth Kumar Chundru** - BA #64 is in testing. Yashwanth expects to complete testing and update the BA within one or two days. PR reviews were delayed because of interview preparation and interviews this week. He will discuss a plan with Siddardth and Srinivas for distributing or delegating the pending PR reviews.
+- **Prakriti Sharma** - Her PR remains under review. She will stay in communication with Yashwanth, who is expected to review it this week.
+- **Suja Prabaharan / Yashwanth Kumar Chundru** - The file-attachment integration required by BA #27, BA #63, and BA #65 has been developed and a PR has been raised. Suja completed the development work, and Yashwanth is reviewing the PR. After review, Yashwanth will deploy the API and send it to Rashmi for frontend integration. The PR review was targeted for the day of the meeting, with frontend coordination expected by the weekend.
+- **Step Functions team** - Megha, Pranay, Tejaswi, Venkat, Ishan, Kush, and Pradnya are awaiting assignments from the newly created Step Functions issues. Siddardth and Srinivas will pair team members and publish the final assignments in the group.
+- **Karthik Goud** - Joined the team as a new full-stack developer with experience in Java, Spring Boot, REST APIs, and microservices. He still needs to submit the correct GitHub access request for the Backend Request repository.
+- **Achyutha Sushanth Ariga** - Joined as a new developer with prior Oracle experience in Java, Spring Boot, microservices, and REST APIs. He confirmed that he submitted an access request for the Backend Request repository.
+- **Alisha Rawat** - Joined the team as a Project Manager with a data-focused background. She confirmed that she already has access.
+- **Sri Vishaak Ramesh Babu** - Joined as a new contributor with five years of software-development experience and skills in Java, Spring Boot, Python, and MLOps. He requested access to both the Request and Volunteer repositories. He will begin with the Request team, complete onboarding, and evaluate his availability before contributing to both teams.
+- **Kalpana Santhana Gopala Krishnan** - Requested clarification on the MVP-critical BA #65 Housing Assistance issue. Siddardth clarified that BA #27, BA #63, and BA #65 share the same blocker: integrating the file-upload functionality into the Create Help Request API. Kalpana will coordinate with Suja and Yashwanth and receive the relevant PR details from Siddardth.
+
+#### **Challenges/Blockers:**
+- **BA #27, BA #63, and BA #65** - All three issues depend on the file-attachment API being integrated into the Create Help Request API, deployed, and provided to Rashmi for frontend integration.
+- **Pending PR reviews** - Yashwanth's interview schedule limited his availability, creating a backlog of PR reviews. The team needs a clear review and delegation plan.
+- **Notification Service** - Rao requested full end-to-end integration before the final demo. The Request and Volunteer microservice changes still need to be merged and deployed as AWS Lambda functions.
+- **Step Functions assignments** - The initial issues exist, but developers had not yet been assigned during the meeting.
+- **New-member access** - Karthik needs to submit the correct repository-access request. Achyutha and Sri Vishaak are waiting for their requested access.
+- **Issue #62 identification** - The issue number was corrected verbally during the call, but the exact repository and title should be verified before posting.
+
+#### **Action Items:**
+- **Siddardth:** Confirm the meeting date and time; send Srinivas the list of available Step Functions developers; publish the Step Functions pairings and issue assignments in the group by EOD; send Kalpana the file-attachment PR and developer details; guide Karthik to the correct Backend Request access request; help Sri Vishaak locate the Volunteer Microservice group if he decides to contribute there.
+- **Gaurav:** Complete issue #47 development and local testing by Friday; deploy by Monday.
+- **Srinivas:** Publish the newly created Step Functions issues in the group; assign developers with Siddardth; merge the Notification Service PRs; create the required AWS Lambda functions; continue toward end-to-end integration and a complete demo.
+- **Shasank:** Share the updated APIs with Rashmi after the call; make any additional changes requested for integration.
+- **Yashwanth:** Complete BA #64 testing within one or two days and update the BA; review the file-attachment PR; deploy and share the API with Rashmi; review Prakriti's PR; establish a delegation plan for pending PR reviews with Siddardth and Srinivas.
+- **Suja:** Coordinate with Yashwanth on any remaining file-attachment PR changes and support deployment or integration follow-up.
+- **Prakriti:** Stay in communication with Yashwanth regarding her pending PR review.
+- **Megha, Pranay, Tejaswi, Venkat, Ishan, Kush, and Pradnya:** Check the group for Step Functions assignments and begin work after the pairings are posted.
+- **Karthik:** Submit the access request for the Backend Request repository and complete onboarding after access is granted.
+- **Achyutha:** Follow up on the pending Backend Request repository access request and begin onboarding once access is available.
+- **Sri Vishaak:** Wait for Request repository access, complete onboarding, and begin with the Request team before deciding whether to contribute to the Volunteer team.
+- **Kalpana:** Connect with Suja and Yashwanth for the current BA #65 and file-attachment integration status.
+
+</details>
+
+<details>
 <summary>Meeting - 09/02/2026</summary>
 
 ### Time:
