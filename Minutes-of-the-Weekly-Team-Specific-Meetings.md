@@ -7,7 +7,7 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
-<summary>Meeting - [09/09/2026]</summary>
+<summary>Meeting - 09/09/2026</summary>
 
 ### Time:
 - 1 pm - 1:40 pm PST
