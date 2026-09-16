@@ -6,6 +6,56 @@ This page is designed to document weekly check-in updates where team members sha
 ## Table of Contents  
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
+<!-- DRAFT FOR SIDDARDTH'S REVIEW — do not post until approved. -->
+
+<details>
+<summary>Meeting - 09/16/2026</summary>
+
+### Time:
+- 1:00 PM – 1:30 PM PST
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Shashank, Yashwant, Srinivas Vasudevan, Pragna, Kush, Tejasri Bagam, Venkat, Achyutha Sushanth Ariga, Sumit, and Ishan Javde.
+
+#### Progress:
+- **Shashank — BA #62 (Comments):** Made Rashmi's requested CRUD API changes and sent them for her review. The changes are not yet deployed to AWS; he plans to check his credentials and deploy this week. He reported no other blocker and is available for another issue after deployment.
+- **Yashwant — Suja's file-attachment PR:** Verification is complete. AWS deployment remains, followed by coordination with Rashmi for frontend testing and integration.
+- **Yashwant — Prakriti's BA #21 PR:** Review has not yet been completed; he will check it.
+- **Yashwant — BA #64:** Implementation and testing are complete. AWS deployment remains. He plans to clear pending PRs after the deployments.
+- **Srinivas Vasudevan — Step Functions:** Assigned the initial Request issues #77–#80. Confirmed pairings: #77 — Megha and Pragna; #78 — Kush and Pranay; #79 — Tejasri Bagam. More issues may need to be created as additional developers become available.
+- **Pragna — #77:** Reviewed the existing workflow requirements and earlier Step Functions work, and created a feature branch. Next: build the state-machine skeleton and stub Lambdas.
+- **Kush — #78:** Assigned yesterday; reviewing the codebase and planning the request-status reconciliation across code, database, and documentation.
+- **Tejasri Bagam — #79:** Received the issue link during the meeting and will begin work.
+- **Venkat — #37:** Confirmed Getting Started is complete. He will share his GitHub ID so Srinivas can assign Step Functions work.
+
+#### Challenges/Blockers:
+- **AWS deployment:** BA #62, Suja's file-attachment API, and BA #64 are awaiting deployment before Rashmi can complete the relevant review, testing, or frontend integration.
+- **Pending PR review:** Prakriti's BA #21 PR has not yet been checked; other PRs remain in the queue.
+- **Unassigned contributors:** A contributor reported not receiving a task after sharing their ID last week; Venkat also needs a Step Functions assignment after completing #37.
+- **Repository access:** Achyutha and Sumit still lack GitHub access and cannot begin Getting Started. Siddardth is following up with DevSecOps as the access workflow is being updated.
+
+#### Action Items:
+- **Shashank:** Check AWS credentials and deploy the BA #62 API changes this week; follow up with Rashmi after deployment.
+- **Yashwant:** Deploy Suja's verified changes and BA #64 to AWS; coordinate Rashmi's testing/frontend integration; review Prakriti's BA #21 PR and then work through the remaining PR queue.
+- **Srinivas:** Confirm assignments for #77–#80, including the contributor still awaiting a task and Venkat; create more Step Functions issues if the available work is fully allocated.
+- **Pragna:** Build the #77 state-machine skeleton and stub Lambdas; coordinate with Megha.
+- **Kush:** Continue #78 request-status reconciliation and documentation work.
+- **Tejasri Bagam:** Begin the #79 task-token callback work.
+- **Venkat:** Share GitHub ID for Step Functions assignment.
+- **Siddardth:** Follow up with DevSecOps on Achyutha's and Sumit's repository access, with a target of the day after the meeting; assign Getting Started once access is granted.
+
+---
+
+### Team Communication
+- Post technical questions in the group and tag Yashwant or Srinivas. Escalate unresolved technical questions, access issues, and other blockers to Siddardth. Group messages are preferred for time-sensitive help.
+
+</details>
+
+
+
 <details>
 <summary>Meeting - 09/09/2026</summary>
 
