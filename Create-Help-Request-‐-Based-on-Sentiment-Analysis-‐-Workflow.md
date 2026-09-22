@@ -36,3 +36,36 @@ Once a request is classified as Good and the Step Function workflow starts, it's
 
 Remote → Volunteer microservice → matches on skill set
 In-Person → Geo-Spatial microservice → matches on skill set + profile (age, gender, language)
+
+
+# Workflow Diagram:
+
+stateDiagram-v2
+    [*] --> Submitted: User creates Help Request
+    Submitted --> SentimentAnalysis
+
+    SentimentAnalysis --> GoodRequest: score = 0
+    SentimentAnalysis --> BadRequest: score = 1
+    SentimentAnalysis --> BadRequest: score = 2 or 3
+
+    GoodRequest --> WorkflowStarted: Insert into Good Requests table\nStart Step Function workflow
+    WorkflowStarted --> MatchVolunteer
+
+    state MatchVolunteer {
+        [*] --> Remote: In-person = false
+        [*] --> InPerson: In-person = true
+        Remote: Volunteer microservice\n(skill-set match)
+        InPerson: Geo-Spatial microservice\n(skill-set + profile match:\nage, gender, language)
+    }
+    MatchVolunteer --> [*]
+
+    BadRequest --> CheckSeverity: Insert into Bad Requests table
+
+    CheckSeverity --> CheckAttempts: score = 1
+    CheckAttempts --> ReturnToUser: 1st attempt
+    CheckAttempts --> RemoveUser: 2nd attempt
+    ReturnToUser --> [*]
+    RemoveUser --> [*]
+
+    CheckSeverity --> EmergencyAlert: score = 2 or 3
+    EmergencyAlert --> [*]: Alert local emergency system\nwith beneficiary details
