@@ -40,32 +40,5 @@ In-Person → Geo-Spatial microservice → matches on skill set + profile (age, 
 
 # Workflow Diagram:
 
-stateDiagram-v2
-    [*] --> Submitted: User creates Help Request
-    Submitted --> SentimentAnalysis
 
-    SentimentAnalysis --> GoodRequest: score = 0
-    SentimentAnalysis --> BadRequest: score = 1
-    SentimentAnalysis --> BadRequest: score = 2 or 3
-
-    GoodRequest --> WorkflowStarted: Insert into Good Requests table\nStart Step Function workflow
-    WorkflowStarted --> MatchVolunteer
-
-    state MatchVolunteer {
-        [*] --> Remote: In-person = false
-        [*] --> InPerson: In-person = true
-        Remote: Volunteer microservice\n(skill-set match)
-        InPerson: Geo-Spatial microservice\n(skill-set + profile match:\nage, gender, language)
-    }
-    MatchVolunteer --> [*]
-
-    BadRequest --> CheckSeverity: Insert into Bad Requests table
-
-    CheckSeverity --> CheckAttempts: score = 1
-    CheckAttempts --> ReturnToUser: 1st attempt
-    CheckAttempts --> RemoveUser: 2nd attempt
-    ReturnToUser --> [*]
-    RemoveUser --> [*]
-
-    CheckSeverity --> EmergencyAlert: score = 2 or 3
-    EmergencyAlert --> [*]: Alert local emergency system\nwith beneficiary details
+<img width="1072" height="1158" alt="help-request-workflow" src="https://github.com/user-attachments/assets/460d59fd-2da7-46a8-ada7-b49b20345ae6" />
