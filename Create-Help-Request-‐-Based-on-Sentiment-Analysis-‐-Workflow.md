@@ -30,7 +30,7 @@ A user creates a new Help Request through the UI, providing details such as cate
 </body>
 </html>
 
-# 3. Fulfillment (Good Requests only)
+3. Fulfillment (Good Requests only)
 
 Once a request is classified as Good and the Step Function workflow starts, it's routed to a matching service based on whether help is needed remotely or in person:
 
