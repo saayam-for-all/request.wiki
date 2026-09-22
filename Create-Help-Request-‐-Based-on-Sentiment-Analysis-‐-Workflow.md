@@ -10,15 +10,13 @@ When a user submits a new Help Request, the request is first run through sentime
 ## 1. Submission
 A user creates a new Help Request through the UI, providing details such as category (e.g. "clothes"), a description of the need, and beneficiary information (location, profile).
 
-## 2. Sentiment Analysis (triage gate)</h4>
-<p dir="ltr">Every request is scored, and the score determines what happens next:</p>
-<div dir="ltr">
-Score | Classification | Action
--- | -- | --
-0 | Good Request | Insert into Good Requests table → start Step Function fulfillment workflow
-1 | Bad Request (low severity) | Insert into Bad Requests table → check user's attempt count
-2 | Bad Request (high severity) | Insert into Bad Requests table → alert local emergency system
-3 | Bad Request (high severity) | Insert into Bad Requests table → alert local emergency system
+## 2. Sentiment Analysis (triage gate)
+| Score | Classification | Action |
+|---|---|---|
+| **0** | Good Request | Insert into `Good Requests` table → start Step Function fulfillment workflow |
+| **1** | Bad Request (low severity) | Insert into `Bad Requests` table → check user's attempt count |
+| **2** | Bad Request (high severity) | Insert into `Bad Requests` table → alert local emergency system |
+| **3** | Bad Request (high severity) | Insert into `Bad Requests` table → alert local emergency system |
 
 </div>
 <p dir="ltr"><strong>Score 1 detail — attempt-based escalation:</strong></p>
