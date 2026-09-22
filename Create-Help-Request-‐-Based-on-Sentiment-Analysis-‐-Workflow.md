@@ -30,7 +30,7 @@ A user creates a new Help Request through the UI, providing details such as cate
 </body>
 </html>
 
-3. Fulfillment (Good Requests only)
+## 3. Fulfillment (Good Requests only)
 
 Once a request is classified as Good and the Step Function workflow starts, it's routed to a matching service based on whether help is needed remotely or in person:
 
@@ -38,7 +38,3 @@ Remote → Volunteer microservice → matches on skill set
 In-Person → Geo-Spatial microservice → matches on skill set + profile (age, gender, language)
 
 
-# Workflow Diagram:
-
-
-<img width="1072" height="1158" alt="help-request-workflow" src="https://github.com/user-attachments/assets/460d59fd-2da7-46a8-ada7-b49b20345ae6" />
