@@ -18,7 +18,9 @@ A user creates a new Help Request through the UI, providing details such as cate
 | **2** | Bad Request (high severity) | Insert into `Bad Requests` table → alert local emergency system |
 | **3** | Bad Request (high severity) | Insert into `Bad Requests` table → alert local emergency system |
 
-</div>
+<html>
+<body>
+<div>
 <p dir="ltr"><strong>Score 1 detail — attempt-based escalation:</strong></p>
 <ul dir="ltr">
 <li>1st attempt → request is returned to the user</li>
@@ -26,7 +28,8 @@ A user creates a new Help Request through the UI, providing details such as cate
 </ul>
 <p dir="ltr"><strong>Score 2/3 detail — emergency escalation:</strong></p>
 <ul dir="ltr">
-<li>The local emergency system is alerted with the beneficiary's location, address, and profile — the working assumption is that these scores indicate possible danger to the beneficiary, not just a bad-faith request.</li></ul><!--EndFragment-->
+<li>The local emergency system is alerted with the beneficiary's location, address, and profile — the working assumption is that these scores indicate possible danger to the beneficiary, not just a bad-faith request.</li></ul>
+</div>
 </body>
 </html>
 
