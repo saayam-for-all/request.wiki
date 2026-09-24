@@ -40,7 +40,7 @@ Once a request is classified as Good and the Step Function workflow starts, it's
 Remote → Volunteer microservice → matches on skill set
 In-Person → Geo-Spatial microservice → matches on skill set + profile (age, gender, language)
 
-## WorkFlow Diagram:
+## WorkFlow Diagram (High-Level):
 
 <img width="1041" height="973" alt="sentiment-analysis" src="https://github.com/user-attachments/assets/b713d139-0139-4623-bdea-8d7d8ae99e1b" />
 
