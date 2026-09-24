@@ -42,5 +42,6 @@ In-Person → Geo-Spatial microservice → matches on skill set + profile (age, 
 
 ## WorkFlow Diagram:
 
+<img width="1041" height="973" alt="sentiment-analysis" src="https://github.com/user-attachments/assets/b713d139-0139-4623-bdea-8d7d8ae99e1b" />
 
-<img width="1041" height="973" alt="sentiment-analysis" src="https://github.com/user-attachments/assets/a4e8d0bb-f1d1-4266-a508-622cb1e81290" />
+
