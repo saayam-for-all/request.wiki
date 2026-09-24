@@ -44,4 +44,7 @@ In-Person → Geo-Spatial microservice → matches on skill set + profile (age, 
 
 <img width="1041" height="973" alt="sentiment-analysis" src="https://github.com/user-attachments/assets/b713d139-0139-4623-bdea-8d7d8ae99e1b" />
 
+## Process Flow Diagram:
 
+
+<img width="1024" height="1024" alt="SentimentAnalysis_ProcessFlow" src="https://github.com/user-attachments/assets/68cbce0f-c488-414a-8c36-3363e7d47ff3" />
