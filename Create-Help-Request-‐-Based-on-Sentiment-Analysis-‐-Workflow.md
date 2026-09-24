@@ -46,5 +46,11 @@ In-Person → Geo-Spatial microservice → matches on skill set + profile (age, 
 
 ## Process Flow Diagram:
 
+The “Flagged Requests” table shown in the diagram represents the Bad Request Table and is named this way for simplicity and readability.
 
-<img width="1024" height="1024" alt="SentimentAnalysis_ProcessFlow" src="https://github.com/user-attachments/assets/68cbce0f-c488-414a-8c36-3363e7d47ff3" />
+<img width="1254" height="1254" alt="Sentiment Analysis_Process Flow" src="https://github.com/user-attachments/assets/617877b5-b01c-4dbd-85ae-bfdf11a91f0b" />
+
+
+
+
+
