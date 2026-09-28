@@ -5,8 +5,58 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 ## Table of Contents  
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
+<details>
+<summary>Meeting - 09/23/2026</summary>
 
-<!-- DRAFT FOR SIDDARDTH'S REVIEW — do not post until approved. -->
+### Time:
+- 1:00 PM – 1:30 PM PST
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Gaurav Bharat Jethwani, Suja Prabaharan, Shashank, Srinivas Vasudevan, Pradnya Mandale, Megha N, Pranay Beela, Tejaswi Baggam, Sushant, Vishaak Ramesh Babu, Sumit, and Venkat.
+
+#### Progress:
+- **Gaurav Bharat Jethwani — Issue #47:** Development is complete, but testing found incorrect enum values after database changes. Gaurav is updating the implementation and will confirm with Rashmi whether the frontend needs one combined enum API or separate APIs before deployment.
+- **Gaurav Bharat Jethwani — BA #26:** Deployment is complete. Rashmi and the BA stakeholders were informed, and no integration issues have been reported. Frontend integration is assumed successful unless further feedback is received.
+- **Suja Prabaharan — File-attachment API / BA #27, #63 and #65:** Merged her updated code into Eshwant's branch. Since Eshwant has limited availability this week, Gaurav will guide the AWS deployment. Suja currently has S3 access and will verify whether Lambda and API Gateway access are available.
+- **Shashank — BA #62:** Approximately halfway through AWS deployment using Gaurav's deployment walkthrough. He has the required credentials and expects to complete deployment by the end of the weekend. He will join Gaurav and Suja's deployment session if additional help is required.
+- **Pradnya Mandale and Megha N — Issue #77:** Pradnya drafted the workflow with 44 states and is refining the workflow logic. She will brief Megha and divide the remaining state-machine skeleton and stub-Lambda work. Srinivas recommended validating the implementation locally in a Docker container configured with AWS settings before deploying.
+- **Pranay Beela and Kush — Issue #78:** Pranay was delayed by interviews and plans to start the work the day after the meeting. He will coordinate with Kush to divide the request-status reconciliation work and avoid overlapping changes.
+- **Tejaswi Baggam and Sushant — Issue #79:** Tejaswi reviewed the Request microservice and confirmed that no callback-token service currently exists. Srinivas advised using mock database values and testing the service locally in Docker before connecting it to AWS Step Functions. Sushant completed Issue #37 and was assigned to work with Tejaswi on #79.
+- **Vishaak Ramesh Babu and Venkat — Issue #80:** Vishaak completed his local repository setup but needs more context on the Step Functions workflow and is still awaiting AWS access. Venkat completed Issue #37 and was assigned to collaborate with Vishaak on #80.
+- **Sumit — Issue #37:** Repository setup is still in progress. He plans to complete Getting Started by the end of the weekend and will then join Issue #80.
+
+#### Challenges/Blockers:
+- **Issue #47:** Deployment is waiting on the enum-value correction and Rashmi's decision on whether the enum functionality should use one API or multiple APIs.
+- **AWS deployment access:** Suja must confirm access to Lambda and API Gateway before deployment. Gaurav has contacted Arush from DevSecOps regarding an AWS password reset.
+- **Step Functions documentation:** Vishaak needs additional context for Issue #80. The original documentation was created by Rishabh, who has left the organization but remains available for questions.
+- **AWS access:** Vishaak is still waiting for AWS access.
+- **Issue #78:** Work was delayed because of Pranay's interview schedule; coordination with Kush is required when work begins.
+
+#### Action Items:
+- **Gaurav:** Confirm the enum API structure with Rashmi, complete the database-related enum changes, and deploy Issue #47; connect with Suja today or tomorrow and guide the AWS deployment; follow up with Arush on the AWS password reset.
+- **Suja:** Verify Lambda and API Gateway access, resubmit the access form if needed, and coordinate deployment with Gaurav.
+- **Shashank:** Continue the BA #62 AWS deployment and target completion by the end of the weekend; join Gaurav's deployment session if blocked.
+- **Pradnya:** Brief Megha on the 44-state workflow, divide the remaining Issue #77 work, and continue refining the workflow logic.
+- **Megha:** Coordinate with Pradnya and begin the assigned portion of Issue #77; test locally in Docker before AWS deployment.
+- **Pranay:** Start Issue #78 the day after the meeting and coordinate the work split with Kush.
+- **Tejaswi and Sushant:** Build and test the Issue #79 callback-token service locally using Docker and mock database values before AWS deployment.
+- **Vishaak and Venkat:** Coordinate on Issue #80 and consolidate technical questions after reviewing the existing documentation.
+- **Sumit:** Complete Issue #37 by the end of the weekend and notify Siddardth when ready to join Issue #80.
+- **Siddardth:** Share Rishabh's contact with Vishaak or forward the team's Step Functions questions to Rishabh; continue access escalation through DevSecOps when needed.
+
+---
+
+### Decisions and Assignments
+1. Issue #77 — Pradnya Mandale and Megha N.
+2. Issue #78 — Pranay Beela and Kush.
+3. Issue #79 — Tejaswi Baggam and Sushant.
+4. Issue #80 — Vishaak Ramesh Babu and Venkat; Sumit will join after completing Issue #37.
+5. Step Functions work should be validated locally in Docker before being pushed to AWS.
+
+</details>
 
 <details>
 <summary>Meeting - 09/16/2026</summary>
