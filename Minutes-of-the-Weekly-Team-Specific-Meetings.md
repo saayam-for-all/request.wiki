@@ -5,6 +5,59 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 ## Table of Contents  
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
+
+<details>
+<summary>Meeting - 09/30/2026</summary>
+
+### Time:
+- 1:00 PM – 1:30 PM PST
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Krishna Katta, Gaurav Bharat Jethwani, Yashwanth Kumar Chundru, Pranay Beela, Sumit Bhadouria, Tejaswi Baggam, Akshaj Kurra Satishkumar, Sudeepta Bal, Mithil, and Likhita Sathvik Potineni.
+
+> **Note:** Srinivas, Shashank, Suja, and Prakriti were absent. Suja was unwell; Prakriti is traveling to India and will coordinate asynchronously due to the time-zone difference.
+
+#### **Progress:**
+- **Gaurav Bharat Jethwani — BA #26 and Issue #47:** The database team changed the request table, which broke the BA #26 delete/update APIs and also affects Issue #47. Gaurav will incorporate Yashwanth's updated create-request code, rework the affected APIs, and redeploy.
+- **Yashwanth Kumar Chundru — Create-request updates:** Updated the create-request code for the changed request-table field and will raise a PR so Gaurav can build on it. Rashmi is testing from her side.
+- **Yashwanth Kumar Chundru — MVP API reconciliation:** Will review Rashmi's Saayam 1.0 MVP API list and identify items marked pending that have already been implemented, including the comments functionality.
+- **Suja and Shashank — Pending deployments:** Their deployments are delayed by the database changes. Yashwanth will coordinate with both; Suja expects to reconnect when she is feeling better.
+- **Pranay Beela and Kush — Issue #78:** Found a mismatch between the Java implementation and the CSV description. Pranay proposed a fix and is waiting for Srinivas's approval before proceeding.
+- **Sumit Bhadouria — Issue #37:** Completed repository setup, local environment configuration, and Docker setup. He is ready for a Step Functions assignment and will resend his GitHub ID.
+- **Tejaswi Baggam and Prakriti — Issue #79:** Work remains in progress. Progress was limited last week due to other commitments. They will coordinate offline while Prakriti is in India, and Tejaswi may provide updates for both.
+- **Team structure:** Request API work continues under Yashwanth, while the Step Functions track continues under Srinivas. Approximately 10–12 active volunteers are currently contributing to the Request team.
+
+#### **Challenges/Blockers:**
+- **Database schema change:** The latest request-table change broke BA #26 delete/update APIs, blocks Issue #47, and delays Suja's and Shashank's deployments.
+- **Issue #78 approval:** Pranay and Kush cannot proceed until Srinivas confirms the proposed solution for the Java/CSV mismatch.
+- **Step Functions staffing:** Sumit is ready for assignment, but Sid needs his GitHub ID and must identify the departing volunteer's work to transfer.
+- **Issue #79 coordination:** Prakriti's travel and IST schedule will limit meeting attendance, requiring asynchronous coordination with Tejaswi.
+- **Volunteer churn:** The team continues to lose volunteers to jobs and STEM OPT starts while onboarding replacements.
+
+#### **Action Items:**
+- **Yashwanth:** Raise the updated create-request PR; review Rashmi's 1.0 MVP API list and report the actual gaps; coordinate the pending deployments with Suja and Shashank.
+- **Gaurav:** Sync with Yashwanth on pulling the updated code without losing local work; rework BA #26 and Issue #47 for the new request-table structure; redeploy.
+- **Srinivas:** Review Pranay's proposed Issue #78 fix and confirm whether the team should proceed.
+- **Pranay and Kush:** Hold implementation until Srinivas approves the proposed fix, then coordinate the work and continue Issue #78.
+- **Tejaswi and Prakriti:** Continue Issue #79 through offline coordination and provide a combined progress update at the next standup.
+- **Sumit:** Resend his GitHub ID and begin the Step Functions issue assigned by Siddardth/Srinivas.
+- **Siddardth:** Assign Sumit to the appropriate Step Functions work; share the Request WhatsApp group with Akshaj; onboard Likhita; coordinate with Yashwanth and Srinivas and propose a time to Krishna for the broader cross-team meeting.
+- **Krishna Katta:** Invite BAs, PMs, and newly onboarded volunteers after the meeting time is confirmed.
+
+---
+
+### Decisions and Team Coordination
+1. Pranay will not implement the proposed Issue #78 fix until Srinivas approves it.
+2. Sudeepta Bal will remain with the Data Engineering team because the Request microservice work is Java-based.
+3. Akshaj will join the Request WhatsApp group and explore contributing to the Request microservice.
+4. Mithil may attend both Data and Request meetings while deciding where to contribute.
+5. Likhita will join the Request microservices group and receive setup guidance.
+6. A broader cross-team meeting will be scheduled this week to map pending work and plan October–December delivery.
+
+</details>
 <details>
 <summary>Meeting - 09/23/2026</summary>
 
