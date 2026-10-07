@@ -7,6 +7,61 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 10/07/2026</summary>
+
+### Time:
+- 1:00 PM – 1:38 PM PT
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth Pathipaka, Gaurav Bharat Jethwani, Shashank Reddy Pala, Suja Prabaharan, Kush Jayesh Ahir, Vishaak Ramesh Babu, Sumit Bhadouria, Yashwanth Kumar Chundru, Tejaswi Baggam, Vighnesh Sridhar, Onam Priya, Renuka Challa, and Aditi Sahu.
+
+> **Note:** Attendees above are confirmed by speaking in the transcript. Prakriti and Pranay did not give updates. Srinivas's departure was reported secondhand during the call and needs direct confirmation.
+
+#### **Progress:**
+- **Gaurav — [BA #26](https://github.com/saayam-for-all/ba/issues/26) and [Request #47](https://github.com/saayam-for-all/request/issues/47):** Worked with Yashwanth on the BA #26 changes, but testing returns an error. His AWS credentials remain unreset despite resubmitting the access form on Monday. He sent the error to Yashwanth and will resume the nearly complete #47 deployment after BA #26 and access are resolved. Friday, October 9 is a conditional target for BA #26; Gaurav said he could finish sooner if access is restored.
+- **Shashank — [BA #62, Comments](https://github.com/saayam-for-all/ba/issues/62):** Illness prevented deployment progress last week. He expects to complete the deployment Friday or Saturday, October 9–10. The issue number was confused briefly on the call; Siddardth clarified that the comments BA feature is #62.
+- **Suja — [Request #53](https://github.com/saayam-for-all/request/issues/53); [BA #27](https://github.com/saayam-for-all/ba/issues/27), [#63](https://github.com/saayam-for-all/ba/issues/63), and [#65](https://github.com/saayam-for-all/ba/issues/65):** Code was deployed to AWS today. Rashmi granted the missing AWS permission, and Suja confirmed that uploading one file while creating a request works. Multi-file and other use cases still need testing before the API is handed to Rashmi and demonstrated to the three BAs. Siddardth set Friday, October 9 as the overall target; Suja expected the remaining tests could finish Thursday.
+- **Kush and Pranay — [Request #78](https://github.com/saayam-for-all/request/issues/78):** Kush pushed request-status model changes; Pranay documented the mismatch with database seed data. They still need a canonical status mapping agreed with the database team and verification against the RDS deployment. The issue remains blocked. Siddardth set a shared issue target of Wednesday, October 14, subject to that coordination, and will obtain Pranay's update separately.
+- **Vishaak and Sumit — [Request #80](https://github.com/saayam-for-all/request/issues/80):** Vishaak resumed work today, received supporting documents from Rao, and gained AWS access. He is also working on Volunteer-team priorities and has no ETA yet for #80. Sumit is reviewing the Step Functions work and will coordinate with Vishaak on the documents; he suggested progress by the end of this week but the pair did not commit to a joint #80 ETA. They will provide one after reviewing the scope.
+- **Vighnesh and Vishaak — cross-team API integration:** Vighnesh needs Request-team help integrating a sentiment-analysis API. Siddardth connected him with Yashwanth for technical support and asked Vishaak to clarify his role with Vighnesh; Vishaak had not yet received the task details.
+- **Yashwanth — [BA #64](https://github.com/saayam-for-all/ba/issues/64) and [BA #21](https://github.com/saayam-for-all/ba/issues/21):** A request-location database change caused issues in BA #64. Yashwanth is clearing them and will run another test. He confirmed BA #21 is deployed to AWS but will check the code once more and report back. Saturday, October 10 was the latest target discussed for his remaining checks.
+- **Tejaswi and Prakriti — [Request #79](https://github.com/saayam-for-all/request/issues/79):** They did not connect last week because of scheduling conflicts. Tejaswi said Prakriti is responsive and they plan to meet this week; no substantial progress was reported today.
+- **Aditi — onboarding:** Interested in joining Request backend development. She submitted the GitHub access form for Bkend Request during the meeting. After access arrives, Siddardth will assign Getting Started [#37](https://github.com/saayam-for-all/request/issues/37), then arrange shadowing and feature work.
+- **BA coordination:** Onam and Renuka reviewed Rashmi's MVP API list and the BA developer tracker with Siddardth. They requested developer status, API integration/testing status, and ETAs on the relevant GitHub issues so the BA team can follow progress. Siddardth is mapping Request issues to BA features and will continue the blocker relationships once access is available. Renuka noted a BA–Request WhatsApp group for direct coordination. For BA #21 while Prakriti is traveling, Yashwanth is the technical contact; Shashank is the current deployment contact for BA #62.
+
+#### **Challenges/Blockers:**
+- **AWS access:** Gaurav cannot independently test or deploy BA #26/#47 until his credentials are reset. Siddardth committed to follow up with Arushi in DevSecOps by end of day October 7.
+- **Database changes:** BA #26 testing fails, BA #64 needs another fix/test cycle, and Request #78 awaits a canonical status mapping and RDS verification.
+- **Testing and handoff:** Request #53 is deployed, but only single-file upload has been verified. Multi-file testing, Rashmi's frontend handoff, and BA demonstration remain.
+- **Step Functions leadership:** Vishaak reported that Srinivas may have left the organization. Siddardth will verify this directly and determine who owns pending technical decisions and coordination.
+- **Cross-team visibility:** BA stakeholders cannot yet rely on complete Request-to-BA blocker links and current issue-level ETA/status updates. Siddardth reported insufficient BA repository permission to make the needed relationship changes.
+
+#### **Action Items:**
+- **Siddardth:** Follow up with Arushi on Gaurav's AWS reset and update Gaurav by end of day October 7; verify Srinivas's status directly and establish a Step Functions decision owner if needed.
+- **Gaurav and Yashwanth:** Diagnose BA #26's testing error; Gaurav to retest/deploy when AWS access is restored, then complete Request #47 deployment. Reconfirm the Friday, October 9 target if access remains blocked.
+- **Shashank:** Complete the BA #62 comments deployment by Friday–Saturday, October 9–10, and share the result for frontend review.
+- **Suja:** Test Request #53 with multiple files and remaining use cases; send the verified API to Rashmi and coordinate a demo/update with the BAs for #27, #63, and #65. Target Friday, October 9.
+- **Kush and Pranay:** Agree on a canonical status mapping with the database team, verify it against RDS, and provide one ETA for Request #78. Siddardth's target is Wednesday, October 14; Siddardth will request Pranay's update separately.
+- **Vishaak and Sumit:** Review Rao's #80 documents together, divide work, and report a joint ETA by the next Request meeting. Vishaak to clarify the sentiment-analysis integration task with Vighnesh and coordinate Request-side support with Yashwanth.
+- **Yashwanth:** Finish BA #64's request-location fix and test; recheck the deployed BA #21 code and confirm status to Siddardth and BA contacts. Latest discussed target: Saturday, October 10.
+- **Tejaswi and Prakriti:** Connect this week and continue Request #79; Tejaswi to send a progress update even if Prakriti's travel limits meeting time.
+- **Aditi and Siddardth:** Aditi to notify Siddardth when Request GitHub access is granted; Siddardth to assign Getting Started #37, then arrange a shadowing task.
+- **Siddardth:** Update Request issues with developer, API status, and ETA; complete and verify BA blocker relationships once BA repository access permits; share issue-level updates with Onam and Renuka by Thursday or Friday, October 8–9. Update the BA tracker contacts for #21 and #62.
+
+---
+
+### Decisions and Coordination
+1. BA stakeholders will use linked Request GitHub issues for developer progress, API testing/integration state, and ETAs; BA feature issues remain owned by the BA team.
+2. Request #53 remains in testing despite AWS deployment and a successful single-file upload. The team will not treat broader file-upload use cases as verified until Suja completes testing.
+3. Request #78 has one shared target for Kush and Pranay, dependent on database-team agreement and RDS verification.
+4. The BA–Request group chat will be used for direct coordination; Yashwanth can provide BA #21 technical updates while Prakriti is traveling.
+
+</details>
+
+<details>
 <summary>Meeting - 09/30/2026</summary>
 
 ### Time:
