@@ -7,6 +7,64 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 10/14/2026</summary>
+
+### Time:
+- 1:00 PM – 1:45 PM PT
+
+### Project Manager's:
+- Siddardth
+
+### Attendees:
+- Siddardth, Gaurav Bharat Jethwani, Suja Prabaharan, Pranay Beela, Tejaswi Baggam, Sumit Bhadouria, Aditi Sahu, Harsh Patel, Shritej Vasal, Yashwanth Kumar Chundru, and Vighnesh Sridhar.
+
+> **Note:** Shashank, Kush, Megha, Pradnya, Venkat, and Prakriti did not provide live updates. Srinivas and Vishaak have left the organization after accepting new jobs.
+
+#### **Progress:**
+- **Gaurav Bharat Jethwani — BA #26 and Issue #47:** Completed deployment. Rashmi confirmed that the API is working and will proceed with the enum integration. The implementation is complete from the backend side, but the PR is still pending because Gaurav is encountering errors that appear to affect the existing repository code.
+- **Suja Prabaharan — Issue #53 / BA #27, #63, and #65:** Resolved the file-upload issue. Yashwanth redeployed the API to AWS, Suja tested it successfully, and Kalpana was informed. The backend dependency is now cleared for the three related BA issues.
+- **Pranay Beela and Kush — Issue #78:** Pranay has a proposed fix on his local branch but has not opened a PR because the approach was awaiting approval. Kush separately reported that his work was nearly complete, so the pair must confirm whether their implementations overlap.
+- **Tejaswi Baggam — Issue #79:** Completed the initial data-model structure and persistence/storage implementation. Prakriti has been unavailable, so Tejaswi is continuing independently. Target completion is the next weekly standup, October 21.
+- **Sumit Bhadouria — Issue #80:** Reviewed the workflow and identified mismatches between the frontend payload and backend fields, including request identifiers/types and enum mappings. He also identified dependencies on Issues #77, #78, and #53. The workflow contract and complete sequence of steps must be clarified before implementation continues.
+- **Aditi Sahu — Onboarding:** GitHub access is active. She will share her GitHub ID and be assigned Getting Started Issue #37 in the Request repository.
+- **Harsh Patel — Onboarding:** Submitted a request for GitHub write access to the Request repository. AWS access is not required for onboarding. Issue #37 will be assigned after access is granted.
+- **Shritej Vasal — Onboarding:** Joined the Request team with Harsh and was completing the repository-access form. He will notify Siddardth after GitHub access is granted so Getting Started Issue #37 can be assigned.
+- **Vighnesh Sridhar and Yashwanth Kumar Chundru — Content-filter integration:** Vighnesh completed a sentiment/content-filter API that flags normal, profane, depressive, or threatening language. The endpoint will be integrated into the create-help-request API owned by Yashwanth.
+
+#### **Challenges/Blockers:**
+- **PR and branch health:** Gaurav cannot raise the BA #26/#47 PR because of errors affecting the existing codebase. The team must confirm whether dev/test branch drift or prior force-pushes are contributing to the problem.
+- **Step Functions leadership:** The Step Functions team currently has no technical lead following the departures of Rishabh, Srinivas, and Vishaak. Gaurav declined the role because he does not yet have sufficient Step Functions/AWS experience and may also be leaving if his final-stage interviews result in an offer.
+- **Issue #78 duplication risk:** Pranay and Kush may be implementing the same fix without a coordinated approach.
+- **Issue #80 scope:** The frontend/backend contract, sample payloads, workflow steps, enum mappings, attachment handling, and target branch are not sufficiently documented.
+- **MVP coverage:** Some APIs listed as blockers for the 1.0 MVP do not appear to have corresponding issues in the Request repository.
+- **Demo visibility:** Completed backend work is not consistently being demonstrated by the BA teams, creating the impression that issues remain blocked on Backend Request.
+
+#### **Action Items:**
+- **Gaurav:** Inform Nivedita Deshpande that BA #26 backend work is complete and offer demo support; investigate the repository/PR errors and report the root cause; review the frontend MVP API list and BA blockers against existing Request issues; identify missing issues and clean up branches where appropriate.
+- **Suja:** Inform Harish, Rudrani, Keerthi, and Rashmi that the Issue #53 file-upload API is working and the backend blocker for BA #27, #63, and #65 is cleared; remain available for approximately one week of BA/demo support.
+- **Siddardth:** Share Rudrani's and Keerthi's contact details with Suja; identify a new Step Functions lead; share the MVP API and BA-blocker documentation with Gaurav; follow up on new-volunteer repository access if it is not granted within 24 hours.
+- **Pranay:** Contact Kush immediately, compare the two Issue #78 implementations, and agree on one path before opening a PR.
+- **Tejaswi:** Continue Issue #79 independently and target completion by October 21.
+- **Sumit:** Post the Issue #80 scope questions in the Backend Request group, tagging Rao and Rashmi; attend Rao's 10:00 AM PT daily scrum if needed; ask Yashwanth which branch to use; target a documented roadmap by October 21.
+- **Aditi:** Share her GitHub ID and begin Issue #37 after assignment.
+- **Harsh:** Confirm GitHub write access when granted and begin Issue #37 after assignment.
+- **Shritej:** Complete the GitHub write-access request, notify Siddardth when access is granted, and begin Issue #37 after assignment.
+- **Vighnesh:** Send Yashwanth the content-filter endpoint and representative input/output payloads.
+- **Yashwanth:** Review the content-filter endpoint and integrate it into the create-help-request API this week, coordinating directly with Vighnesh if needed.
+
+---
+
+### Decisions and Process Clarifications
+1. Gaurav will support the regular Request repository but will not lead the Step Functions team.
+2. Step Functions work will be handled in this order: clarify the complete scope, confirm whether Issues #77–#80 cover it, create any missing issues, document each issue, and then continue implementation.
+3. Technical scope questions for Step Functions should be discussed in the Backend Request group with Rao and Rashmi so the decisions remain visible to the team.
+4. Suja will remain assigned to Issue #53 for approximately one week to support BA validation and demonstrations before moving to Step Functions work.
+5. New Request volunteers need GitHub write access only for initial onboarding; AWS access is not required before completing Issue #37.
+6. Completed backend work must be communicated to the responsible BAs, who should update their trackers and arrange demonstrations when required.
+
+</details>
+
+<details>
 <summary>Meeting - 10/07/2026</summary>
 
 ### Time:
