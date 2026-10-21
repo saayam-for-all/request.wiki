@@ -7,6 +7,68 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 10/21/2026</summary>
+
+### Time:
+- 1:00 PM – 1:30 PM PT
+
+### Project Manager's:
+- Siddardth and Jaswin
+
+### Attendees:
+- Siddardth, Gaurav Bharat Jethwani, Suja Prabaharan, Aditi Sahu, Shashank, Rashmi, Pranay Beela, Pradnya, Sumit Bhadouria, Venkat, Uddharsh, Harish, Harsh Patel, Shritej Vasal, and Jaswin.
+
+> **Note:** Prakriti, Kush, Tejaswi Baggam, and Yashwanth Kumar Chundru were absent. Yashwanth was unavailable because of an interview.
+
+#### **Progress:**
+- **Gaurav Bharat Jethwani:** Will continue his pending Request work this week. Siddardth will arrange an early-week working session with Gaurav and Yashwanth to review the remaining issues together and document the required actions. Gaurav confirmed that he is available after completing his interviews on Tuesday.
+- **Suja Prabaharan — BA #27, #63, and #65:** Deployment is complete for all three related issues. Anshul contacted Suja regarding BA #63 and requested the GitHub link, which she provided. Siddardth has shared the completion status with the BA lead and the concerned BAs. Renuka and the BA team are deciding whether Suja or the respective BA will lead the demonstrations.
+- **Shashank — BA #62:** Initially could not locate the comments table required for the comments CRUD implementation. Rashmi identified an existing comments table during the meeting and shared its name in the chat. Shashank will verify that the table meets the requirement, proceed with the implementation, and contact Yashwanth if he has questions.
+- **Pranay Beela — Issue #78:** Completed a set of changes locally. Kush has not responded despite repeated follow-ups over the last two weeks. Pranay will continue independently but will not merge the changes until a Step Functions reviewer or guide is confirmed.
+- **Pradnya — Issue #77:** Created a Step Functions workflow and architecture diagram. She paused further coding after identifying missing dependencies and implementation details. She will share the diagram in the Backend Request group so Rao and Rashmi can review it.
+- **Rashmi — Issues #77–#80:** Will inspect the existing Step Functions issues, diagrams, available code, and missing Lambda functions. She noted that some workflow steps may query the database directly instead of requiring separate Lambda functions. This review is interim support while the main scoping session with Dhara Deshpande is arranged.
+- **Venkat — Issue #80:** Reviewed the issue and found that the documented requirements lack sufficient context and knowledge transfer, including the agreed input shape and the component that initiates the workflow.
+- **Sumit Bhadouria — Issue #80 / Step Functions scope:** Reconfirmed mismatches between the frontend payload and backend model, including request-ID handling. The team needs an agreed workflow, API stubs, input/output contracts, and a clear integration approach before implementation can proceed reliably.
+- **Aditi Sahu — Onboarding:** GitHub ID is available. Siddardth will consult Yashwanth and assign her a Request issue.
+- **Uddharsh — Issue #37:** Received GitHub repository access and was assigned Getting Started Issue #37. He will complete the setup by the next weekly meeting and will then shadow an experienced developer on a production issue.
+- **Harish — Onboarding:** Submitted the GitHub access form. He will notify Siddardth when access is granted, receive Issue #37, and target completion by the next weekly meeting.
+- **Harsh Patel and Shritej Vasal — Onboarding:** Both are waiting for GitHub access. Shritej will send his full name, GitHub ID, and access-request date so Siddardth can follow up with DevSecOps.
+- **Jaswin:** Joined as the new Project Manager for the Backend Request team.
+
+#### **Challenges/Blockers:**
+- **Step Functions leadership:** The team has no dedicated guide or reviewer after Rishabh and Srinivas left. Work on Issues #77–#80 cannot be reviewed or merged confidently without technical ownership.
+- **Incomplete Step Functions scope:** It is unclear whether Issues #77–#80 cover the complete workflow. The current documentation is high-level and does not fully define frontend/backend integration, API contracts, input/output payloads, missing Lambda functions, or database interactions.
+- **Issue #78 review:** Pranay's implementation is ready locally, but no reviewer has been confirmed. Kush has been unresponsive for two weeks.
+- **Onboarding access:** Harish, Harsh Patel, and Shritej Vasal cannot start Issue #37 until GitHub access is granted.
+- **BA demonstrations:** Backend work for BA #27, #63, and #65 is complete, but demo ownership and scheduling are still being finalized by Renuka and the BA team.
+
+#### **Action Items:**
+- **Siddardth:** Schedule the Gaurav/Yashwanth working session early this week and capture the remaining Request issue details and actions.
+- **Siddardth:** Arrange a Step Functions scoping meeting with Dhara Deshpande, Rashmi, Yashwanth, Sumit, and Venkat during this week or early next week.
+- **Dhara Deshpande, Rashmi, Yashwanth, Sumit, and Venkat:** Map the complete Step Functions workflow, agree on frontend/backend contracts and API stubs, identify missing Lambda functions or direct database steps, confirm whether Issues #77–#80 cover the full scope, and define any additional issues required.
+- **Siddardth:** Create and assign any additional Step Functions issues after the scoping group defines them.
+- **Rashmi:** Review Issues #77–#80 and Pradnya's workflow/architecture diagram and provide interim technical feedback.
+- **Pradnya:** Post the Issue #77 workflow and architecture diagram in the group for review before resuming implementation.
+- **Pranay:** Hold the Issue #78 merge until the new reviewer confirms the approach and continue independently without waiting for Kush.
+- **Siddardth:** Follow up directly with Kush regarding two weeks of non-responsiveness.
+- **Shashank:** Validate the comments table shared by Rashmi, continue BA #62, and contact Yashwanth with any technical questions.
+- **Siddardth and Suja:** Coordinate with Renuka and the concerned BAs on demo ownership and scheduling for BA #27, #63, and #65.
+- **Aditi:** Await the new Request issue assignment and begin work after Siddardth confirms it.
+- **Uddharsh:** Complete Issue #37 by the October 28 weekly meeting and notify Siddardth when finished.
+- **Harish:** Confirm GitHub access, receive Issue #37, and target completion by the October 28 weekly meeting.
+- **Harsh and Shritej:** Notify Siddardth when GitHub access is granted. Shritej must also provide his GitHub ID and access-request details for escalation.
+
+---
+
+### Step Functions Direction
+1. Dhara Deshpande is the recommended technical guide for the Step Functions work, based on Rao's direction.
+2. Rashmi will inspect the existing issues and artifacts in the interim. The broader technical direction will be established collaboratively during the scoping meeting.
+3. The team will first agree on the complete workflow and data contracts, verify the coverage of Issues #77–#80, create any missing issues, and then continue implementation and merging.
+4. Gaurav and Yashwanth will remain focused on critical Backend Request APIs rather than taking ownership of Step Functions, since neither currently has sufficient familiarity with that workflow.
+
+</details>
+
+<details>
 <summary>Meeting - 10/14/2026</summary>
 
 ### Time:
