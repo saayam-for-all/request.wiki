@@ -7,6 +7,59 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 11/04/2026</summary>
+
+### Time:
+- 3:00 PM – 3:21 PM CST
+
+### Project Manager's:
+- Siddardth Pathipaka
+
+### Attendees:
+- Siddardth Pathipaka, Gaurav Bharat Jethwani, Shashank Reddy, Suja Prabaharan, Shritej Vasal, Harsh Patel, Harish Balaji, Aditi Sahu, Sumit Singh Bhadouria, Yaswanth Mullamuri (Venkat), Pranay Beela, Pradnya Mandale, Gayatri Munukutla, and Tejaswi Baggam.
+
+> **Note:** Dhara Deshpande was unavailable and is expected to return Thursday. Kush Ahir was assigned work but did not attend the call.
+
+#### **Progress:**
+- **Gaurav Bharat Jethwani** - Continued the Request API inventory sheet. He will coordinate with Vighnesh Sridhar and Yashwanth Kumar Chundru on sentiment-analysis integration. New core Request issues will be created after gaps are identified from the inventory.
+- **Shashank Reddy** - Delivered the BA #62 comments APIs to Rashmi. Postman testing exposed errors; Shashank is working with Rashmi and is close to resolving them. After validation, he will notify both Rashmi and Mayur.
+- **Suja Prabaharan** - Completed the Issue #53 response-body changes and merged them into Yashwanth's branch. Deployment is pending while Yashwanth works on the Create Request API. After deployment, Suja will test the API and inform Rashmi for frontend integration.
+- **Shritej Vasal, Harsh Patel, and Harish Balaji** - Completed Getting Started Issue #37 and moved to Step Functions implementation work.
+- **Aditi Sahu** - Raised the README PR and shared it with Yashwanth for review. She is now assigned to Step Functions Issue #94.
+- **Step Functions #93** - **Part 1: Request Submission to Created State Workflow Implementation** — Sumit Singh Bhadouria, Shritej Vasal, and Krishna Sharma.
+- **Step Functions #94** - **Part 2: Request Created State to MatchingVolunteer Workflow Implementation** — Pranay Beela, Pradnya Mandale, and Aditi Sahu.
+- **Step Functions #95** - **Part 3: Volunteer Matched to InProgress (OTP Verification) Workflow Implementation** — Yaswanth Mullamuri and Harsh Patel.
+- **Step Functions #96** - **Part 4: InProgress to Resolved and Rating States Workflow Implementation** — Harish Balaji, Kush Ahir, and Tejaswi Baggam.
+- **Gayatri Munukutla** - Ready to begin onboarding but is still waiting for GitHub access.
+
+#### **Challenges/Blockers:**
+- Issue #53 cannot be tested or handed to the frontend until the merged changes are deployed to AWS.
+- BA #62 still has Postman errors that must be resolved and revalidated with Rashmi.
+- Gayatri's GitHub access request from the prior week has not been completed.
+- No additional core Request issues are ready for assignment until the API inventory identifies missing work and new issues are created.
+- Dhara's Step Functions inventory plan remains pending until her return on Thursday.
+
+#### **Action Items:**
+- **Gaurav**: Contact Vighnesh and coordinate with Yashwanth on sentiment-analysis integration; complete the Request API gap inventory.
+- **Shashank**: Resolve the BA #62 Postman errors with Rashmi, confirm the APIs work, and notify Mayur for BA validation.
+- **Yashwanth / Suja**: Deploy the merged Issue #53 changes; Suja will test afterward and inform Rashmi.
+- **Siddardth**: Follow up with Yashwanth on Issue #53 deployment. If Yashwanth is unavailable, coordinate deployment support with Gaurav.
+- **Step Functions teams**: Review the assigned issue, coordinate within each group, and bring an implementation plan and work split to the next standup.
+- **Dhara**: Provide the inventory plan after returning Thursday so inventory and implementation can proceed in parallel.
+- **Gayatri**: Resubmit the GitHub access form and share the response copy with Siddardth. Siddardth will escalate to DevSecOps if access is not granted.
+
+---
+
+### Decisions
+1. Issues #77–#80 will not be continued because the earlier scope was incomplete. The newly scoped Issues #93–#96 will be used for Step Functions implementation.
+2. Each Step Functions issue has a primary developer paired with additional contributors. One consolidated update per issue is sufficient for the next standup.
+3. The next-step expectation is an implementation plan and division of work, not full completion by the next standup.
+4. The Step Functions inventory and the four implementation issues will proceed in parallel once Dhara provides the inventory plan.
+
+</details>
+
+
+<details>
 <summary>Meeting - 10/21/2026</summary>
 
 ### Time:
