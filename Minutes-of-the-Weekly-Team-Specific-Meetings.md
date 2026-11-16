@@ -7,6 +7,69 @@ This page is designed to document weekly check-in updates where team members sha
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 
 <details>
+<summary>Meeting - 11/11/2026</summary>
+
+### Time:
+- 3:00 PM CST
+
+### Project Manager's:
+- Siddardth Pathipaka
+
+### Attendees:
+- Siddardth Pathipaka, Dhara Deshpande, Gaurav Bharat Jethwani, Shashank Reddy, Sumit Singh Bhadouria, Shritej Vasal, Yaswanth Mullamuri, Harsh Patel, Pranay Beela, Pradnya Mandale, Aditi Sahu, Tejaswi Baggam, Uddharsh, Gayatri Munukutla, and Kapil.
+
+> **Note:** Suja Prabaharan, Kush Ahir, Harish Balaji, Krishna Sharma, and Yashwanth Kumar Chundru did not provide live updates. Yashwanth Kumar Chundru has accepted a job and is leaving the organization; his final working date is being confirmed.
+
+#### **Progress:**
+- **Leadership transition** - Gaurav accepted temporary responsibility for Yashwanth's Request-team handoff while Siddardth discusses a permanent team lead with Rao and Rashmi. Gaurav also expects to leave in approximately six weeks after starting a new job.
+- **Gaurav Bharat Jethwani** - Will take over Yashwanth's Create Help Request work, sentiment-analysis integration with Vighnesh, Suja's pending deployment, and review of the API inventory for missing Request issues. Siddardth will arrange a detailed handoff call with Yashwanth. Target: complete the inherited work within one to two weeks.
+- **Shashank Reddy** - BA #62 APIs are working in Rashmi's testing. Rashmi requested simpler endpoint and route structures. Shashank is implementing the changes and will notify Mayuri and the BA lead after completion.
+- **Dhara Deshpande** - Reviewed the reports after returning from travel. She requested one day to decide whether and how the API/Lambda inventory should continue. No additional Step Functions issues will be created meanwhile. Dhara also requested a Yashwanth demo covering his completed workflow work.
+- **Issue #93 - Part 1** - Sumit and Shritej reviewed the state diagram, documentation, Docker setup, and related work. They identified unresolved questions around flagged/fraud-request storage, table ownership, referral codes, severity scores, SQL migration versions, the correct PR baseline, and how the workflow should begin. Sumit prepared a document and will post the consolidated questions in the group, tagging Rao, Rashmi, and Dhara.
+- **Issue #94 - Part 2** - Pranay, Pradnya, and Aditi reviewed the issue and divided the work. Implementation has not started. The team must define the Part 2 output contract required by Part 3.
+- **Issue #95 - Part 3** - Yaswanth Mullamuri and Harsh reviewed the OTP-verification workflow. They are blocked until Part 2 confirms the volunteer-accepted state and output payload. The business requirement for the OTP retry count is still unconfirmed.
+- **Issue #96 - Part 4** - Tejaswi reviewed the issue and contacted the team. Harish was expected to be available Friday for a planning call. Uddharsh completed Getting Started #37 and was assigned to #96 in place of unavailable Kush.
+- **Aditi Sahu** - Ready to start #94 but remains blocked on AWS access despite multiple requests. Siddardth will share an escalation contact.
+- **Gayatri Munukutla** - GitHub access was granted. She was assigned Getting Started Issue #37.
+- **Kapil** - New volunteer. Supervisor details were submitted. Kapil will request GitHub access and begin #37 after access is granted.
+
+#### **Challenges/Blockers:**
+- Yashwanth's Create Help Request work, database changes, deployment knowledge, and sentiment-analysis context require a formal handoff before he leaves.
+- A permanent Request technical lead is not yet selected. Gaurav's interim coverage is time-limited because he will also be leaving.
+- Part 1 cannot implement confidently until storage, schema, migration, severity-score, and baseline-branch questions are answered.
+- Part 3 depends on the input/output contract from Part 2.
+- The OTP retry requirement is not confirmed by the business team.
+- Aditi's AWS access is still pending.
+- BA #21 status was requested by the BA lead but no new developer update was provided during the call.
+- Suja's changes still require deployment as part of the Yashwanth-to-Gaurav handoff.
+
+#### **Action Items:**
+- **Siddardth**: Schedule Yashwanth's handoff and demo with Gaurav and the Step Functions team; confirm Yashwanth's final working date.
+- **Siddardth / Rao / Rashmi**: Select a permanent Request team lead before Gaurav's departure.
+- **Gaurav**: Take over Create Help Request, sentiment-analysis integration, Suja's deployment, and the API-gap review after the handoff; target completion in one to two weeks.
+- **Shashank**: Simplify BA #62 endpoints as requested by Rashmi and update Mayuri/BA lead after completion.
+- **Dhara**: Decide the inventory approach and confirm the OTP retry requirement or identify the correct business owner.
+- **Sumit / Shritej**: Post the Part 1 technical questions in the group and tag Rao, Rashmi, and Dhara.
+- **Pranay / Pradnya / Aditi**: Define and share the Part 2 output contract with Yaswanth Mullamuri and Harsh so Part 3 can proceed.
+- **Yaswanth Mullamuri**: Post the Part 2-to-Part 3 contract question in the group.
+- **Aditi / Siddardth**: Escalate the outstanding AWS access request and target resolution within one to two days.
+- **Tejaswi / Harish / Uddharsh**: Meet, divide Issue #96, and begin implementation.
+- **Gayatri**: Complete Getting Started Issue #37 and notify Siddardth.
+- **Kapil**: Submit the GitHub access request; Siddardth will assign #37 after access is granted.
+- **Siddardth**: Provide the updated team-lead contact for the SEVP portal after the new lead is confirmed.
+
+---
+
+### Decisions
+1. Gaurav will provide temporary Request-team technical coverage during Yashwanth's departure handoff; this is not the permanent lead appointment.
+2. Each of Issues #93-#96 will be implemented as its own child state machine. The four child workflows will later be connected through a parent state machine.
+3. No additional Step Functions issues will be created until Dhara decides the inventory approach.
+4. Part 2 must define its output contract before Part 3 OTP implementation can proceed.
+5. Three OTP retries were discussed as a possible default, but the final requirement remains pending business confirmation.
+
+</details>
+
+<details>
 <summary>Meeting - 11/04/2026</summary>
 
 ### Time:
