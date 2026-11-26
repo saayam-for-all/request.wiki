@@ -5,6 +5,52 @@ This page is designed to document weekly check-in updates where team members sha
 ---
 ## Table of Contents  
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
+<details>
+<summary>Meeting - 11/25/2026</summary>
+
+### Time:
+- 1:00 pm - 1:20 pm PST
+
+### Project Manager's:
+- Siddardth Pathipaka
+
+### Attendees:
+- Siddardth Pathipaka, Yaswanth Mullamuri (Venkat), Pranay Beela, Pradnya Mandale, Sumit Bhadouria, Shritej Vasal, Tejaswi Baggam, Shashank Reddy, and Kapil Hingu.
+
+> **Note:** Attendance is based on people who spoke in the transcript. Several team members were absent around the Thanksgiving break; no update was given for their assigned work.
+
+#### **Progress:**
+- **[Issue #95 — Part 3](https://github.com/saayam-for-all/request/issues/95), Yaswanth Mullamuri / Harsh Patel:** Yaswanth and Harsh split the OTP-verification work. Yaswanth has started the OTP-generation half and gave a tentative maximum of two weeks for *his code* (approximately December 9). Harsh's ETA and the integration timeline for both halves are not yet confirmed. Yaswanth plans to raise PRs as parts are completed.
+- **[Issue #94 — Part 2](https://github.com/saayam-for-all/request/issues/94), Pranay Beela / Pradnya Mandale / Aditi Sahu:** Pranay has not progressed this week because of interview preparation and expects to resume next week. Pradnya started her portion the day before the meeting and needs to resolve questions with Aditi before continuing. The team said its work was divided, but the split has not yet been recorded on the issue.
+- **[Issue #93 — Part 1](https://github.com/saayam-for-all/request/issues/93), Sumit Bhadouria / Shritej Vasal:** Sumit and Shritej prepared a document of technical questions about the workflow and existing database. They need an agreed written description of the flow and what is already implemented versus what Part 1 must build. Sumit had limited implementation time because of interviews and assessments; Shritej is also reviewing the database and workflow. Neither gave an implementation ETA.
+- **[Issue #96 — Part 4](https://github.com/saayam-for-all/request/issues/96), Tejaswi Baggam:** Tejaswi reported that she built her notification component and shared an update in the group. The remaining pieces need coordination with the other developers. She said Kush was handling database status; the current GitHub assignment should be reconciled with the team before recording that as settled ownership.
+- **[Request #17](https://github.com/saayam-for-all/request/issues/17) / [BA #62](https://github.com/saayam-for-all/ba/issues/62), Shashank Reddy:** Shashank simplified the comments API route structure as Rashmi requested and sent the revised endpoints to her. Rashmi plans to test them in Postman and report whether they work end to end. Shashank also contacted Chetan on the BA side. BA contact continuity should be confirmed; Shashank heard secondhand that Mayur left.
+- **[Issue #103 — Help Request rate limits](https://github.com/saayam-for-all/request/issues/103), Gaurav / Shashank:** Siddardth assigned Shashank alongside Gaurav to review the newly created issue, agree on the scope and work split, and continue it if Gaurav becomes unavailable. No development update or ETA was given.
+- **Kapil Hingu:** Reported that onboarding and setup are complete and requested a new task. The [Getting Started issue #37](https://github.com/saayam-for-all/request/issues/37) is closed; Siddardth will assign his next issue.
+
+#### **Challenges/Blockers:**
+- Part 1 lacks an agreed workflow and database specification; Sumit and Shritej need answers from Rao and Rashmi to distinguish existing work from required implementation.
+- Part 2 progress is limited by Pranay's availability and Pradnya's unanswered questions for Aditi.
+- Part 3 has no ETA for Harsh's half or the combined integration; Yaswanth's two-week estimate applies only to his half.
+- Part 4 still needs a coordinated integration plan and confirmation of database-status ownership.
+- Comments API frontend/end-to-end completion is not confirmed until Rashmi finishes the revised endpoint tests and QA follows.
+
+#### **Action Items:**
+- **Yaswanth / Harsh:** Post the Part 3 split and individual progress to Issue #95. Harsh to provide his ETA; both to confirm the integration plan.
+- **Pranay / Pradnya / Aditi:** Record the Part 2 task split on Issue #94. Pradnya to connect with Aditi about her questions; Pranay to report when work resumes.
+- **Sumit / Shritej:** Post their consolidated Part 1 questions in the team group, tagging Rao and Rashmi; seek an agreed written workflow and database baseline. Sumit may join Rao's scrum early next week if questions remain. Record the blocker and progress on Issue #93.
+- **Tejaswi and Part 4 team:** Post the completed notification-component work on Issue #96, meet to integrate the remaining pieces, and confirm who owns the database-status work.
+- **Shashank:** Post the revised comments API status on Request #17, tagging Kalpana; follow up with Rashmi on Postman results and coordinate BA #62 communication with Chetan. Review Issue #103 with Gaurav, document ownership and scope, and post an update before starting implementation.
+- **Gaurav / Shashank:** Agree on the Issue #103 work split and continuity plan.
+- **Siddardth:** Assign Kapil a new issue. Update Dhara's SAP portal details after HR confirms the required information.
+
+---
+
+### Team Communication
+1. Developers will record task splits, progress, blockers, and PR links on their GitHub issues so the team can see the current state without relying on meeting chat.
+2. Open Part 1 architecture and database questions should be raised directly with Rao and Rashmi in the team group; answers should be reflected back on Issue #93.
+
+</details>
 
 <details>
 <summary>Meeting - 11/11/2026</summary>
