@@ -6,6 +6,40 @@ This page is designed to document weekly check-in updates where team members sha
 ## Table of Contents  
 - Every Wednesday at 1 PM PST our request microservices meeting is scheduled.
 <details>
+<summary>Meeting - 12/16/2026</summary>Time
+- 4:00–4:27 PM EST
+Project Manager
+- Siddardth Pathipaka
+Attendees
+- Siddardth Pathipaka, Gaurav, Suja Prabaharan, Dhara Deshpande, Kapil Hingu, Aditi Sahu, Kalpana Santhanam, Harsh Patel, Uddharsh Vasili, and Tejaswi Baggam.
+- Attendance reflects speakers identified in the recording. Sumit Bhadouria and Shritej Vasal sent their regrets. Shashank Reddy was also absent.
+Progress
+- Sentiment analysis and Create Help Request. Gaurav completed the sentiment analysis API integration, incorporated Suja's create-request changes, and committed the latest code to the Request repository's sentiment analysis branch. He also walked Suja and Aditi through AWS deployment. Suja confirmed deployment, reported that local testing returned the expected responses, and notified Rashmi. Multiple-file uploads still require frontend changes.
+- Step Functions Part 1. Dhara met with Sumit and Shritej to address their questions and directed them to Gaurav for sentiment analysis questions. She shared a guide for testing Step Functions locally and identified four legacy issues for closure. No implementation ETA was given. Part 1 #93 · Step Functions #88
+- Step Functions Part 2. Aditi completed her assigned work and the additional volunteer-matching changes. She planned to review the changes and raise a PR by December 17. Kapil received the handover from Pranay and reviewed the request status flow. He will decide whether to build on Pranay's PR. Part 2 #94 · BA #88 · PR #98
+- Step Functions Part 3. Harsh completed the S7–S11 code locally and submitted the access form. He needs repository write access to push it for review. Part 3 #95
+- Step Functions Part 4. Tejaswi built the rating configuration service. Tejaswi and Uddharsh reported that their individual pieces were complete and were waiting for the group to coordinate integration. Part 4 #96
+- MVP rate limiting. Siddardth confirmed that Shashank is working on the issue. Progress and ETA are pending his update. Request #103
+Challenges / Blockers
+- Lead volunteer assignment is the immediate MVP priority. The acceptance and implementation APIs depend on it for integration. Step Functions #88
+- Unmerged PRs in the Request repository are a major blocker to connecting the Step Functions workflow.
+- Part 3 code review depends on Harsh receiving repository write access. Part 4 integration depends on coordinating the remaining contributors and reviewing the handoff from Part 3.
+Action Items
+- Suja will post the deployment and test results on the relevant GitHub issues.
+- Kapil will prioritize task 6, lead volunteer assignment. He will use the task table and linked requirements in Request #88 to confirm scope, then decide whether to build on PR #98. Kalpana will coordinate with Kapil on moving several other tasks to available developers. Step Functions #88
+- Aditi will review and raise the Part 2 PR, targeting December 17. Part 2 #94
+- Harsh will send Siddardth his GitHub ID and access request details via WhatsApp. Siddardth will escalate the access request. Harsh will push S7–S11 once access is granted. Part 3 #95
+- Tejaswi and Uddharsh will coordinate with the Part 4 group, review the Part 3 handoff with Yaswanth Mullamuri (Venkat), and update Siddardth once the rating components are integrated. Part 4 #96
+- Siddardth will close the four superseded Step Functions issues and find someone to help review the unmerged Request PRs. #77 · #78 · #79 · #80
+- Siddardth will ask Shashank for a rate-limiting status update on GitHub and in the team group. Shashank should pull Gaurav's sentiment analysis branch changes before continuing related integration work. Request #103
+- Siddardth will confirm Monday timesheet requirements for the holiday break with HR and report back to Gaurav.
+Holiday Break
+- The next standup is expected the week of January 4, 2027. During the break, the team will use the group chat to keep priority MVP work moving. Gaurav can answer sentiment analysis questions. Yaswanth Mullamuri, Aditi, and Dhara can help with Step Functions questions.
+Post-meeting update · December 17
+- Kalpana confirmed that Kapil should focus on task 6 and assigned task 5 to Pranav Bhale. Pranshu is waiting on task 6. GitHub update
+</details>
+
+<details>
 <summary>Meeting - 11/25/2026</summary>
 
 ### Time:
